@@ -1,0 +1,217 @@
+# CrazyEstateTools Home — Evidence File (26 Dec 2026)
+
+Page: `index.html` (home sample, Master 50-Point Formula). Status: sample for Sayyed check. Not approved, not pushed (GitHub token 401 blocked, per task), not live.
+
+Method, stated first: two passes. Pass 1 (earlier 26 Dec 2026) used `browser.search` and `browser.open` text capture for competitor and social research, recorded in sections 1 and 6 to 9. Pass 2 (26 Dec 2026) is the **asal live Google SERP** for the intent "real estate calculators and guides", browser location Farmingdale, NY, captured as a PDF and copied to `screenshots/serp-real-estate-calculators-guides.pdf`. The live SERP evidence is section 1A below and supersedes pass-1 gap lines for AI Overview, People Also Search, autocomplete and the SERP screenshot. Competitor screenshot capture 26 Dec 2026: CometCE and JoeHoms captured (section 6.7). Pass 3 (26 Dec 2026) is direct social mining (section 7): Facebook, Instagram and Threads via social.search, plus site searches for Reddit, Quora, YouTube, TikTok, LinkedIn, Medium and X, with asal posts opened where found. Still missing and not invented: SBMM box, and direct Reddit and X capture (section 10). Page screenshots (desktop and mobile) are in `screenshots/` from the rendered check.
+
+## 1. Primary intent and SERP capture
+
+Primary intent (per task): brand intent "crazy estate tools" plus real estate calculators and guides hub intent. H1 is the brand phrase only: "Crazy Estate Tools" (formula point 3, no extra word).
+
+### Query 1: `crazy estate tools` (browser.search, 26 Dec 2026)
+No existing CrazyEstateTools site or brand result appeared. Results were unrelated or near-intent:
+1. biggerpockets.com — "10 Tools (Including AI!) That Makes RE Work Smarter, Not Harder!" (investor tools listicle: PropStream, Zillow, Excel cash flow, GoHighLevel, Asana, Slack, Calendly, ChatGPT, Mashvisor, HouseCanary)
+2. estatesales.org — estate sale listing, Tehachapi (different intent: estate sales)
+3. estatesales.org — estate sale listing, Stone Mountain (different intent)
+4. hsnrc.org — "The Essential Property Tools" (hand tools, property management software, market analysis tools)
+5. crazyaitools.ai — AI room planner (different intent)
+6. gadgetsfarms.com — "Best 6 Niche Real Estate Tools Reddit Investors & Agents Use" (DealMachine, PropStream, Stessa, Reonomy, CREXI, Rentometer)
+
+Intent split: exact brand intent = no incumbent found (weak/empty slot for the brand). Near intent = real estate tools and software lists. Different intent = estate sales and AI design tools. Conclusion used on page: home must establish the brand as a calculators and guides hub immediately (direct answer first), because Google has no existing brand entity to match.
+
+### Query 2: `real estate calculators free mortgage rent cap rate closing costs`
+Top results, all calculator hubs, mostly small/new sites (weak slot evidence: no Bankrate/NerdWallet/Zillow in this capture):
+1. bluecantor.com — "43 Free Real Estate Calculators" (categories: Mortgage & Financing 12, Rental & Investment 13, Commercial 2, Buying & Selling 6, Landlord Tools 4, Home & Renovation 6)
+2. americacalculator.com/real-estate — "Real Estate Calculators (2026)" 12+ tools, cap rate/rental yield/cash-on-cash angle, state closing cost pages
+3. noiwise.com — "32 free calculators... plus 26 guides", investor-built, trust/methodology angle
+4. calcworker.com/real-estate-calculators — "18 Free Real Estate Tools", guide-style hub with FAQs
+5. faro-labs.ai — "43 calculators", formula-shown angle, city rental data
+
+### Query 3: `best real estate calculator websites mortgage affordability investment`
+1. asaandesk.com — real estate calculator hub grouped Buy / Pay off-refinance-equity / Rent or invest / Measure
+2. serpastra.com — "9 Best Free Mortgage Calculators in 2027, Compared" (NerdWallet, Bankrate, Calculator.net, Zillow, Omni)
+3. toolhub.buzz — mortgage calculator comparison, transparency/lead-gen friction angle
+4. usfinancecalculators.com/mortgages — 25 tools, rate benchmarks claim
+5. calculatorapp.me — "Best Free Mortgage Calculator 2026: 6 Tools Tested", PITI + amortization angle
+
+### Query 4: `what calculators do real estate investors use cap rate cash on cash`
+1. real-estate-ai-tools.com — 5 investor calculators on one page
+2. toolbench.site/realtybench — 6 investor tools, full math shown
+3. aluracapital.com/tools — 7 investor calculators, lender angle (DSCR, NOI, cash-on-cash, 1031)
+4. landlorddoc.com/calculators — 28 calculators grouped Size up a deal / Finance it / BRRRR flips / Run your rentals / Taxes and selling
+
+Winners' title pattern: number + "Free Real Estate Calculators" + category keywords (Mortgage, Rental, Flip) + brand; year in title on several. Page title follows the pattern without copying: "Crazy Estate Tools | Real Estate Calculators 2027" (49 chars).
+
+Weak slot: hub intent results are dominated by small calculator sites (Blue Cantor, NoiWise, CalcWorker, Faro Labs, AmericaCalculator, LandlordDoc), not high-authority finance brands, in this capture. No domain rating data was available in the search tool, so no DR numbers are claimed. Exact-intent winner for the brand query: none.
+
+### 1A. Live Google SERP, 26 Dec 2026 (pass 2, asal evidence)
+Query intent: "real estate calculators and guides". Browser location: **Farmingdale, NY** (location caveat: results are a New York area capture, not a national or Pakistan capture; local-intent results and ordering may differ elsewhere). Source PDF: `screenshots/serp-real-estate-calculators-guides.pdf` (copied from the browser task output, 26 Dec 2026).
+
+**AI Overview: present.** It splits platforms by goal: homebuying/refinance, investing, and valuation. Cited platforms by goal: Bankrate, NerdWallet, Chase and Howard Hanna (buying/refinance); BiggerPockets, Investra and Checkmate (investing); Redfin and Reaixo (valuation). It includes a comparison table in free/freemium style. Page response: goal-based sections for buying/refinancing, investing, and valuing/selling, plus a comparison table of Crazy Estate Tools' own starting points. No competitor free/freemium pricing claim is copied or invented on the page; the comparison covers only this site's own tools and categories.
+
+**People Also Ask: GAP, saaf likha hai. Is live SERP par People Also Ask section aaya hi nahi.** There were no PAA questions to click-expand or collect from this SERP. Page response: the FAQ and inline questions are real user questions from competitor FAQ sections (section 3), and they are **not labelled People Also Ask anywhere on the page**. No scraped PAA is claimed.
+
+**People Also Search (8, asal capture):** app; free rental calculator; investment calculator free; BiggerPockets free; cash flow rental; BiggerPockets rental; value rental; long-term rental. Page response: rental, cash flow, investment calculator and long-term rental value themes are fitted into the Related section as balanced cards linked to this site's own categories. Brand terms (BiggerPockets) are evidence only and are not used as page headings or claims.
+
+**Google Autocomplete (sparse, themes):** toolkit; software; app free; for agent; for investors; for beginners; for first time buyers; closing costs; commission; worksheet pdf. Sparse capture, recorded as themes only, no volumes invented. Page response: audience section for beginners, first time buyers, agents and investors; toolkit wording in that section; honest browser-based note (no app download or software install needed, no app claimed); closing costs and commission in the goal/comparison/audience copy; worksheet theme in the free printable sheet.
+
+**Top organic results (9):** coachrealtors, cometce, estatepass, joehoms, roofstock, usetruecap, biggerpockets, reaixo, lendingstreet. **Weak slot hai:** small/weak tool sites sit at the top of this SERP alongside bigger names, so an exact-intent hub with working calculators and guides has a real opening. No domain rating numbers were captured, so none are claimed.
+
+## 2. AI Overview
+Pass 1 text search returned no AI Overview block. **Superseded:** the live SERP in section 1A has an AI Overview present, with the goal split and cited platforms recorded there. That live capture is the evidence used on the page.
+
+## 3. FAQ questions (12-15 asal user sawal, PAA nahi)
+**Gap, saaf:** the live SERP in section 1A par People Also Ask section aaya hi nahi, so there is no PAA capture for this page and none is claimed. The questions below are real user questions harvested from competitor FAQ sections and search-result headings in pass 1 (source named per question). They are used as FAQ and inline "Common questions" only, never labelled People Also Ask on the page. Page uses inline Common questions and 17 in FAQ (14 before the 26 Dec social pass, plus 3 from section 7 themes), drawn from this set plus brand questions.
+1. How much house can I actually afford? (CalcWorker FAQ; EvergreenCalc, CalculateBright headings)
+2. What is a good cap rate for a rental property? (CalcWorker FAQ; calculators.lbyte.app; calculatorboss.com; realestatecalculator.ai)
+3. Should I rent or buy? (CalcWorker FAQ)
+4. What is DSCR and why do lenders care about it? (CalcWorker FAQ)
+5. How does the BRRRR strategy work? (CalcWorker FAQ)
+6. Are real estate calculators a substitute for professional advice? (CalcWorker FAQ)
+7. What's the difference between cap rate and cash-on-cash return? (LandlordDoc FAQ; Quora answers)
+8. Should I use GRM or cap rate to compare rental properties? (LandlordDoc FAQ)
+9. What's the difference between DSCR and break-even ratio? (LandlordDoc FAQ)
+10. What numbers do I need to analyze a rental property? (LandlordDoc FAQ)
+11. How much cash do I need to close on a house? (calculatorboss.com FAQ)
+12. What percentage do sellers pay in closing costs? (calculatorboss.com FAQ)
+13. How are closing costs estimated for real estate transactions? (calculatars.com FAQ)
+14. Are online mortgage calculators accurate? (apneacalculator.com accuracy test heading)
+15. How accurate are closing cost calculators? (earcalculator.com FAQ)
+16. What are closing costs and how much should I expect? (realestatecalculator.ai FAQ)
+
+## 4. People Also Search
+**Asal capture (live SERP, section 1A):** app; free rental calculator; investment calculator free; BiggerPockets free; cash flow rental; BiggerPockets rental; value rental; long-term rental. Pass-1 related entities also used on the page: mortgage calculator with taxes and insurance, house affordability calculator, closing cost calculator, cap rate calculator, cash-on-cash return, debt service coverage ratio calculator, rent vs buy, home equity line of credit calculator, prorated rent, seller net proceeds.
+
+## 5. Google Autocomplete
+**Asal capture, sparse themes (live SERP pass, section 1A):** toolkit; software; app free; for agent; for investors; for beginners; for first time buyers; closing costs; commission; worksheet pdf. Recorded as themes only; no suggestion volumes or full letter-by-letter list is claimed. Locked-list keyword names are used for popular tools (section 8).
+
+## 6. Competitors (6 hubs opened with browser.open, 26 Dec 2026)
+Full-page screenshots of the 6 pass-1 competitors below: text capture only. Competitor screenshot capture update 26 Dec 2026 (live SERP top competitors): CometCE and JoeHoms CAPTURED as PDFs (section 6.7); headings/entities/SWOT below are from opened text.
+
+### 6.1 Blue Cantor (bluecantor.com) — search position 1, hub query
+Headings: Every real estate calculation in one place; Mortgage & Financing 12; Rental & Investment 13; Commercial Real Estate 2; Buying & Selling 6; Landlord Tools 4; Home & Renovation 6; How to use these calculators; Who Blue Cantor is for.
+Entities: mortgage, amortization, refinance, HELOC, PMI, DTI, cap rate, DSCR, cash-on-cash, BRRRR, seller net proceeds, prorated rent, vacancy.
+Angle: count-led (43), example numbers pre-filled, formula + worked example + "what the result does not include" under each tool, local-rule honesty, ad-supported.
+SWOT: S = clear category counts, honest exclusions, no signup. W = no guides depth visible on hub, no author/trust block, renovation tools dilute real estate finance intent. O = guides, worked-example content, trust signals. T = bigger hubs copying the count angle.
+Why it ranks (top-3 read): exact hub intent match, category structure mirrors query entities, every tool named in plain text on the hub.
+
+### 6.2 AmericaCalculator (americacalculator.com/real-estate) — position 2
+Headings: Real Estate Calculators — Free Investment Property Tools (2026); State Closing Cost Calculators; The Three Core Real Estate Investment Metrics; Cap Rate / Rental Yield / Cash-on-Cash / BRRRR; 2026 US Rental Market Snapshot; Investment Property Analysis Checklist.
+Entities: cap rate, rental yield, cash-on-cash, NOI, DSCR, GRM, city benchmarks, state transfer taxes.
+Angle: investor metrics first, benchmark tables, state-level closing cost pages, PDF checklists.
+SWOT: S = benchmark data, state pages, checklist. W = benchmark figures with thin sourcing on hub, rate-environment claims that date fast, emoji-heavy. O = sourced data with dates. T = stale benchmark claims hurting trust.
+Why it ranks: investor intent depth, state long-tail pages, metric comparison content beyond a tool list.
+
+### 6.3 NoiWise (noiwise.com) — position 3
+Headings: Run the numbers before you make the offer; Real estate investing; Home buying & mortgages; Personal finance; Popular guides; Why trust NoiWise.
+Entities: rental analysis, cap rate, cash-on-cash, DSCR, BRRRR, affordability, DTI, PMI, closing costs, points, HELOC, 1031, depreciation.
+Angle: built by an investor, not lead generation; transparent formulas; primary sources (IRS, CFPB, Fannie Mae, FHFA, Freddie Mac, HUD, Federal Reserve); privacy, runs in browser.
+SWOT: S = trust block, guides with worked examples, methodology. W = personal-finance section dilutes focus, smaller tool count. O = author proof, review dates per page. T = trust claims copied by competitors.
+Why it ranks: tools plus guides plus trust, exact entity coverage for investor and buyer intent in one hub.
+
+### 6.4 CalcWorker (calcworker.com/real-estate-calculators) — position 4
+Headings: The Complete Guide to Real Estate Calculators; Buying a home: know your payment before you fall in love; Investing: underwrite like a professional; How to pick the right tool; All 18 Real Estate Calculators; Real Estate Calculator FAQs; Sources & further reading (CFPB, Freddie Mac PMMS).
+Entities: PITI, affordability, rent vs buy, closing costs, FHA vs conventional, refinance break-even, cap rate, DSCR 1.2x, commission, prorated rent.
+Angle: journey order (which tool first, second, third), FAQ answers on hub, official sources cited.
+SWOT: S = decision-path content, FAQs, sources. W = only 18 tools, guide text before tool list. O = more tools, category hubs. T = thin tool count vs 43-tool rivals.
+Why it ranks: content depth and question coverage on the hub itself, not just links.
+
+### 6.5 Faro Labs (faro-labs.ai) — position 5
+Headings: Free Real Estate Calculators: Mortgage, Rental, Flip & More; Rental income and returns; Property value and rent; Mortgages and loans; Buying, renting, and selling a home; Flips, BRRRR, and quick rules; Rental market data by city (255 cities); Guides.
+Entities: cap rate, cash-on-cash, NOI, IRR, vacancy, break-even occupancy, HELOC, PMI, LTV, DSCR, debt yield, hard money, ARV, 70% rule, 1% rule, 50% rule.
+Angle: every formula shown, no signup, city data pages.
+SWOT: S = deepest entity coverage, city data. W = hub is mostly links, little explanatory content or trust block in capture. O = guides and worked examples on hub. T = data freshness across 255 cities.
+Why it ranks: entity breadth and programmatic city pages.
+
+### 6.6 LandlordDoc (landlorddoc.com/calculators) — investor query position 4
+Headings: All 28 free real estate calculators; Size up a deal; Finance it; BRRRR, flips and rehabs; Run your rentals; Taxes and selling; Which real estate investment calculator do you need?
+Entities: cash flow, cap rate, NOI, GRM, rental yield, DSCR, LTV, break-even ratio, ARV, vacancy, operating expense ratio, depreciation, 1031.
+Angle: question-led category names, formula shown beside every tool, FAQ comparisons.
+SWOT: S = formulas on hub, landlord-specific depth. W = investor/landlord only, no buyer journey. O = buyer tools. T = niche ceiling.
+Why it ranks: exact landlord intent, formula transparency.
+
+### 6.7 Competitor screenshot capture update — 26 Dec 2026 (live SERP competitors)
+Live competitor pages opened and captured as PDF in `screenshots/`:
+- CometCE (cometce.com/tools, live SERP position 2) — CAPTURED: `screenshots/competitor-cometce.pdf`. Hub of 22 calculators, one question per calculator card, no FAQ section on the hub.
+- JoeHoms (joehoms.com/real-estate-calculators, live SERP position 4) — CAPTURED: `screenshots/competitor-joehoms.pdf`. 6 calculators with advisory assumptions shown, no formal FAQ section.
+Read against our home: both captured live-SERP hubs are tool lists without FAQ depth; our home already carries a working calculator, 8 real categories with counts, goal sections, comparison table and FAQ (14 at that capture, 17 after the section 7 social pass), so no new content gap was found from this capture and no page change was made for it.
+
+Top-3 synthesis (Blue Cantor, AmericaCalculator, NoiWise): category structure with counts, tools named in text, one clear angle (honesty / benchmarks / trust), guides or checklists beside tools, no-signup and browser-run claims. CrazyEstateTools home takes: 8 real categories with counts, calculator working on the home itself, formula shown, low/typical/high range, trust placeholders honestly labelled. Categories were not changed to copy competitors (formula point 25); the 8 approved categories stand.
+
+## 7. Social research (direct capture, 26 Dec 2026, themes only, no fake quotes)
+Method: social.search for Facebook, Instagram and Threads (queries: mortgage calculator taxes insurance missing; closing costs surprise home buyer; rent vs buy affordability calculator; cap rate calculator confusion rental; cap rate rental property calculator mistake; closing costs cash to close surprise; escrow shortage mortgage payment increased), and browser.search site queries for reddit.com, quora.com, youtube.com, tiktok.com, linkedin.com, medium.com and x.com. Asal posts opened with browser.open: Quora affordability answer, YouTube hidden closing costs video, Medium 6 percent cap rate article (full text read). Titles and themes below are asal; no quote is invented and no post text is copied onto the page.
+
+### Platform by platform
+- Facebook: MILA (social.search). "7 PARTS OF A MORTGAGE PAYMENT" (Freddie Mac) https://www.facebook.com/FreddieMac/posts/pfbid032j1wbZ3yr6cR7ATeCPkVFqj714oFm6WXJWoWCmfT778BJMRf64F2DnH9yMmmFp1rl ; Guild Mortgage carousel on why a calculator estimate differs from the actual higher payment https://www.facebook.com/GuildMortgageHome/posts/pfbid0iZ9712kzWeC3VMfw7puji9AF6as6bWz2c1S2UnwDshD6ntP3qNNgvbnTfDWCmf2Yl ; "CALCULATORS LIE" headline post https://www.facebook.com/permalink.php?story_fbid=pfbid0H3uiNGoAQbw3CvBXWcAUtStuB66LfxDw48eaE1wdv2JycF4gnEpc6kqnbPrSRiGVl&id=61580158702668 ; Tax and Homes post: subtracting only the mortgage from rent is the error, operating expenses decide cash flow https://www.facebook.com/TaxandHome/posts/pfbid0jL2vbo7H2LzCzAvY93jW39nLQBtSkfxjMYx9auE3Gvwm3BVZcvrGvRxTZt18jqURl ; REI Nation reel on misuse of cap rates for single-family rentals https://www.facebook.com/reel/1674259417480376/
+- Instagram: MILA (social.search). "3 Things Homebuyers Misses When Calculating Their Mortgage Payment" (@pjvilardo) https://www.instagram.com/reel/DVmJnzYDjw7/ ; "YOUR CALCULATOR LEAVES OUT COSTS" (@jverraneault__nstar) https://www.instagram.com/reel/DhQimYHMCOx/ ; "Your calculator left out 2 big costs" / "P + I ONLY" (@ricksmortgages) https://www.instagram.com/reel/DhGIeeAgMWw/ ; "Why online MORTGAGE CACULATORS DON'T SHOW THE FULL PICTURE" (@thebesthomesteam) https://www.instagram.com/p/DJUI9eFO7p_/ ; escrow and mortgage payoff carousel (@thebudgetmom) https://www.instagram.com/p/DYNYe0ClFOk/ ; "Cap Rate Hid $144K From Your Rental" carousel (@realestateinvestortoolkit) https://www.instagram.com/p/DY7Np1UkpwV/ ; rent versus buy split-screen reel (@iamandrewrussell) https://www.instagram.com/reel/DgqJ36spex4/
+- Threads: MILA, thin (social.search). Payment calculator post showing principal and interest, taxes and insurance split (@mansamahatha888) https://www.threads.com/@mansamahatha888/post/DFc4q1AR3oU . Theme only: total payment breakdown, no new problem beyond Facebook/Instagram.
+- Quora: MILA, asal post opened. "How do you calculate if a mortgage is still affordable when property taxes and insurance premiums are rising faster than wages?" https://www.quora.com/How-do-you-calculate-if-a-mortgage-is-still-affordable-when-property-taxes-and-insurance-premiums-are-rising-faster-than-wages/answer/The-Real-Estate-Lender (judge by full payment not principal and interest, compare with take-home pay, stress test higher tax/insurance, re-run yearly). Also: "How do I calculate monthly mortgage payments, including property taxes and insurance?" https://www.quora.com/How-do-I-calculate-monthly-mortgage-payments-including-property-taxes-and-insurance/answer/Factaxy ; first-time buyer tips with closing costs 3 to 4 percent and private mortgage insurance https://www.quora.com/What-is-the-best-advice-for-new-home-owners
+- YouTube: MILA, asal post opened. "The HIDDEN Costs of Buying a Home (Don't Make This Mistake!)" https://www.youtube.com/watch?v=uLUtp-45H8c (down payment saved, closing costs surprise, prepaids and escrow cushion the biggest surprise, Loan Estimate review). Also: "The Mortgage Payment Mistake Buyers Ignore" https://www.youtube.com/watch?v=w_JVaONkWXk ; "Rent vs. Buy a Home at 7% Rates? The Math Flips in One Exact Year" https://www.youtube.com/watch?v=vOo4AAb2fPs (unrecoverable ownership costs, closing plus selling costs, break-even year); "Tips for Mortgage Calculation" https://www.youtube.com/shorts/uaY_7-Hgves (generic tax/insurance assumptions, ballpark versus specific house)
+- TikTok: MILA, weak/promotional mix. "Most first-time buyers make these 3 mistakes" including forgetting closing costs (@abel.the.realtor) https://www.tiktok.com/@abel.the.realtor/video/7614181145919491341 ; down payment assistance post stating it does not cover closing costs (@closewithbri) https://www.tiktok.com/@closewithbri/video/7623163866058362143 ; maintenance fund 1 percent of home value per year (@ryanwheelermortgagepro) https://www.tiktok.com/@ryanwheelermortgagepro/video/7678470461654568205 . Note: most other TikTok results were program promotion (zero down, buydowns, credits), recorded as theme only, not used as facts.
+- LinkedIn: MILA. "Avoid Cap Rate Mistakes in Real Estate Investing" https://www.linkedin.com/posts/calcmoney_a-300000-duplex-generating-16496-in-noi-activity-7492477126995144705-QOf_ (subtracting mortgage or dividing by down payment inflates return); "Don't Rely on Zillow's Mortgage Calculator for Accurate Numbers" https://www.linkedin.com/posts/davidgoldbergmortgage_stop-relying-on-zillows-mortgage-calculator-activity-7494059074729406464-pnW- (generic calculator misses tax, insurance, dues, private mortgage insurance, credit, loan program); California total housing payment post https://www.linkedin.com/posts/arjunmortgage_bayarearealestate-sanfrancisco-mortgageadvice-activity-7494069576889012224-qfQy (supplemental tax bill after reassessment, real insurance higher than quote, escrow shortages, special assessments)
+- Medium: MILA, asal post opened. "A 6% Cap Rate Rental That Still Loses Money: How to Check Cash Flow Before You Buy" https://medium.com/@mesiz/a-6-cap-rate-rental-that-still-loses-money-how-to-check-cash-flow-before-you-buy-0d4f90f073a8 (cap rate positive, cash flow negative after mortgage and reserve, break-even occupancy, listing rent versus market rent). Also: "Why the 1% Rule Stops Working Once You Run the Real Numbers" https://medium.com/@northlinestudio/why-the-1-rule-stops-working-once-you-run-the-real-numbers-37721857fcee ; "Cap Rate vs Cash-on-Cash vs DSCR: Which to Use" https://rahakit.medium.com/cap-rate-vs-cash-on-cash-vs-dscr-which-to-use-8adcb92a7453
+- Reddit: NAHI MILA direct. site:reddit.com query returned no results in this tool, and a general reddit escrow query returned non-Reddit pages only. Gap rakha hai; earlier secondary summary (apneacalculator) is not presented as a Reddit capture and no Reddit theme is claimed from it in this pass.
+- X: NAHI MILA. site:x.com query returned no results. Gap rakha hai, invent nahi.
+
+### Asal problem themes (10) and page response
+1. Calculator shows principal and interest only; taxes, insurance, private mortgage insurance and dues left out (Instagram, Facebook, LinkedIn, Quora). Already on page: total payment stack, inline question, FAQ. No change needed.
+2. Generic calculator assumptions do not match the specific house, county tax, insurance quote, credit or loan program (LinkedIn, YouTube). Already on page: why calculators differ FAQ, replace planning figures. No change needed.
+3. Affordability judged on gross pay and approval limit, not take-home pay and full payment (Quora, LinkedIn). Partly on page (28/36 rule). ADDED: stress test against take-home pay in new section.
+4. Taxes and insurance rise after buying, so a fixed rate payment still rises; escrow shortage spreads over the next year (Quora, Instagram escrow carousel, LinkedIn). NOT on page before. ADDED: "When a fixed rate payment still rises" section plus FAQ.
+5. Reassessment after purchase and supplemental tax bill months after closing (LinkedIn California post). NOT on page before. ADDED in same section, worded as some places, no state claim copied.
+6. Closing costs surprise beyond the down payment, prepaids and escrow cushion at closing (YouTube opened, TikTok, Quora). Already on page: closing ranges, cash to close, prepaids. No change needed.
+7. Rent versus buy decided on monthly payment versus rent, ignoring interest, maintenance, buying and selling costs and years stayed (YouTube, Instagram). NOT on page before. ADDED: full-cost rent versus buy lines in new section plus FAQ.
+8. Cap rate formula errors: mortgage subtracted inside net operating income, or net operating income divided by down payment (LinkedIn, Medium, Facebook). Already on page: four steps, cap rate versus cash-on-cash FAQ. No change needed.
+9. Good cap rate but negative cash flow after mortgage and reserves; break-even occupancy near full rent (Medium opened, Instagram). NOT explicit on page before. ADDED: inline Common question plus FAQ.
+10. Rules of thumb and listing rent trusted instead of full expenses and market rent (Medium, Facebook, Instagram). Already on page: 1 percent and 50 percent rule question, vacancy and reserves. No change needed.
+
+Page change from this pass: one new H3 section in Buying, Offers and Closing (fixed rate payment rises, escrow shortage, reassessment, stress test, rent versus buy full cost), one inline Common question (cap rate versus negative cash flow, break-even occupancy), and 3 FAQ questions with matching schema (payment up on fixed rate, years to beat renting, good cap rate still losing money). No social quote, author name or platform claim was put on the page.
+
+## 8. Keyword map (locked list: real-estate-primary-keywords-work-first-2026-12-09__3.csv)
+Primary: crazy estate tools (brand) + real estate calculators hub intent. Not a locked-list row; home page, per plan. No volume claimed for the brand.
+Secondary (H2 level, category/hub phrases built from locked-list entities):
+- real estate calculators (hub intent phrase; observed in every competitor title)
+- mortgage, loans and refinance (category, 67 pages)
+- home equity and home equity line of credit calculators (category, 44 pages)
+- rental, investment and property management calculators (category, 23 pages)
+Tertiary / related (real locked-list rows, volume US / KD / SERP code; each has or will have its own page, so home links or names them, never competes as a full page):
+- heloc calculator — 34,000 / KD 14 / code 0
+- fha loan calculator — 15,000 / KD 18 / code 0
+- cap rate calculator — 13,000 / KD 3 / code 1
+- va loan calculator — 11,000 / KD 14 / code 0
+- prorated rent calculator — 9,200 / KD 9 / code 1
+- commercial mortgage calculator — 8,300 / KD 13 / code 20
+- mortgage recast calculator — 7,800 / KD 2 / code 1
+- reverse mortgage calculator — 8,800 / KD 12 / code 0
+- first lien heloc calculator — 5,500 / KD 2 / code 3 (sample tool page, linked)
+- what does contingent mean in real estate — 15,000 / KD 4 / code 0 (sample guide page, linked)
+- commercial real estate agent — 3,200 / KD 5 / code 3 (sample service page, linked)
+- real estate market — 39,000 / KD 7 / code 0 (info, category coverage)
+Variations used in copy: property calculators, property numbers hub, mortgage payment calculator, home equity line of credit, total monthly payment, cash to close, net operating income, debt service coverage ratio. Full term names on page, abbreviations expanded at first use.
+
+### Heading map H1-H6
+- H1: Crazy Estate Tools (primary brand phrase only)
+- H2 (secondary, 4): Real Estate Calculators; Mortgage, Loans and Refinance, and Every Other Property Category; Home Equity and Home Equity Line of Credit Calculators; Rental, Investment and Property Management Calculators. Utility H2s after content: Free PDF and Paid Checklist Kit; Frequently Asked Questions About Crazy Estate Tools; Related Crazy Estate Tools Pages; Get New Calculators by Email; About This Page.
+- H3 (tertiary): Real Estate Calculators and Guides by Goal (Buying a Home or Refinancing / Investing in Rental Property / Valuing and Selling a Property, from the live AI Overview goal split); Compare the Calculator Starting Points (comparison table, own tools only); For Beginners, First Time Buyers, Agents and Investors (autocomplete audience themes); 8 category names; 8 popular tool names; First lien home equity line of credit calculator; Cap rate calculator and cash-on-cash return; Debt service coverage ratio; Vacancy, repairs and management reserves; Buying, Offers and Closing Cost Ranges; Low, typical and high payment range; PDF/kit/video cards; 8 related page cards (including rental cash flow, free rental calculator, investment property calculator and long-term rental value themes from People Also Search).
+- H4-H6: not used on home; card and question structure carries detail without deeper nesting. Recorded honestly rather than forced.
+
+## 9. Facts, formulas and sources used on page
+- Plan counts: 365 total, 8 categories 67/56/49/46/44/42/23/23, 84 tools / 243 guides / 23 services (approved plan file, 25 Dec 2026).
+- Mortgage formula: standard amortization, M = P x r / (1 - (1+r)^-n). Worked example computed and verified: $400,000 price, 20% down, $320,000 loan, 6.5% assumption, 30 years = $2,022.62 principal and interest (shown $2,023); plus $4,400/yr tax and $1,800/yr insurance = $2,539.28 total (shown $2,539). Low 6.0% = $1,918.56 P&I; high 7.0% = $2,128.97 P&I. Total interest at 6.5% = $408,142. Cash to close range $88,000 / $94,000 / $100,000 at closing costs 2 / 3.5 / 5 percent of price plus $80,000 down.
+- Total payment composition and escrow: Consumer Financial Protection Bureau, "principal and interest payment vs total monthly payment" (reviewed Nov 2026 in capture) and CFPB homebuying guidance. Named on page.
+- Closing costs 2-5 percent planning range: multiple calculator guides in capture (earcalculator, calculatars, realestatecalculator.ai, heimloan, apneacalculator); base disagreement (price vs loan) shown in table, not hidden.
+- Private mortgage insurance 0.3-1.5 percent of loan per year: apneacalculator / fincalc captures; typical 0.5 percent used only as the calculator estimate when down payment is under 20 percent, labelled estimate.
+- Property tax planning figure about 1.1 percent, range under 0.5 to over 2 percent by state: affordability calculator captures; page tells visitor to use the real county bill.
+- 28/36 rule: affordability captures (EvergreenCalc, CalculateBright, CalcWorker FAQ).
+- Cap rate, NOI, cash-on-cash, DSCR definitions: competitor and Quora/LinkedIn/Medium captures, standard formulas; no market benchmark claimed as fact on page.
+- No live rate, listing, agent/lender matching, review, or price claim anywhere on page. Gumroad kit, free PDF file, video, author, reviewer, contact email, email provider: owner placeholders, labelled on page.
+
+## 10. Gaps carried forward (honest list)
+Fulfilled by the live SERP pass (section 1A): SERP PDF capture (`screenshots/serp-real-estate-calculators-guides.pdf`), AI Overview present with goal split, People Also Search 8, autocomplete themes, top organic 9 and weak-slot read.
+1. People Also Ask: **is SERP par section aaya hi nahi** (section 1A). No PAA capture exists for this page; FAQ questions come from competitor FAQ sections (section 3) and are not labelled PAA on the page.
+2. SBMM box: not available in either pass; no SBMM related keywords, long-tail or PAA data claimed. Gap rakha hai, invent nahi.
+3. Social direct capture (section 7, 26 Dec 2026): Facebook, Instagram, Threads, Quora, YouTube, TikTok, LinkedIn and Medium captured with asal post titles and URLs. Reddit and X direct capture NAHI MILA (site queries returned no results). Gap rakha hai, invent nahi.
+4. Competitor full-page screenshots: CometCE and JoeHoms CAPTURED 26 Dec 2026 (`screenshots/competitor-cometce.pdf`, `screenshots/competitor-joehoms.pdf`, section 6.7). The 6 pass-1 competitors in sections 6.1-6.6 remain text capture only; no screenshot gap is claimed for CometCE/JoeHoms.
+5. Domain rating numbers for the weak slot: not captured, none claimed; weak slot read is from the small tool sites at the top of the live SERP.
+6. Location caveat: live SERP captured with browser location Farmingdale, NY; ordering may differ in other locations.
+7. Owner lane: Gumroad listing and price, free PDF file, video, named author/reviewer, contact email, email provider.
