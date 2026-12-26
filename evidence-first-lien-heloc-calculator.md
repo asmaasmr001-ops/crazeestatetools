@@ -10,7 +10,7 @@ Date: 26 Dec 2026. Formula: Master 50-Point (26 Dec 2026). Plan: 365 pages, Home
 - Autocomplete themes: all in one, excel, rates, vs mortgage, pros and cons, lenders, velocity banking, extra payments, what is / how does it work.
 - Top organic (9 captured, 10th not): 1 firstlienheloc.com AS14, 2 replaceyouruniversity AS23, 3 heloccalculator.org AS16, 4 Bank of America AS84, 5 gapfunded AS17, 6 forwardmortgagegroup AS8, 7 Bankrate AS78, 8 calculator.net AS91, 9 YouTube.
 - Weak slot: STRONG. Positions 1, 2, 3, 5, 6 are low-authority exact-match pages. Page angle: exact calculator plus keep-mortgage comparison, extra payments, velocity banking honesty, risks and fees in one place.
-- Still GAP: SBMM box not captured; direct social platform capture not done (themes only, no fake quotes). Competitor screenshot capture 26 Dec 2026: firstlienheloc.com and replaceyouruniversity.com captured (see Competitor screenshot capture update below); heloccalculator.org returned 404, screenshot gap with that reason.
+- SBMM: free plan daily limit reached (asal wajah, update neeche); direct social platform capture not done (themes only, no fake quotes). Competitor screenshot capture 26 Dec 2026: firstlienheloc.com and replaceyouruniversity.com captured (see Competitor screenshot capture update below); heloccalculator.org returned 404, screenshot gap with that reason.
 
 ## Keyword map (locked list: real-estate-primary-keywords-work-first-2026-12-09__3.csv)
 - Primary (row #16, Tool): first lien heloc calculator — Volume US 5,500, KD 2, SERP code 3 (very easy), source calculator.net;seed.
@@ -48,7 +48,7 @@ Date: 26 Dec 2026. Formula: Master 50-Point (26 Dec 2026). Plan: 365 pages, Home
 - AI Overview: PRESENT in live SERP, see update above. Earlier browser.search pass returned none; superseded.
 - People Also Search: CAPTURED live (8), see update above. Earlier pass had none; superseded.
 - Autocomplete: CAPTURED live themes, see update above. Earlier pass had none; superseded.
-- SBMM box: GAP — not available in this session. Locked list volumes/KD/codes used instead.
+- SBMM box: nahi mila, asal wajah free plan daily limit (26 Dec update neeche). Locked list volumes/KD/codes used instead.
 
 ## PAA 12–15 (honest source note)
 Live Google PAA captured 26 Dec 2026 (15 asal sawal, update above); page inline 7 aur FAQ usi asal PAA par based hain. Neeche wali purani list competitor FAQ headings se thi, ab superseded hai:
@@ -84,7 +84,7 @@ Live competitor pages opened and captured as PDF in `screenshots/`:
 Read against our page: both captured top competitors are calculator-first with no FAQ and thin or no education content. Our page already covers inputs explained, results reading, FAQ 15 from live PAA, risks and fees, so no new content gap was found from this capture and no page change was made for it.
 
 ## Gaps summary (honest)
-Live SERP PDF, AI Overview, PAA, People Also Search, Autocomplete: CAPTURED 26 Dec 2026 (update above). Competitor screenshots: firstlienheloc.com and replaceyouruniversity.com CAPTURED; heloccalculator.org GAP (404). Still gap: SBMM box, direct social platform capture. Gumroad free PDF + paid kit, author/reviewer/contact, video, email provider: placeholders for owner. Push: not done (token 401).
+Live SERP PDF, AI Overview, PAA, People Also Search, Autocomplete: CAPTURED 26 Dec 2026 (update above). Competitor screenshots: firstlienheloc.com and replaceyouruniversity.com CAPTURED; heloccalculator.org GAP (404). SBMM asal wajah + kal reset recheck neeche; direct social platform capture baad wale social mining update mein hai. Gumroad free PDF + paid kit, author/reviewer/contact, video, email provider: placeholders for owner. Push: not done (token 401).
 
 ## Social mining update — 26 Dec 2026 (asal titles/themes, no fake quotes, opinion invent nahi)
 Method: social.search (Facebook/Instagram/Threads index) + browser.search site: queries per platform + browser.open asal for YouTube, LinkedIn, Medium. Titles/captions below are as returned; themes paraphrased, no quote presented as user words on page. Dave Ramsey material recorded as criticism themes only; page does not attribute an invented opinion, it answers underlying verified risks.
@@ -105,3 +105,32 @@ Method: social.search (Facebook/Instagram/Threads index) + browser.search site: 
 
 ### Page fit (uncovered only)
 Already covered before: variable whole balance, freeze, fees, redraw, qualification, home at risk, surplus does work. Added 26 Dec in risks section: "Velocity Banking Claims to Test Before You Believe a Payoff Date" with chunk-divided-by-surplus check ($10,000 / $1,100 = about 9.1 months before interest, arithmetic only) plus 8 cards: thin surplus, low fixed rate, interest only, credit card behaviour, coaching/software/refinance fees, emergency savings outside, front-loaded secret rate myth, lender availability. No FAQ/H1/title/meta change, no social quote, no Ramsey opinion invented, calculator untouched.
+
+## SBMM + naye PAA/PAS update — 26 Dec 2026 (raat)
+### SBMM asal result
+- 26 Dec 2026 ko SBMM free plan ki daily limit reached thi, har keyword par. Panel ne volume, KD, related keywords aur long-tail keywords nahi dikhaye.
+- Is liye is page ke liye SBMM se koi naya volume/KD/related/long-tail number nahi liya gaya aur kuch invent nahi kiya gaya. Page par maujood numbers locked keyword list aur worked-example assumptions hi hain.
+- Page par SBMM ka naam nahi hai (checked: page text mein 0).
+- Kal, 27 Dec 2026, limit reset ke baad dobara check karna hai: primary "first lien heloc calculator" ka volume/KD, related aur long-tail panel. Tab tak ye gap asal wajah ke saath open hai.
+
+### Naye PAA (26 Dec relayed)
+what is first lien; downside of a first lien HELOC; payment on a $50k HELOC; can you have 2 first lien HELOCs; is a first lien HELOC a good idea; risks; pay off mortgage with a first lien HELOC; first lien HELOC rate; best first lien HELOC rate today; how much on a $300k house; $100k HELOC trick; pay off $100k HELOC quickly.
+- Pehle se covered: what is / how it works (inline card + FAQ), downside + risks (negatives FAQ, trap FAQ, risks section), pay off mortgage faster (FAQ + velocity section), rate / best rate today (good rate FAQ: page koi live/best rate claim nahi karta, user apna lender quote enter karta hai aur +2 points stress test hai).
+- Cover nahi tha, ab page par fit kiya: $50k payment example, $300k house how much, 2 first lien, $100k trick warning, good idea sawal.
+
+### Naye PAS (26 Dec relayed)
+excel; reddit; free; mortgage; pros and cons; amortization; best; FNBA.
+- Covered: free (free PDF worksheet + free calculator), mortgage comparison (vs mortgage section), pros/cons (negatives, trap, risks, good idea FAQ), amortization (amortization comparison H3 + repayment payments).
+- Record only, page par claim nahi: excel (koi Excel download page par nahi hai, free PDF worksheet hai), reddit (koi Reddit thread/quote page par nahi; social mining update mein Reddit GAP recorded hai), best / FNBA (koi lender best nahi kaha gaya, FNBA ka naam/rate page par nahi, live rate claim nahi).
+
+### Page changes 26 Dec raat (FAQ count nahi barhaya)
+- Scenarios section mein 2 balanced cards: "Payment on a $50,000 HELOC balance" aur "How much can you borrow on a $300,000 house?".
+- Amortization comparison ke baad paragraph: "Can you have two first lien HELOCs on the same home? No..." (only one loan first position; second line = second lien; alag properties alag first lien).
+- Velocity claims section mein paragraph: "The $100,000 HELOC trick warning" (debt erase nahi hota, variable line par move hota hai, ghar secured; quickly payoff surplus par depend karta hai).
+- FAQ badla, count wahi 15: "What are the cons of a HELOC?" (negatives ka duplicate) hata kar "Is a first lien HELOC a good idea, and what are the risks?" Visible FAQ aur FAQ schema exact same question/answer (verified script se).
+- H1/title/meta/direct answer/calculator unchanged. Koi live/best rate claim nahi; 7 percent har jagah assumed worked example likha hai.
+
+### Math verification (independent compute, Python)
+- $50,000 at assumed 7%: interest only $291.67 -> about $292/month. Repayment: 10y $580.54 -> $581, 15y $449.41 -> $449, 20y $387.65 -> $388.
+- $300,000 house max line: 75% = $225,000; 80% = $240,000; 85% = $255,000; 90% = $270,000. Example: $255,000 - $200,000 payoff = $55,000 available before financed costs.
+- $100,000 at assumed 7%: interest only $583.33 -> about $583/month (page ke vs-mortgage example se match). $100,000 / $1,000 monthly surplus = 100 months before interest and fees.
