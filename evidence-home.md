@@ -1,8 +1,23 @@
 # CrazyEstateTools Home — Evidence File (26 Dec 2026)
 
-Page: `index.html` (home sample, Master 50-Point Formula). Status: sample for Sayyed check. Not approved, not pushed (GitHub token 401 blocked, per task), not live.
+Page: `index.html` (home sample, Master 50-Point Formula). Status: sample for Sayyed check. Not approved. Pushed to GitHub repo asmaasmr001-ops/crazeestatetools 26 Dec 2026, not deployed live yet.
 
 Method, stated first: two passes. Pass 1 (earlier 26 Dec 2026) used `browser.search` and `browser.open` text capture for competitor and social research, recorded in sections 1 and 6 to 9. Pass 2 (26 Dec 2026) is the **asal live Google SERP** for the intent "real estate calculators and guides", browser location Farmingdale, NY, captured as a PDF and copied to `screenshots/serp-real-estate-calculators-guides.pdf`. The live SERP evidence is section 1A below and supersedes pass-1 gap lines for AI Overview, People Also Search, autocomplete and the SERP screenshot. Competitor screenshot capture 26 Dec 2026: CometCE and JoeHoms captured (section 6.7). Pass 3 (26 Dec 2026) is direct social mining (section 7): Facebook, Instagram and Threads via social.search, plus site searches for Reddit, Quora, YouTube, TikTok, LinkedIn, Medium and X, with asal posts opened where found. Still missing and not invented: SBMM box, and direct Reddit and X capture (section 10). Page screenshots (desktop and mobile) are in `screenshots/` from the rendered check.
+
+## 0. Primary keyword correction, 26 Dec 2026 (Sayyed faisla)
+
+**Brand "Crazy Estate Tools" keyword nahi hai, primary nahi hoga.** Purani brand-primary approach correction hai. Home primary keyword final: **real estate calculator** (singular). Mortgage calculator alag separate page hoga, home primary nahi. H1 sirf "Real Estate Calculator", title primary front, brand logo/eyebrow/footer mein hai.
+
+### Live Google SERP, "real estate calculator", 26 Dec 2026
+SERP PDF: `screenshots/serp-real-estate-calculator.pdf`.
+- **AI Overview:** mid-SERP present. Headings Online Calculators by Goal aur Handheld Real Estate Calculators. Affordability widget 28/36 debt-to-income guidelines, principal interest taxes insurance itemization. Sources Calculator.net, MortgageCalculator.org, Zillow. Handheld section Calculated Industries models aur prices. Page response: calculator mein taxes/insurance itemization plus 28/36 affordability check inputs ke saath, online vs handheld H3, koi handheld product price claim page par nahi.
+- **People Also Ask: GAP.** Box 3 loads mein aaya hi nahi. FAQ 17 (Sayyed ne 17 rakhnay ka kaha) asal user sawal hain, PAA label bilkul nahi.
+- **People Also Search (8):** free, investment, profit, with taxes, rental, commission, mortgage payoff, mortgage payment. Page response: H2 Free Real Estate Calculator With Taxes and Insurance, H2 Real Estate Calculator for Investment, Rental and Commission, mortgage payment/payoff card planned separate page note ke saath.
+- **Autocomplete themes:** free, online, app, rental property, mortgage, texas, uk, zillow; for investors, rental, agents, flip, formula; commission, cap rate, commercial; roi, return, rent, refinance.
+- **Top organic (9):** calculator.net real estate calculator, Zillow mortgage, mortgagecalculator.org, Bankrate, FHFA house price index, Bank of America, Ramsey, financialmentor, Illinois basic. Weak slot: financialmentor AS41 exact title, FHFA intent mismatch, mortgagecalculator.org AS62. Winners title pattern short exact match plus Free benefit. Page title: "Real Estate Calculator: Free Payment and Returns 2027" (53 chars), meta 154.
+- **Intent split:** exact mortgage payment/affordability primary, near investment/rental, different handheld device purchase. Page teeno cover karta hai, handheld sirf comparison, koi sale claim nahi.
+- Secondary map: free real estate calculator, real estate calculator with taxes, real estate investment calculator, rental property calculator, real estate commission calculator, mortgage payment calculator (separate page planned), mortgage payoff calculator. Tertiary: cap rate, cash-on-cash, roi, return, flip, commercial, formula, for investors/agents.
+- Gaps barqarar: SBMM box nahi, Reddit/X direct social gap, PAA box aaya nahi.
 
 ## 1. Primary intent and SERP capture
 
