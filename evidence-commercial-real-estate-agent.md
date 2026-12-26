@@ -10,7 +10,7 @@ Date of capture: 26 December 2026. Method: `browser.search` text results + `brow
 - Autocomplete themes: mostly city names, plus average salary, agreement, hiring, how to become, how much do they make, what do they do.
 - Top organic (9 captured): 1 nycommercialrealestatebroker AS12, 2 LoopNet AS48, 3 Crexi AS59, 4 YouTube, 5 commercialrealestatebrokerage AS16, 6 Marcus and Millichap AS67, 7 commercialrealestateagents AS30, 8 CBRE AS55, 9 Facebook group.
 - Weak slot: exact-match low-authority pages at positions 1, 5 and 7, but local intent is strong. Page angle: national vetting guide plus commission estimator, near-me checklist (verify local license, submarket deals), salary and career intent answered without hijacking the service page.
-- Still GAP: SBMM box not captured; direct social platform capture not done (Facebook group ranks but no posts mined; no fake quotes). Competitor screenshots: LoopNet captured; Crexi /brokers redirected to homepage and nycommercialrealestatebroker.com was unreachable, both gaps with reasons.
+- Still GAP: SBMM box not captured, asal wajah section 9 mein hai (26 Dec free plan daily limit reached har keyword par, panel ne volume/KD/related/long-tail kuch nahi dikhaya; kal 27 Dec reset ke baad dobara check); direct social platform capture not done (Facebook group ranks but no posts mined; no fake quotes). Competitor screenshots: LoopNet captured; Crexi /brokers redirected to homepage and nycommercialrealestatebroker.com was unreachable, both gaps with reasons.
 
 ## 1. SERP capture (primary keyword: commercial real estate agent)
 
@@ -36,7 +36,7 @@ Supporting searches run the same day:
 - Exact intent: only result 1 (KDS vetting guide) fully matches a national "find and vet an agent" intent. Result 4 is exact keyword but one city (Torrance, CA) local service page with thin, repeated copy.
 - Near intent: result 2 is a job listing (career intent), result 3 is a Hamburg local firm (wrong country for a US page).
 - Different intent seen in supporting searches: commission and who pays, how to choose or interview, agent vs broker license, salary and how to become one.
-- Weak slot: YES, clear. A 4-result set with a job post and a foreign local page in the top results, plus thin local pages, is a weak SERP. This matches the locked list SERP code 3 (very easy). No domain authority or DR numbers were captured (gap: no Ahrefs or SBMM access in this pass), so weakness is judged from result quality and intent match only, and Sayyed's code 3 stays the authority.
+- Weak slot: YES, clear. A 4-result set with a job post and a foreign local page in the top results, plus thin local pages, is a weak SERP. This matches the locked list SERP code 3 (very easy). No domain authority or DR numbers were captured (gap: no Ahrefs numbers in this pass, aur SBMM par 26 Dec free plan daily limit reached tha, section 9), so weakness is judged from result quality and intent match only, and Sayyed's code 3 stays the authority.
 - Winners' title pattern: "Finding Commercial Real Estate Agents: What to Look For & How to Vet Them", "Commercial Real Estate Agent [City]", job title format. Pattern = primary keyword plus vetting or city modifier. Our title follows keyword plus guide plus year: "Commercial Real Estate Agent Guide 2027 | CrazyEstateTools" (58 characters).
 
 ### AI Overview
@@ -69,7 +69,7 @@ CAPTURED live (8), see update above. Related terms also come from the locked key
 CAPTURED live themes (mostly city names plus salary, agreement, hiring, how to become), see update above. Variations on the page also come from competitor language.
 
 ### SBMM box
-Not captured (gap, no SBMM access in this pass).
+Not captured. Asal wajah, 26 Dec 2026 attempt: SBMM free plan daily limit reached on every keyword tried, panel showed no volume, no KD, no related keywords and no long-tail suggestions. Koi number invent nahi kiya gaya. Kal 27 Dec 2026 ko daily limit reset ke baad dobara check karna hai (reset ka exact time confirm nahi). Detail section 9 mein hai.
 
 ## 2. Competitors opened (6 pages read in full text)
 
@@ -205,7 +205,7 @@ Category note: plan mapping puts this page in Investment and Commercial (23 page
 
 ## 7. Gaps summary (honest)
 
-- Live SERP PDF, AI Overview, PAA, People Also Search, Autocomplete captured 26 Dec 2026. Competitor screenshot capture update 26 Dec 2026: LoopNet CAPTURED (`screenshots/competitor-loopnet.pdf`) — H1 "Find a Commercial Real Estate Broker", directory/broker search page, no FAQ section and no calculator. Crexi — GAP: `/brokers` redirected to the homepage, so the ranking broker page could not be captured as shown on the SERP. nycommercialrealestatebroker.com (SERP position 1) — GAP: site unreachable on direct open, no screenshot captured. Read against our page: the captured directory competitor offers search only, with no commission estimator, vetting checklist or FAQ; our page already covers those, so no new content gap was found and no page change was made for this capture. Still gap: SBMM box, Crexi and nycommercialrealestatebroker.com competitor screenshots (reasons above).
+- Live SERP PDF, AI Overview, PAA, People Also Search, Autocomplete captured 26 Dec 2026. Competitor screenshot capture update 26 Dec 2026: LoopNet CAPTURED (`screenshots/competitor-loopnet.pdf`) — H1 "Find a Commercial Real Estate Broker", directory/broker search page, no FAQ section and no calculator. Crexi — GAP: `/brokers` redirected to the homepage, so the ranking broker page could not be captured as shown on the SERP. nycommercialrealestatebroker.com (SERP position 1) — GAP: site unreachable on direct open, no screenshot captured. Read against our page: the captured directory competitor offers search only, with no commission estimator, vetting checklist or FAQ; our page already covers those, so no new content gap was found and no page change was made for this capture. Still gap: SBMM box (26 Dec free plan daily limit reached har keyword par, volume/KD/related/long-tail panel mein nahi aaya, kal 27 Dec reset ke baad dobara check, section 9), Crexi and nycommercialrealestatebroker.com competitor screenshots (reasons above).
 - No platform-native social posts captured; themes only, no quotes.
 - No domain authority numbers; weak slot judged from result quality plus Sayyed code 3.
 - Author, contact email, Gumroad price and listing, video: owner placeholders on the page.
@@ -243,3 +243,58 @@ Method: `social.search` (Instagram, Facebook, Threads index, 50 results, top 20 
 ### Page change from this mining
 
 Added one section, Real Problems Clients and New Agents Run Into, with six balanced cards (commission shock, lease fee on total term, gross versus take-home, first year ramp, tenant rep incentives, everyone called broker) plus a difficulty note, placed before the FAQ, with a table of contents link. Only uncovered material was added. No agent matching, listing or local office claim. No push was made.
+
+
+## 9. SBMM attempt aur naye PAA/PAS update, 26 Dec 2026
+
+### SBMM asal result (invent kuch nahi)
+
+- 26 Dec 2026 ko SBMM check kiya gaya. Har keyword par free plan daily limit reached aaya.
+- Panel ne volume nahi dikhaya, KD nahi dikhaya, related keywords nahi dikhaye, long-tail suggestions nahi dikhayi. Is liye is page ke liye koi SBMM number capture nahi hua aur koi number invent nahi kiya gaya.
+- Section 5 ke volume/KD/SERP code locked keyword CSV se hain. Woh SBMM se verified nahi hain, ye farq record mein saaf rahe.
+- Agla step: kal 27 Dec 2026 ko daily limit reset ke baad dobara check. Reset ka exact time confirm nahi hai, is liye koi time claim nahi kiya gaya.
+- SBMM ka naam visitor page par nahi hai. Ye sirf evidence record hai.
+
+### Naye PAA themes (8) aur People Also Search themes (7)
+
+Ye themes 26 Dec 2026 ko shorthand mein relay hue. Neeche wording normalized hai, verbatim Google wording ka claim nahi hai.
+
+People Also Ask themes:
+1. How much does a commercial real estate agent make?
+2. What does a commercial real estate agent do?
+3. Is commercial real estate good money?
+4. How do you become a commercial real estate agent?
+5. Commercial vs residential real estate agent.
+6. Is commercial real estate a good career?
+7. Top commercial real estate agents.
+8. How to find a commercial real estate agent.
+
+People Also Search themes: commercial real estate agent near me; jobs; salary; license; agent vs broker; commission; certification.
+
+### Coverage mapping (pehle kya tha, ab kahan hai)
+
+| Theme | Pehle page par | Is update ke baad |
+|---|---|---|
+| Make how much | FAQ 1 aur inline card | Waisa hi, koi change nahi |
+| Does what | What a Commercial Real Estate Agent Does section | Inline card bhi add, ab 8 inline cards balanced 4 plus 4 |
+| Good money | FAQ aur inline card | Waisa hi |
+| Become | FAQ, inline card, career section | Waisa hi |
+| Commercial vs residential | Sirf partial, broker vs agent table aur make-more FAQ | Naya card: Commercial vs Residential Real Estate Agent |
+| Good career | Sirf partial, good money, hard to become, struggle | Naya card: Is Commercial Real Estate a Good Career? |
+| Top agents | Sirf partial, biggest company aur big 4 FAQ | Naya card: How to Check Top Commercial Real Estate Agents, koi ranking claim nahi |
+| Find agent | Sirf partial, how to choose aur near me section | Naya card: How to Find a Commercial Real Estate Agent, koi matching ya listing claim nahi |
+| Near me, jobs, salary (PAS) | Near me section heading aur paragraph | Waisa hi |
+| License (PAS) | Verify the License section, 5 steps | Naya card bhi: What License Does a Commercial Real Estate Agent Need? |
+| Vs broker (PAS) | Broker vs agent table aur FAQ | Waisa hi |
+| Commission (PAS) | Estimator aur cost table | Waisa hi |
+| Certification (PAS) | Sirf designations wali table row, CCIM aur SIOR | Naya card: Commercial Real Estate Agent Certification, certification license nahi hai ye saaf likha |
+
+### Page change is update mein
+
+- Near me section ko id aur wrap mila (pehle full width tha, wrap missing tha). `.paa` class CSS mein defined hi nahi thi, grid add hua. Inline cards 7 se 8 hue taake desktop par balanced 4 plus 4 aayein, headings h4 se h3 hue taake heading order theek rahe.
+- Chhe naye balanced cards near me section ke andar add hue: find an agent, commercial vs residential, license need, certification, good career, top agents checks. Har card mein jahan zaroori hai wahan saaf likha hai ke page agents list, match ya rank nahi karta aur local office claim nahi hai.
+- Table of contents mein near me anchor add hua. FAQ section ka missing closing div fix hua. Sticky header anchor heading ko na dhake, is liye sections par scroll margin add hua.
+- FAQ count maujooda 15 hi raha, badhaya nahi gaya. FAQPage schema aur visible FAQ script se exact match verified: 15 schema, 15 visible, sawal aur jawab dono exact.
+- Rules barqarar: title 58 characters, meta 146 characters, H1 sirf 1, em dash 0, SBMM naam page par nahi, koi matching, listing, ranking ya local claim nahi, koi naya number invent nahi. Visible words takreeban 4,281.
+- Rendered check: local file headless Chromium mein desktop 1440 aur mobile 390 par dekha gaya, screenshots `screenshots/service-paa-desktop.png` aur `screenshots/service-paa-mobile.png`. Dono par horizontal overflow nahi (scroll width barabar inner width), page errors 0, desktop par inline cards 4 plus 4 aur naye cards 3 plus 3, mobile par single column. Scope saaf: near me section visually dekha gaya, poori page ka har section dobara visual check nahi hua, real phone ya Safari check nahi hua, live site check nahi hua kyun ke push nahi kiya gaya.
+- Push nahi kiya gaya. Page approved nahi hai.
