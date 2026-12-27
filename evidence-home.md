@@ -258,4 +258,4 @@ Fulfilled by the live SERP pass (section 1A): SERP PDF capture (`screenshots/ser
 - Image: modern villa exterior at dusk, local file `assets/hero-home-property.jpg` (1125x750, optimized JPEG about 106 KB).
 - Source: Pexels photo 13752348, "Exterior of a Modern Villa", photographer Gustavo Galeano Maz. Source page: https://www.pexels.com/photo/exterior-of-a-modern-villa-13752348/
 - Licence: Pexels License, free to use. Attribution is not required by Pexels, record kept here for provenance.
-- Treatment: dark midnight navy overlay about 78 to 92 percent desktop, stronger on mobile, so hero text minimum and calculator card stay readable and the property only gives a light background feel.
+- Treatment, corrected 27 Dec 2026 on Sayyed order: calculator removed from hero and kept only in the full calculator section below. Hero keeps minimum text on the left, property image adjusted to the right (78% 36% desktop, 72% 40% mobile) with a left-to-right navy overlay (about 95% at left to 16% at right desktop; top-to-bottom on mobile) so the house is clearly visible while text stays readable.
