@@ -102,3 +102,11 @@ No competitor PDF exists for this page in `screenshots/`; the only capture is th
 
 ## Gaps summary (honest)
 Live SERP PDF, AI Overview, PAA 12, People Also Search, Autocomplete: CAPTURED 26 Dec 2026. Naye PAA/PAS themes 26 Dec add (upar). Still gap: SBMM panel (26 Dec free plan daily limit reached har keyword par, volume/KD/related/long-tail panel ne nahi dikhaya; kal 27 Dec reset ke baad dobara check lazmi), TikTok/Reddit/X direct capture (queries returned no usable results, see social section), competitor full-page screenshots (PNC/Zillow/homeinspector.org direct opens failed: error / not-found / redirect). Gumroad free PDF + paid kit, author/reviewer/contact, video, email provider: owner placeholders. Push: not done (token 401). Not approved.
+
+## SBMM update — 27 Dec 2026 (asal data, Chrome extension)
+- Primary: what does contingent mean in real estate. SBMM: GSV 27.1K, CPC $0.86, KD 39.
+- Related keywords shown: buyer, seller, vs pending, vs active, Zillow, Reddit, meaning, offer meaning.
+- Related keyword volume/CPC locked behind Pro; long-tail list Pro locked. No locked number invented.
+- Capture: `screenshots/sbmm-info.pdf`.
+- Page fit: vs active was uncovered as a heading; added "Contingent vs Active" section before FAQ. FAQ count unchanged, schema exact. SBMM name and volume/KD not on page.
+- This supersedes the 26 Dec SBMM daily-limit gap for this page.
