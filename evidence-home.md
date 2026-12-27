@@ -252,3 +252,10 @@ Fulfilled by the live SERP pass (section 1A): SERP PDF capture (`screenshots/ser
 - Capture: `screenshots/sbmm-home.pdf`.
 - Page fit: excel was the uncovered related keyword; added "Real Estate Calculator in Excel" section before FAQ. FAQ count unchanged, schema exact. SBMM name and volume/KD not on page.
 - This supersedes the 26 Dec SBMM daily-limit gap for this page.
+
+## Hero background image licence record, 27 Dec 2026
+- Sayyed order: hero background mein light si property image.
+- Image: modern villa exterior at dusk, local file `assets/hero-home-property.jpg` (1125x750, optimized JPEG about 106 KB).
+- Source: Pexels photo 13752348, "Exterior of a Modern Villa", photographer Gustavo Galeano Maz. Source page: https://www.pexels.com/photo/exterior-of-a-modern-villa-13752348/
+- Licence: Pexels License, free to use. Attribution is not required by Pexels, record kept here for provenance.
+- Treatment: dark midnight navy overlay about 78 to 92 percent desktop, stronger on mobile, so hero text minimum and calculator card stay readable and the property only gives a light background feel.
