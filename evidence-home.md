@@ -259,3 +259,8 @@ Fulfilled by the live SERP pass (section 1A): SERP PDF capture (`screenshots/ser
 - Source: Pexels photo 13752348, "Exterior of a Modern Villa", photographer Gustavo Galeano Maz. Source page: https://www.pexels.com/photo/exterior-of-a-modern-villa-13752348/
 - Licence: Pexels License, free to use. Attribution is not required by Pexels, record kept here for provenance.
 - Treatment, corrected 27 Dec 2026 on Sayyed order: calculator removed from hero and kept only in the full calculator section below. Hero keeps minimum text on the left, property image adjusted to the right (78% 36% desktop, 72% 40% mobile) with a left-to-right navy overlay (about 95% at left to 16% at right desktop; top-to-bottom on mobile) so the house is clearly visible while text stays readable.
+
+## 27 Dec 2026 hero and table of contents correction
+
+- Sayyed: hero text minimum and clean, house background image kept. Chips removed, subline shortened to one line, breadcrumb and eyebrow smaller and lighter, buttons in one clean row, light dark gradient behind hero text for readability, spacing increased.
+- Table of contents: large in-page box removed. Small vertical Table of Contents tab on the left edge appears only after the hero, click opens a panel with all 12 section links, close button, Escape and link click close it, keyboard accessible with aria-expanded. Mobile tab is smaller and does not cover content.
