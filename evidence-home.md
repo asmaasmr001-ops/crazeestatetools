@@ -264,3 +264,38 @@ Fulfilled by the live SERP pass (section 1A): SERP PDF capture (`screenshots/ser
 
 - Sayyed: hero text minimum and clean, house background image kept. Chips removed, subline shortened to one line, breadcrumb and eyebrow smaller and lighter, buttons in one clean row, light dark gradient behind hero text for readability, spacing increased.
 - Table of contents: large in-page box removed. Small vertical Table of Contents tab on the left edge appears only after the hero, click opens a panel with all 12 section links, close button, Escape and link click close it, keyboard accessible with aria-expanded. Mobile tab is smaller and does not cover content.
+
+## Card images licence record, 27 Dec 2026
+
+- Sayyed correction: abstract CSS patterns on section cards were not understandable; real images now used in section card boxes, subject matched, one image once per page, no repeat. Hero image is separate and not repeated in cards.
+- All 30 card images: Pexels License, free to use, attribution not required; record kept here. Local optimized files `assets/card-*.jpg`, 640x360 JPEG, lazy loaded, light overlay only at image bottom, card text below image on white for readability. Category count stays as overlay number on the image.
+- `assets/card-investment-building.jpg` — Modern residential condominium building for real estate investment. Pexels photo 5033768: https://www.pexels.com/photo/exterior-of-modern-white-residential-condominium-5033768/
+- `assets/card-rental-home.jpg` — Suburban rental home with garage and front yard. Pexels photo 17158676: https://www.pexels.com/photo/house-with-garage-17158676/
+- `assets/card-commission-handshake.jpg` — Real estate agent shaking hands in front of a sold sign. Pexels photo 7578901: https://www.pexels.com/photo/men-shaking-hands-7578901/
+- `assets/card-mortgage-keys.jpg` — Real estate agent holding house keys and a sold sign. Pexels photo 8470845: https://www.pexels.com/photo/a-man-holding-a-key-8470845/
+- `assets/card-buying-keys.jpg` — Real estate agent handing keys to home buyers. Pexels photo 8730045: https://www.pexels.com/photo/woman-in-pink-blazer-giving-keys-to-couple-8730045/
+- `assets/card-investing-apartments.jpg` — Residential apartment building facade for rental investing. Pexels photo 5845464: https://www.pexels.com/photo/facade-of-light-residential-building-5845464/
+- `assets/card-selling-sold-sign.jpg` — Handshake beside a sold sign outside a house. Pexels photo 7578903: https://www.pexels.com/photo/man-standing-beside-a-for-sale-sign-7578903/
+- `assets/card-cat-mortgage.jpg` — Loan documents and calculator for mortgage planning. Pexels photo 5849563: https://www.pexels.com/photo/person-signing-loan-agreement-for-purchase-of-apartment-5849563/
+- `assets/card-cat-market.jpg` — City buildings and skyline for the property market. Pexels photo 11376657: https://www.pexels.com/photo/city-buildings-under-the-blue-sky-11376657/
+- `assets/card-cat-selling.jpg` — Agent and buyer shaking hands in front of a sold house. Pexels photo 7578897: https://www.pexels.com/photo/people-shaking-hands-7578897/
+- `assets/card-cat-tax-insurance.jpg` — Reviewing paperwork with a calculator for home costs. Pexels photo 8296977: https://www.pexels.com/photo/a-person-examining-a-document-8296977/
+- `assets/card-cat-home-equity.jpg` — Two story home with lawn and porch. Pexels photo 17158688: https://www.pexels.com/photo/house-with-terrace-17158688/
+- `assets/card-cat-buying-closing.jpg` — Buyers shaking hands with an agent holding a sold sign. Pexels photo 8293649: https://www.pexels.com/photo/a-man-in-black-jacket-having-a-deal-with-the-agent-8293649/
+- `assets/card-cat-investment-commercial.jpg` — Modern glass office building for commercial investment. Pexels photo 30254621: https://www.pexels.com/photo/modern-office-building-with-glass-facade-30254621/
+- `assets/card-cat-rental-landlord.jpg` — Brick townhouse entrance for rental property. Pexels photo 5845465: https://www.pexels.com/photo/exterior-of-residential-building-with-potted-plants-5845465/
+- `assets/card-audience-beginners.jpg` — Bright family home living and dining room. Pexels photo 6835158: https://www.pexels.com/photo/simple-contemporary-interior-design-of-a-family-house-6835158/
+- `assets/card-audience-first-time-buyers.jpg` — Modern detached house with driveway for first time buyers. Pexels photo 8583638: https://www.pexels.com/photo/view-of-modern-suburban-detached-house-with-driveway-8583638/
+- `assets/card-audience-agents.jpg` — Couple meeting a real estate agent beside a sold sign. Pexels photo 7578905: https://www.pexels.com/photo/man-and-woman-standing-beside-an-agent-7578905/
+- `assets/card-audience-investors-landlords.jpg` — Brick townhouse porch for landlords and investors. Pexels photo 5845539: https://www.pexels.com/photo/porch-of-building-with-brick-wall-5845539/
+- `assets/card-tool-heloc.jpg` — House exterior with garage for home equity borrowing. Pexels photo 10486074: https://www.pexels.com/photo/facade-of-a-house-10486074/
+- `assets/card-tool-cap-rate.jpg` — Apartment building with balconies for cap rate analysis. Pexels photo 11631278: https://www.pexels.com/photo/building-with-balconies-11631278/
+- `assets/card-tool-fha.jpg` — Traditional house with front porch. Pexels photo 6035306: https://www.pexels.com/photo/traditional-house-on-lawn-in-countryside-6035306/
+- `assets/card-tool-va.jpg` — Senior couple on the porch of their home with an American flag. Pexels photo 8806090: https://www.pexels.com/photo/an-elderly-couple-in-front-of-a-house-8806090/
+- `assets/card-tool-prorated-rent.jpg` — Townhouses with large windows for rental homes. Pexels photo 12121871: https://www.pexels.com/photo/townhouses-with-big-windows-12121871/
+- `assets/card-tool-recast.jpg` — Suburban cottage house surrounded by trees. Pexels photo 4819080: https://www.pexels.com/photo/exterior-of-typical-residential-cottage-with-geometric-shapes-and-windows-in-suburb-4819080/
+- `assets/card-tool-commercial-mortgage.jpg` — Office building in the city for commercial mortgage. Pexels photo 9259643: https://www.pexels.com/photo/white-concrete-building-under-white-clouds-and-blue-sky-9259643/
+- `assets/card-tool-reverse-mortgage.jpg` — Senior couple sitting on the stairs at home. Pexels photo 8805835: https://www.pexels.com/photo/elderly-couple-sitting-on-stairs-8805835/
+- `assets/card-free-sheet.jpg` — Signing a checklist document on a clipboard. Pexels photo 7489095: https://www.pexels.com/photo/a-person-writing-on-white-paper-while-holding-a-pen-7489095/
+- `assets/card-paid-kit.jpg` — Kitchen and living room interior of a home. Pexels photo 31057548: https://www.pexels.com/photo/modern-kitchen-and-living-room-interior-with-wood-accents-31057548/
+- `assets/card-video-example.jpg` — Modern living room interior for the worked example. Pexels photo 5698012: https://www.pexels.com/photo/beautiful-interior-design-of-a-house-5698012
