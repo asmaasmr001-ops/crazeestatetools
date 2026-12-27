@@ -244,3 +244,11 @@ Fulfilled by the live SERP pass (section 1A): SERP PDF capture (`screenshots/ser
 5. Domain rating numbers for the weak slot: not captured, none claimed; weak slot read is from the small tool sites at the top of the live SERP.
 6. Location caveat: live SERP captured with browser location Farmingdale, NY; ordering may differ in other locations.
 7. Owner lane: Gumroad listing and price, free PDF file, video, named author/reviewer, contact email, email provider.
+
+## SBMM update — 27 Dec 2026 (asal data, Chrome extension)
+- Primary: real estate calculator. SBMM: GSV 3.6K, USA 2.4K, CPC $2.11, difficulty Very Hard, KD 68.
+- Related keywords shown: real estate calculator by zip code, free, investment, profit, with taxes, rental, commission, excel.
+- Related keyword volume/CPC locked behind Pro; long-tail list Pro locked. No locked number invented.
+- Capture: `screenshots/sbmm-home.pdf`.
+- Page fit: excel was the uncovered related keyword; added "Real Estate Calculator in Excel" section before FAQ. FAQ count unchanged, schema exact. SBMM name and volume/KD not on page.
+- This supersedes the 26 Dec SBMM daily-limit gap for this page.
