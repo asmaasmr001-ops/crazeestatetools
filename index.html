@@ -12,12 +12,12 @@ nav.mainnav{display:flex;gap:16px;flex-wrap:wrap}nav.mainnav a{color:#DCE5F0;tex
 .menuBtn{display:none;background:transparent;border:1px solid #22D3EE;color:#22D3EE;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer}
 .hero{background:linear-gradient(90deg,rgba(5,13,26,.95) 0%,rgba(5,13,26,.92) 38%,rgba(10,22,40,.66) 62%,rgba(10,22,40,.20) 100%),url('assets/hero-home-property.jpg') 78% 36%/cover no-repeat #050D1A;color:#fff;min-height:500px;display:flex;align-items:center;padding:56px 0;overflow:hidden}
 .heroGrid{display:block;width:100%}
-.heroCopy{min-width:0;max-width:600px;text-shadow:0 2px 18px rgba(0,0,0,.55)}.heroSub{font-size:19px;color:#DCE5F0;max-width:560px;margin:0 0 18px}
+.heroCopy{min-width:0;max-width:620px;text-shadow:0 2px 18px rgba(0,0,0,.55);background:linear-gradient(90deg,rgba(5,13,26,.72),rgba(5,13,26,.45) 70%,rgba(5,13,26,0));border-radius:24px;padding:30px 34px 30px 0}.heroSub{font-size:18px;color:#EAF2FB;max-width:520px;margin:0 0 24px;line-height:1.55}
 .chips{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 20px;padding:0;list-style:none}.chips li{border:1px solid rgba(34,211,238,.55);background:rgba(18,35,61,.8);color:#DCE5F0;border-radius:999px;padding:7px 13px;font-size:14px;font-weight:700}.chips b{color:#D4A94F}
-.heroActions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0}.heroMeta{color:#9FB3CC;font-size:13px;margin:14px 0 0}
-.crumb{color:#B9C9DE;font-size:14px}.crumb a{color:#22D3EE}
-.eyebrow{color:#22D3EE;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
-h1{font-family:Sora,Arial,sans-serif;font-size:clamp(36px,4.6vw,56px);line-height:1.05;margin:8px 0 14px}h1 em{color:#D4A94F;font-style:normal;text-shadow:0 0 20px rgba(212,169,79,.7)}
+.heroActions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0}.heroActions .btn{padding:11px 18px}.heroMeta{color:rgba(185,201,222,.85);font-size:13px;margin:18px 0 0}
+.crumb{color:rgba(185,201,222,.82);font-size:13px;margin:0 0 14px}.crumb a{color:#22D3EE}
+.eyebrow{color:rgba(34,211,238,.88);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:11px;margin:0}
+h1{font-family:Sora,Arial,sans-serif;font-size:clamp(38px,4.6vw,58px);line-height:1.04;margin:10px 0 16px;letter-spacing:-.01em}h1 em{color:#D4A94F;font-style:normal;text-shadow:0 0 20px rgba(212,169,79,.7)}
 h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;margin:0 0 14px}h3{font-size:20px;line-height:1.3}
 .intro{font-size:19px;max-width:900px}.direct{margin:0 0 20px;background:rgba(5,13,26,.75);color:#EAF2FB;border:1px solid rgba(34,211,238,.55);border-left:6px solid #D4A94F;border-radius:18px;padding:20px 22px;max-width:980px}
 .btn{display:inline-block;background:#D4A94F;color:#0A1628;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;box-shadow:0 0 20px rgba(212,169,79,.45);font-size:16px}
@@ -42,7 +42,20 @@ section{padding:52px 0;position:relative}section:before{content:"";position:abso
 .stack{display:flex;height:34px;border-radius:999px;overflow:hidden;margin:14px 0;border:1px solid rgba(255,255,255,.35)}
 .stack i{display:block;height:100%}#segPI{background:#22D3EE}#segTax{background:#D4A94F}#segIns{background:#7DD3FC}#segPMI{background:#F59E0B}
 .legend{font-size:14px;color:#DCE5F0}.legend span{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 5px 0 12px}
-.toc{background:#fff;border-radius:18px;padding:20px 24px;border:1px solid #DCE5F0}.toc ul{columns:2;margin:8px 0}
+.tocTab{position:fixed;left:0;top:46%;transform:translateY(-50%) translateX(-110%);z-index:35;background:#0A1628;color:#22D3EE;border:1px solid rgba(34,211,238,.65);border-left:0;border-radius:0 10px 10px 0;padding:14px 7px;font:800 13px Inter,Arial,sans-serif;letter-spacing:.04em;writing-mode:vertical-rl;cursor:pointer;box-shadow:4px 0 18px rgba(10,22,40,.28);transition:transform .25s ease,background .2s ease,color .2s ease}
+.tocTab.show{transform:translateY(-50%) translateX(0)}
+.tocTab:hover,.tocTab:focus-visible{background:#12233D;color:#D4A94F;outline:2px solid #D4A94F;outline-offset:2px}
+.tocPanel{position:fixed;left:0;top:0;bottom:0;width:min(330px,86vw);z-index:36;background:#fff;border-right:1px solid #DCE5F0;box-shadow:18px 0 44px rgba(10,22,40,.28);padding:22px 22px 28px;overflow-y:auto;transform:translateX(-105%);transition:transform .28s ease;visibility:hidden}
+.tocPanel.open{transform:translateX(0);visibility:visible}
+.tocPanel h2{font-size:21px;margin:0 44px 6px 0;color:#0A1628}
+.tocPanel p{color:#52657D;font-size:14px;margin:0 0 14px}
+.tocPanel ul{list-style:none;margin:0;padding:0}
+.tocPanel li{border-top:1px solid #E4ECF5}
+.tocPanel a{display:block;padding:11px 4px;color:#0F1B2D;text-decoration:none;font-weight:650;line-height:1.4}
+.tocPanel a:hover,.tocPanel a:focus-visible{color:#075E75;background:#EEF6FA;outline:none}
+.tocClose{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:1px solid #B9C9DE;background:#F5F8FB;color:#0A1628;font-size:20px;line-height:1;cursor:pointer}
+.tocClose:hover,.tocClose:focus-visible{border-color:#22D3EE;color:#075E75;outline:2px solid #22D3EE;outline-offset:2px}
+section[id]{scroll-margin-top:86px}
 .barrow{display:grid;grid-template-columns:minmax(180px,1.2fr) 2fr 40px;gap:12px;align-items:center;margin:10px 0}
 .bar{height:22px;background:#DCE5F0;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#22D3EE,#D4A94F);box-shadow:0 0 16px rgba(34,211,238,.7)}
 .tablewrap{overflow-x:auto;border-radius:16px}table{width:100%;min-width:640px;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 28px rgba(10,22,40,.08)}
@@ -56,9 +69,9 @@ footer{background:#050D1A;color:#DCE5F0;padding:30px 0;font-size:14px}footer a{c
 .chat{display:none;position:fixed;right:20px;bottom:92px;width:min(350px,92vw);background:#fff;border-radius:20px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.3);z-index:40}
 .chat input{width:100%;padding:11px 14px;border-radius:999px;border:1px solid #B9C9DE;font-size:16px}
 input[type=email]{padding:12px 16px;border-radius:999px;border:1px solid #B9C9DE;width:min(340px,90%);font-size:16px}
-@media(max-width:900px){.hero{min-height:540px;align-items:flex-start;padding:34px 0 120px;background:linear-gradient(180deg,rgba(5,13,26,.94) 0%,rgba(5,13,26,.78) 44%,rgba(10,22,40,.28) 82%,rgba(10,22,40,.20) 100%),url('assets/hero-home-property.jpg') 72% 30%/cover no-repeat #050D1A}.heroCopy{max-width:100%}}
-@media(max-width:760px){.calcgrid{grid-template-columns:1fr}.heroSub{font-size:17px}.toc ul{columns:1}.menuBtn{display:block}nav.mainnav{display:none;width:100%;flex-direction:column}nav.mainnav.open{display:flex}.barrow{grid-template-columns:1fr 34px}.barrow .bar{grid-column:1/-1;order:3}.range{grid-template-columns:1fr}}
-@media print{header,.mascot,.chat,.noprint{display:none}section{padding:20px 0}}
+@media(max-width:900px){.hero{min-height:540px;align-items:flex-start;padding:34px 0 120px;background:linear-gradient(180deg,rgba(5,13,26,.94) 0%,rgba(5,13,26,.78) 44%,rgba(10,22,40,.28) 82%,rgba(10,22,40,.20) 100%),url('assets/hero-home-property.jpg') 72% 30%/cover no-repeat #050D1A}.heroCopy{max-width:100%;padding:24px 20px 24px 0}}
+@media(max-width:760px){.calcgrid{grid-template-columns:1fr}.heroSub{font-size:17px}.tocTab{font-size:12px;padding:12px 6px}.menuBtn{display:block}nav.mainnav{display:none;width:100%;flex-direction:column}nav.mainnav.open{display:flex}.barrow{grid-template-columns:1fr 34px}.barrow .bar{grid-column:1/-1;order:3}.range{grid-template-columns:1fr}}
+@media print{header,.mascot,.chat,.noprint,.tocTab,.tocPanel{display:none}section{padding:20px 0}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Crazy Estate Tools", "description": "Free real estate calculator for monthly payment with taxes and insurance, affordability, rental returns, commission and payoff planning."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "index.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are the real estate calculators on Crazy Estate Tools free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The calculators on this page run in your browser and need no signup. You enter your own numbers, and the result updates straight away."}}, {"@type": "Question", "name": "Does Crazy Estate Tools show live mortgage rates?", "acceptedAnswer": {"@type": "Answer", "text": "No live rate is claimed here. The rate box is your own assumption, so replace the example rate with a quote from a lender before you rely on a payment estimate."}}, {"@type": "Question", "name": "What is included in a total monthly mortgage payment?", "acceptedAnswer": {"@type": "Answer", "text": "A total monthly payment usually includes principal and interest, property taxes, homeowners insurance, and mortgage insurance or homeowners association dues when they apply. Principal and interest alone is only part of the payment."}}, {"@type": "Question", "name": "How much house can I afford?", "acceptedAnswer": {"@type": "Answer", "text": "A common starting guideline is the 28/36 rule: housing costs at or below 28 percent of gross monthly income, and all debt payments at or below 36 percent. Lenders may allow more, but a comfortable budget can be lower than an approval limit."}}, {"@type": "Question", "name": "What is a good cap rate for a rental property?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single good cap rate. It depends on the market, property type, condition and risk. Compare a property with similar properties nearby, and check cash flow after the mortgage as well."}}, {"@type": "Question", "name": "How much are closing costs when buying a home?", "acceptedAnswer": {"@type": "Answer", "text": "Buyer closing costs are often estimated in a planning range of 2 percent to 5 percent of the purchase price, before prepaid taxes and insurance. Your Loan Estimate from a lender itemizes the real figures for your loan."}}, {"@type": "Question", "name": "What does contingent mean in real estate?", "acceptedAnswer": {"@type": "Answer", "text": "Contingent means a seller has accepted an offer, but conditions such as financing, appraisal, inspection or the sale of another home must still be met before the sale can close."}}, {"@type": "Question", "name": "What is a first lien home equity line of credit?", "acceptedAnswer": {"@type": "Answer", "text": "A first lien home equity line of credit replaces the existing mortgage and sits in first position on the home, instead of sitting behind a first mortgage like a standard home equity line."}}, {"@type": "Question", "name": "What is the difference between cap rate and cash-on-cash return?", "acceptedAnswer": {"@type": "Answer", "text": "Cap rate measures the property itself: net operating income divided by price, ignoring the loan. Cash-on-cash return measures your money: annual cash flow after the mortgage divided by the cash you invested."}}, {"@type": "Question", "name": "Why do online mortgage calculators give different payments?", "acceptedAnswer": {"@type": "Answer", "text": "The principal and interest math is standard, so differences usually come from what a calculator includes or leaves out, such as property taxes, insurance, mortgage insurance, association dues and closing costs."}}, {"@type": "Question", "name": "What should a buyer calculate before making an offer on a home?", "acceptedAnswer": {"@type": "Answer", "text": "Calculate three numbers first: the total monthly payment with property taxes, insurance, mortgage insurance and association dues; the cash to close, meaning the down payment plus closing costs and prepaid taxes, insurance and interest, minus any seller or lender credit; and the payment again with higher tax and insurance figures, because a fixed interest rate does not fix those costs. Keep emergency savings separate from the down payment."}}, {"@type": "Question", "name": "Can I use this real estate calculator by ZIP code?", "acceptedAnswer": {"@type": "Answer", "text": "Not with a live ZIP code lookup. This page does not pull prices, tax rates or insurance quotes by ZIP code. For a home in a specific ZIP code, enter the annual property tax from the county tax bill or listing, an insurance quote for that address, and any association dues. Those local figures are what make the total payment differ between ZIP codes."}}, {"@type": "Question", "name": "Is this financial, legal or tax advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. Crazy Estate Tools provides educational estimates for planning. Confirm important numbers with a lender, tax professional, attorney or other qualified professional before you sign."}}, {"@type": "Question", "name": "Who writes and reviews Crazy Estate Tools pages?", "acceptedAnswer": {"@type": "Answer", "text": "Author, reviewer and contact details are owner placeholders on this sample and will be added before launch. Nothing about the team is invented on this page."}},{"@type": "Question", "name": "Why did my mortgage payment go up if my rate is fixed?", "acceptedAnswer": {"@type": "Answer", "text": "On a fixed rate loan, principal and interest stay the same, but the escrow part can rise. If property taxes are reassessed or homeowners insurance renews higher, the servicer collects more each month and may also spread an escrow shortage over the next year, so the total payment goes up even though the rate did not."}},{"@type": "Question", "name": "How long do I need to stay in a home for buying to beat renting?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single year that fits every buyer. Compare the full cost of owning, including interest, taxes, insurance, maintenance, closing costs when you buy and selling costs when you leave, against rent over the same period. A short stay often favours renting because the buying and selling costs have fewer years to spread over."}},{"@type": "Question", "name": "Can a rental with a good cap rate still lose money each month?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Cap rate ignores the loan, so a property can show a healthy cap rate and still have negative cash flow once the mortgage payment and a reserve for large repairs are subtracted from net operating income. Check cash flow, cash-on-cash return and break-even occupancy as well as cap rate."}}]}]}</script></head><body>
 <header><div class="nav"><a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
@@ -71,15 +84,19 @@ input[type=email]{padding:12px 16px;border-radius:999px;border:1px solid #B9C9DE
 <p class="crumb"><a href="index.html">Home</a> / Real Estate Calculator</p>
 <p class="eyebrow">Crazy Estate Tools, free for 2027</p>
 <h1>Real Estate <em>Calculator</em></h1>
-<p class="heroSub">The full monthly payment with taxes and insurance, plus rental, commission and payoff calculators. Free, no signup.</p>
-<ul class="chips"><li><b>Full payment</b> tax and insurance included</li><li><b>28/36</b> affordability check</li><li><b>Formula</b> shown on every tool</li></ul>
+<p class="heroSub">Full monthly payment with taxes and insurance. Free, no signup.</p>
 <p class="heroActions noprint"><a class="btn" href="#calculator">Open the Calculator</a> <button class="btn btn2" id="listenBtn">Listen</button> <button class="btn btn2" id="printBtn">Print</button> <button class="btn btn2" id="shareBtn">Share</button> <span id="shareMsg" role="status"></span></p>
 <p class="heroMeta">Updated for 2027. Last updated 27 December 2026.</p>
 </div>
 </div></div>
 
 <main class="wrap">
-<section aria-label="Contents"><div class="toc"><strong>On this page</strong><ul>
+<button class="tocTab noprint" id="tocTab" type="button" aria-expanded="false" aria-controls="tocPanel">Table of Contents</button>
+<nav class="tocPanel noprint" id="tocPanel" aria-label="Table of contents" aria-hidden="true">
+<button class="tocClose" id="tocClose" type="button" aria-label="Close table of contents">&times;</button>
+<h2>Table of Contents</h2>
+<p>Jump to a section on this page.</p>
+<ul>
 <li><a href="#calculator">Free real estate calculator with taxes and insurance</a></li>
 <li><a href="#secondary">Investment, rental, profit, commission and payoff calculators</a></li>
 <li><a href="#goals">Calculators by goal: buying, investing, selling</a></li>
@@ -91,7 +108,10 @@ input[type=email]{padding:12px 16px;border-radius:999px;border:1px solid #B9C9DE
 <li><a href="#costs">Cost ranges to plan with</a></li>
 <li><a href="#pdf">Free PDF and paid checklist kit</a></li>
 <li><a href="#faq">Frequently asked questions</a></li>
-<li><a href="#related">Related pages</a></li></ul></div></section>
+<li><a href="#related">Related pages</a></li>
+</ul>
+</nav>
+<noscript><style>.tocTab{display:none}.tocPanel{position:static;transform:none;visibility:visible;width:auto;box-shadow:none;border:1px solid #DCE5F0;border-radius:18px;margin:24px 0}</style></noscript>
 
 <section id="calculator"><div class="dark">
 <p class="direct" id="directAnswer">A real estate calculator turns a home price, down payment, interest rate and loan term into the full monthly payment, including property taxes, homeowners insurance and mortgage insurance when it applies. Use the free calculator below to test affordability against the 28 and 36 percent income guidelines, then check rental returns, commission, closing costs and mortgage payoff planning with the formula shown.</p>
@@ -311,4 +331,14 @@ function ask(){const q=$('q').value.toLowerCase();let best='I do not know from t
  $('ans').innerText=best;}
 $('askBtn').addEventListener('click',ask);
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')ask();});
+
+// Table of contents: small left tab appears after the hero, click opens the panel
+const tocTab=$('tocTab'),tocPanel=$('tocPanel'),heroEl=document.querySelector('.hero');
+function setToc(open){tocPanel.classList.toggle('open',open);tocPanel.setAttribute('aria-hidden',String(!open));tocTab.setAttribute('aria-expanded',String(open));if(open){$('tocClose').focus();}else{tocTab.focus();}}
+tocTab.addEventListener('click',()=>setToc(!tocPanel.classList.contains('open')));
+$('tocClose').addEventListener('click',()=>setToc(false));
+tocPanel.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{tocPanel.classList.remove('open');tocPanel.setAttribute('aria-hidden','true');tocTab.setAttribute('aria-expanded','false');}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tocPanel.classList.contains('open'))setToc(false);});
+function tocVisibility(){const past=heroEl.getBoundingClientRect().bottom<80;tocTab.classList.toggle('show',past);if(!past&&tocPanel.classList.contains('open')){tocPanel.classList.remove('open');tocPanel.setAttribute('aria-hidden','true');tocTab.setAttribute('aria-expanded','false');}}
+window.addEventListener('scroll',tocVisibility,{passive:true});window.addEventListener('resize',tocVisibility);tocVisibility();
 </script></body></html>
