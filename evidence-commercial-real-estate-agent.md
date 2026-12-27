@@ -298,3 +298,9 @@ People Also Search themes: commercial real estate agent near me; jobs; salary; l
 - Rules barqarar: title 58 characters, meta 146 characters, H1 sirf 1, em dash 0, SBMM naam page par nahi, koi matching, listing, ranking ya local claim nahi, koi naya number invent nahi. Visible words takreeban 4,281.
 - Rendered check: local file headless Chromium mein desktop 1440 aur mobile 390 par dekha gaya, screenshots `screenshots/service-paa-desktop.png` aur `screenshots/service-paa-mobile.png`. Dono par horizontal overflow nahi (scroll width barabar inner width), page errors 0, desktop par inline cards 4 plus 4 aur naye cards 3 plus 3, mobile par single column. Scope saaf: near me section visually dekha gaya, poori page ka har section dobara visual check nahi hua, real phone ya Safari check nahi hua, live site check nahi hua kyun ke push nahi kiya gaya.
 - Push nahi kiya gaya. Page approved nahi hai.
+
+## SBMM update — 27 Dec 2026 (asal result)
+- Primary: commercial real estate agent. SBMM data nahi mila: daily limit, 5 free searches used before this keyword was reached.
+- Capture: `screenshots/sbmm-service.pdf` shows the limit state.
+- No SBMM volume, KD, related or long-tail number recorded or invented for this page. Google PAA and People Also Search already recorded above remain the evidence for this page.
+- Recheck owed tomorrow after limit reset. SBMM name not on page.
