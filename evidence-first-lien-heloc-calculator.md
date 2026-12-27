@@ -134,3 +134,11 @@ excel; reddit; free; mortgage; pros and cons; amortization; best; FNBA.
 - $50,000 at assumed 7%: interest only $291.67 -> about $292/month. Repayment: 10y $580.54 -> $581, 15y $449.41 -> $449, 20y $387.65 -> $388.
 - $300,000 house max line: 75% = $225,000; 80% = $240,000; 85% = $255,000; 90% = $270,000. Example: $255,000 - $200,000 payoff = $55,000 available before financed costs.
 - $100,000 at assumed 7%: interest only $583.33 -> about $583/month (page ke vs-mortgage example se match). $100,000 / $1,000 monthly surplus = 100 months before interest and fees.
+
+## SBMM update — 27 Dec 2026 (asal data, Chrome extension)
+- Primary: first lien heloc calculator. SBMM: GSV 1K, CPC $5.32, difficulty Very Low, KD 21.
+- Related keywords shown: excel, free, vs mortgage, rates, extra payments, strategy, simple payment, pay off mortgage.
+- Related keyword volume/CPC locked behind Pro; long-tail list Pro locked. No locked number invented.
+- Capture: `screenshots/sbmm-tool.pdf`.
+- Page fit: strategy and simple payment were uncovered; added "First Lien HELOC Strategy: A Simple Payment Plan Before You Draw" section before FAQ. FAQ count unchanged, schema exact. SBMM name and volume/KD not on page.
+- This supersedes the 26 Dec SBMM daily-limit gap for this page.
