@@ -318,3 +318,6 @@ Sayyed screenshot: do section aik doosray se juray hue, cards ke baad Profit hea
 
 ## Premium enjoyable sections, 27 Dec 2026
 Sayyed: images achay lekin sections ka maza nahi. Category aur Popular grids 4 column, card images bari full-bleed 192px, hover par card lift aur image halka zoom, heading clickable gold arrow hover par, section heading ke neeche gold-aqua line, intro bara, spacing rhythm. Bottom links asal zero: Explore mortgage/Start with formulas/Explore selling/Add tax and insurance to your payment grep 0, card bottom link class koi nahi, sirf heading aur image links hain. Screenshot mein bottom links purana version tha. Screenshots screenshots/home-premium-categories-v2.png aur home-premium-popular-v2.png rendered preview asal CSS ke saath.
+
+## Card sync proof, 27 Dec 2026
+Saaray card grids aik standard: secondary 4, goals 3, categories 8, audience 4, popular 8, pdf 3, excel 3, related 8. Har card heading clickable, image cards same 192px full-bleed, equal height grid, short text, bottom links DOM count 0 har grid mein. Audience aur Popular bottom links puranay version mein thay, live DOM mein nahi. Screenshots home-sync-audience/popular/secondary/goals.png.
