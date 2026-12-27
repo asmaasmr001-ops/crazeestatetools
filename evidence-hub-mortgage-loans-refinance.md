@@ -214,3 +214,11 @@ Answer verification (general, no live rate claim, checked 26 Dec 2026):
 - Refinance at 6.5 percent: answered as illustration only, no live quote claim. Arithmetic verified by amortization formula: $300,000 over 30 years at 7.5 percent is $2,097.64 a month and at 6.5 percent is $1,896.20, saving $201.44; $6,000 closing costs divided by $201.44 is 29.8 months, shown on page as about $2,098, about $1,896, about $201 and about 30 months.
 Rules audit after edit (26 Dec 2026): one H1 exact primary "mortgage loans and refinance"; title 45 chars; meta 143 chars; FAQ 17 visible = FAQPage schema 17 = mascot faqData 17, exact text match verified programmatically; em dash 0, en dash 0; SBMM name 0 on page; lender names Rocket and Bank of America 0 on page; internal data terms (KD, SERP code, search volume) 0 on page. No push made.
 Rendered check (26 Dec 2026, after this update): headless Chromium local file, desktop 1280 and mobile 390, full-height captures cropped to the new section (anchor screenshots render blank in this headless shell, as recorded in section 14). Screenshots: screenshots/hub-mortgage-desktop-variants.png, screenshots/hub-mortgage-mobile-variants.png. Visual read: new H3, intro and 6 cards render clean; first desktop pass showed a 4 plus 2 grid, fixed with a 3-column grid class collapsing to one column under 900px, re-rendered and read again as balanced 3 plus 3; mobile cards stack clean with no overlap. DOM probe both sizes: FAQ count 17, new cards 6, page scroll width inside viewport width both sizes (no horizontal overflow). Not tested: real phone Safari/Chrome, live URL behaviour (no push, per task).
+
+## SBMM update — 27 Dec 2026 (asal data, Chrome extension)
+- Primary: mortgage loans and refinance. SBMM: GSV 2.9K, CPC $37.71, KD 70.
+- Related keywords shown: rates, calculator, refinance calculator, best, cash-out, disadvantages, when you refinance, should I refinance.
+- Related keyword volume/CPC locked behind Pro; long-tail list Pro locked. No locked number invented.
+- Capture: `screenshots/sbmm-hub.pdf`.
+- Page fit: disadvantages and when-you-refinance were uncovered; added "Disadvantages of Refinancing and When You Refinance Too Soon" section before FAQ. FAQ count unchanged, schema exact. SBMM name and volume/KD not on page.
+- This supersedes the 26 Dec SBMM daily-limit gap for this page.
