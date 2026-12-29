@@ -349,7 +349,7 @@ section .card p,section .qCard p,section .infoCard p,section .checkItem p,sectio
 <h1>Commercial Real Estate <em>Agent</em></h1>
 <p class="heroSub">Check the license and commission before you sign.</p>
 <p class="heroActions noprint"><a class="btn" href="#estimator">Estimate Commission</a> <button class="btn btn2" id="listenBtn" type="button">Listen</button> <button class="btn btn2" id="printBtn" type="button">Print</button> <button class="btn btn2" id="shareBtn" type="button">Share</button> <span id="shareMsg" role="status"></span></p>
-<p class="heroMeta">Updated for 2027. Free guide and checklist, no signup.</p>
+<p class="heroMeta">Updated for 2027. Last updated 30 December 2026. Free guide and checklist, no signup.</p>
 </div></div></div>
 
 <main class="wrap">
@@ -499,7 +499,7 @@ section .card p,section .qCard p,section .infoCard p,section .checkItem p,sectio
 <div class="step"><b class="num">6</b><h3>Keep the Evidence</h3><p>Save the lookup result with the agreement, fee terms and closed deal list you were shown.</p></div>
 </div>
 <h3>Official License Lookups</h3>
-<p>Start with the state where the property sits. These official lookups were checked on 29 December 2026. For any other state, use that state real estate commission or licensing department public search, and confirm the record there before you sign.</p>
+<p>Start with the state where the property sits. These official lookups were checked on 30 December 2026. For any other state, use that state real estate commission or licensing department public search, and confirm the record there before you sign.</p>
 <div class="licenseLinks">
 <a href="https://pplinfo.dre.ca.gov/" target="_blank" rel="noopener">California DRE Public License Lookup<span>Search by name, company or license number.</span></a>
 <a href="https://www.trec.texas.gov/license-search" target="_blank" rel="noopener">Texas TREC License Holder Search<span>Search by name or license number.</span></a>
@@ -560,13 +560,13 @@ section .card p,section .qCard p,section .infoCard p,section .checkItem p,sectio
 <p>Start near the property: license active in that state, closed deals in the same submarket and asset class, office, retail, industrial or multifamily, and references you can call. Marketplaces such as LoopNet and Crexi and large firms such as CBRE or Marcus and Millichap can surface names, but a listing site is not proof of a good agent. Pay is commission on closed deals, split with the brokerage, with long cycles and no guaranteed income. Whether you are hiring an agent or planning how to become one, put the agreement, commission, who pays, exclusivity and tail period in writing before tours or marketing begin.</p>
 <p class="qLabel">Questions people ask about commercial agents</p>
 <div class="qDeck cols4">
-<article class="qCard"><h3 class="qQuestion">How much does a commercial real estate agent make?</h3><p class="qAnswer">Commission on closed deals, split with the brokerage. Published wage medians combine residential and commercial, so they are not commercial only truth.</p></article>
-<article class="qCard"><h3 class="qQuestion">How much commission on a $500,000 commercial property?</h3><p class="qAnswer">Planning math only: 3 percent is $15,000, 4 percent is $20,000, 6 percent is $30,000. No standard rate; the agreement controls.</p></article>
-<article class="qCard"><h3 class="qQuestion">Is commercial real estate good money?</h3><p class="qAnswer">Large closed deals can pay well; long cycles and zero deal stretches are the other side. Income is never guaranteed.</p></article>
-<article class="qCard"><h3 class="qQuestion">How do you become a commercial real estate agent?</h3><p class="qAnswer">State license, commercial brokerage, one asset class and submarket learned deeply, closed deals under a supervising broker.</p></article>
+<article class="qCard"><h3 class="qQuestion">What should I ask before touring a commercial space?</h3><p class="qAnswer">Ask the total occupancy cost beyond base rent, the lease type, term and renewal rights, who pays for improvements, and what happens if you need to leave early. Get the answers in writing before you compare spaces on rent alone.</p></article>
+<article class="qCard"><h3 class="qQuestion">What is a letter of intent in a commercial deal?</h3><p class="qAnswer">A short outline of price or rent, term, contingencies and timing agreed before the full contract or lease is drafted. Which parts bind you varies, so have your own adviser read it before you sign.</p></article>
+<article class="qCard"><h3 class="qQuestion">Who pays for tenant improvements?</h3><p class="qAnswer">It is negotiated. A landlord may offer an improvement allowance, the tenant may fund the work, or the cost may be spread into the rent. The lease should state the amount, who controls the work and what happens at the end of the term.</p></article>
+<article class="qCard"><h3 class="qQuestion">What does a triple net lease mean for my monthly cost?</h3><p class="qAnswer">You pay base rent plus a share of property taxes, insurance and maintenance. Two spaces with the same base rent can cost very different totals, so compare the full monthly figure, not the headline rent.</p></article>
 <article class="qCard"><h3 class="qQuestion">What is the difference between an agent and a broker?</h3><p class="qAnswer">License level and supervision. Agents usually work under a broker and are paid through that broker; state rules control.</p></article>
-<article class="qCard"><h3 class="qQuestion">Why do commercial real estate agents struggle?</h3><p class="qAnswer">Long cycles, commission only on closing, and established competitors with data and client lists.</p></article>
-<article class="qCard"><h3 class="qQuestion">Will AI replace commercial real estate agents?</h3><p class="qAnswer">Tools help with data and documents; negotiation, local knowledge, conflicts and license duties still need a licensed human.</p></article>
+<article class="qCard"><h3 class="qQuestion">How do I verify a commercial agent license?</h3><p class="qAnswer">Check the license on your state licensing lookup, confirm the supervising broker, and ask for closed deals in your property type and submarket. A credential you cannot verify on the issuing site is not evidence.</p></article>
+<article class="qCard"><h3 class="qQuestion">What happens if my business outgrows the space early?</h3><p class="qAnswer">The lease controls. Subletting, assignment and early termination usually need landlord consent and may carry a fee, so negotiate flexibility, expansion rights and exit terms before you sign, not after you grow.</p></article>
 <article class="qCard"><h3 class="qQuestion">Can I tour before signing representation?</h3><p class="qAnswer">You can, but agree representation and fee terms first. A broker who first shows a property may later claim a commission share.</p></article>
 </div>
 <h3>Find an Agent, License, Certification and Career Checks</h3>
@@ -663,7 +663,7 @@ section .card p,section .qCard p,section .infoCard p,section .checkItem p,sectio
 
 <script>
 const $=id=>document.getElementById(id);
-const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+const money=n=>(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
 function calc(){
  const mode=$('mode').value;
  $('priceField').style.display=mode==='sale'?'block':'none';
@@ -684,13 +684,11 @@ $('listenBtn').addEventListener('click',()=>{const t=$('directAnswer').innerText
 $('printBtn').addEventListener('click',()=>window.print());
 $('shareBtn').addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title:document.title,url:location.href});$('shareMsg').textContent='Share sheet opened.';return;}}catch(e){if(e&&e.name==='AbortError'){$('shareMsg').textContent='Sharing was cancelled.';return;}}try{await navigator.clipboard.writeText(location.href);$('shareMsg').textContent='Link copied.';}catch(e){$('shareMsg').textContent='Copy this link: '+location.href;}});
 $('mascotBtn').addEventListener('click',()=>{const c=$('chat');c.style.display=c.style.display==='block'?'none':'block';if(c.style.display==='block')$('q').focus();});
-function ask(){const stop=new Set(['what','does','mean','how','can','the','and','for','you','your','with','this','that','are','will','when','where','why','who','should','would','could','about','into','from','have','has','is','do','in','on','of','to','a','an','i','my','me','it','if','or','be','am','please','tell','explain']);
- const words=[...new Set($('q').value.toLowerCase().split(/\W+/).filter(w=>w.length>=3&&!stop.has(w)))];
- let best='I do not know from this page. Please check the questions section below, or ask a licensed professional for your situation.';let score=0;
- document.querySelectorAll('details.qa').forEach(d=>{const ql=d.querySelector('summary').textContent.toLowerCase(),al=d.querySelector('p').textContent.toLowerCase();let s=0;words.forEach(w=>{if(ql.includes(w))s+=2;else if(al.includes(w))s+=1;});if(s>score){score=s;best=d.querySelector('summary').textContent+' '+d.querySelector('p').textContent;}});
- const need=words.length<=1?2:3;
- if(score<need)best='I do not know from this page. Please check the questions section below, or ask a licensed professional for your situation.';
- $('ans').innerText=best;}
+const askStop=new Set(['the','and','for','with','what','how','does','do','can','could','should','would','will','you','your','this','that','from','are','is','was','were','a','an','to','of','in','on','at','by','my','i','me','if','it','please','tell','about','explain','mean','who','when','where','why','which','while','during','near','much','many','get','there','their','they','them','be','been','am','or','as','into','than','then','so','any','some']);
+function askTokens(t){return [...new Set(t.toLowerCase().replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w.length>=2&&!askStop.has(w)).map(w=>w.length>6&&w.endsWith('ing')?w.slice(0,-3):(w.length>3&&w.endsWith('s')&&!w.endsWith('ss')?w.slice(0,-1):w)))];}
+function askBest(query,pairs){const words=askTokens(query);if(!words.length)return null;let best=null,bestM=0;pairs.forEach(p=>{const qt=new Set(askTokens(p[0]));let m=0;words.forEach(w=>{if(qt.has(w))m++;});if(m>bestM){bestM=m;best=p[1];}});const need=words.length===1?1:Math.max(2,Math.ceil(words.length*0.6));return bestM>=need?best:null;}
+function askPairsDom(faqSel){const pairs=[];document.querySelectorAll(faqSel).forEach(d=>{const q=d.querySelector('summary'),a=d.querySelector('p');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});document.querySelectorAll('.qCard').forEach(c=>{const q=c.querySelector('.qQuestion'),a=c.querySelector('.qAnswer');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});return pairs;}
+function ask(){const best=askBest($('q').value,askPairsDom('details.qa'));$('ans').innerText=best||'I do not know from this page. Please check the questions section below, or ask a licensed professional for your situation.';}
 $('askBtn').addEventListener('click',ask);
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')ask();});
 const tocTab=$('tocTab'),tocPanel=$('tocPanel'),heroEl=document.querySelector('.hero');
