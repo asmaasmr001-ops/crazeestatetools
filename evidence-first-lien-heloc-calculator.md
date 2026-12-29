@@ -142,3 +142,21 @@ excel; reddit; free; mortgage; pros and cons; amortization; best; FNBA.
 - Capture: `screenshots/sbmm-tool.pdf`.
 - Page fit: strategy and simple payment were uncovered; added "First Lien HELOC Strategy: A Simple Payment Plan Before You Draw" section before FAQ. FAQ count unchanged, schema exact. SBMM name and volume/KD not on page.
 - This supersedes the 26 Dec SBMM daily-limit gap for this page.
+
+## Premium standard update and image licence record, 29 Dec 2026
+- Home premium standard applied locally (ivory/navy/gold/aqua, Sora plus Inter, hero image background, minimum hero text with one line subline on desktop, calculator below hero, small left TOC tab after hero with click open panel, inline question card decks with customer labels, subject image cards with equal heights and clickable headings and no bottom links, alternate section spacing with gold divider, full width intros, structured info/check/stat/callout blocks, premium footer with short disclaimer). H1, title and meta unchanged. FAQ 15 visible equals schema 15 exact. Leak words in visible copy zero (planned/sample/placeholder/before launch/counts). Heading dash zero, sentence dash zero. Calculator verified rendered: $500,000 at 85% line $425,000, payoff $350,000, available $75,000, interest only at 7% $2,042, repayment 20 years $2,714, stress 9% $2,625/$3,149. Changed input test $400,000/80%/$250,000 payoff/6%/15 years: line $320,000, available $70,000, interest only $1,250, repayment $2,110. TOC tab appears after hero and click opens panel. Desktop 1280 and mobile 390 overflow zero. Screenshots: `screenshots/tool-premium-desktop.png`, `screenshots/tool-premium-mobile.png`. Push nahi kiya.
+- All images Pexels License, free to use, attribution not required; record kept here. Local optimized files `assets/tool-*.jpg`: hero 1125x750, cards 640x360 lazy loaded, each card image unique, no repeat on page.
+- `assets/tool-hero-home-equity.jpg` — Suburban home with driveway at twilight. Pexels photo 186077: https://www.pexels.com/photo/186077/
+- `assets/tool-worksheet.jpg` — Planner, clipboard and pen. Pexels photo 8062358: https://www.pexels.com/photo/8062358/
+- `assets/tool-checklist-kit.jpg` — Clipboard application form beside laptop. Pexels photo 4101416: https://www.pexels.com/photo/4101416/
+- `assets/tool-worked-example.jpg` — Calculator and financial documents. Pexels photo 6801682: https://www.pexels.com/photo/6801682/
+- `assets/tool-strategy-surplus.jpg` — Woman reviewing receipts and budget. Pexels photo 5900074: https://www.pexels.com/photo/5900074/
+- `assets/tool-strategy-rate.jpg` — Hand pointing at loan rates with calculator. Pexels photo 8292880: https://www.pexels.com/photo/8292880/
+- `assets/tool-strategy-redraw.jpg` — Bright living room in a family home. Pexels photo 10258622: https://www.pexels.com/photo/10258622/
+- `assets/tool-strategy-repayment.jpg` — Couple reviewing loan documents and calculator. Pexels photo 6963057: https://www.pexels.com/photo/6963057/
+- `assets/tool-related-heloc.jpg` — Family house with lawn and driveway. Pexels photo 209296: https://www.pexels.com/photo/209296/
+- `assets/tool-related-payment.jpg` — Calculator on financial papers. Pexels photo 7580852: https://www.pexels.com/photo/7580852/
+- `assets/tool-related-payoff.jpg` — House keys and calculator on table. Pexels photo 17092404: https://www.pexels.com/photo/17092404/
+- `assets/tool-related-contingent.jpg` — Agent holding sale pending and sold signs. Pexels photo 8292794: https://www.pexels.com/photo/8292794/
+- `assets/tool-related-commercial.jpg` — Modern glass office building facade. Pexels photo 33643675: https://www.pexels.com/photo/33643675/
+- `assets/tool-related-hub.jpg` — House with warm lights at dusk. Pexels photo 1396132: https://www.pexels.com/photo/1396132/
