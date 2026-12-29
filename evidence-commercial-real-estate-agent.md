@@ -304,3 +304,43 @@ People Also Search themes: commercial real estate agent near me; jobs; salary; l
 - Capture: `screenshots/sbmm-service.pdf` shows the limit state.
 - No SBMM volume, KD, related or long-tail number recorded or invented for this page. Google PAA and People Also Search already recorded above remain the evidence for this page.
 - Recheck owed tomorrow after limit reset. SBMM name not on page.
+
+## Premium standard update, 29 Dec 2026 (local only, no push)
+
+- Home premium patterns adapted to `commercial-real-estate-agent.html`: ivory/navy/gold/aqua, hero image background with minimum text and one line desktop subline, commission estimator directly below hero, small left TOC tab appearing after hero with slide panel, inline question card decks with customer labels, subject image on every card with clickable image and heading and zero bottom links, equal height card rows, same Sora/Inter typography, alternating white sections with gold divider, full width intro and direct answer, paragraph walls structured into info cards, check panels, steps, stat row and callouts, premium footer with short disclaimer.
+- H1, title (58 characters) and meta (146 characters) unchanged. FAQ visible 15 equals FAQPage schema 15, question and answer exact, script verified.
+- Estimator verified in headless Chromium: default 4 percent of $1,000,000 equals $40,000; $500,000 at 4 percent equals $20,000; lease mode $5,000 for 60 months equals $300,000 total rent and $12,000 at 4 percent. Planning and negotiable labelling kept, no standard rate claim, no matching or local office claim.
+- Leak cleanup: author/contact placeholder lines, paid kit, video, email signup and quote form placeholder sections, and planned related guides line removed. Free PDF checklist section kept with scorecard and worked example cards. Leak grep for planned, placeholder, coming soon and not live yet equals zero on the page. Heading dash and sentence dash (em/en) zero.
+- Rendered check: desktop 1440 and mobile 390 screenshots `screenshots/service-premium-desktop.png` and `screenshots/service-premium-mobile.png`, plus full page crops reviewed for estimator, what cards, process steps, question decks, near me cards, related cards and footer. Horizontal overflow false at both widths (scrollWidth 1425 at 1440, 375 at 390). TOC tab shows after hero scroll, panel opens and closes with aria state. FAQ summary click opens. All 26 card images load, zero broken. Scope: headless Chromium only, real phone and Safari not checked, live site not checked because no push was made.
+- Visible words about 4,530. Content reused from the evidence based page, worked numbers verified above, no new figures invented.
+
+### Service image licence record, 29 Dec 2026
+
+- All images: Pexels License, free to use, attribution not required; record kept here for provenance. Local optimized files `assets/service-*.jpg`, hero 1125x750, cards 640x360, lazy loaded. Source pattern: https://www.pexels.com/photo/<id>/
+- `assets/service-hero.jpg` — Modern glass office building. Pexels photo 30254621.
+- `assets/service-what-selling.jpg` — Office building in the city. Pexels photo 9259643.
+- `assets/service-what-buying.jpg` — Industrial warehouse exterior. Pexels photo 32390903.
+- `assets/service-what-landlord.jpg` — Shopping mall interior. Pexels photo 16218522.
+- `assets/service-what-tenant.jpg` — Retail shop interior. Pexels photo 3735183.
+- `assets/service-cost-smaller.jpg` — Apartment building facade. Pexels photo 5033768.
+- `assets/service-cost-split.jpg` — Handshake over a business contract. Pexels photo 8112180.
+- `assets/service-cost-agreement.jpg` — Professionals shaking hands in an office. Pexels photo 6931031.
+- `assets/service-checklist-pdf.jpg` — Signing a checklist on a clipboard. Pexels photo 7489095.
+- `assets/service-checklist-scorecard.jpg` — Reviewing paperwork with a calculator. Pexels photo 8296977.
+- `assets/service-checklist-worked.jpg` — Handshake sealing an agreement. Pexels photo 8112174.
+- `assets/service-near-find.jpg` — Business handshake in an office. Pexels photo 8428080.
+- `assets/service-near-vs-residential.jpg` — Apartment building exterior. Pexels photo 5845464.
+- `assets/service-near-license.jpg` — Handshake over documents. Pexels photo 9870144.
+- `assets/service-near-certification.jpg` — Professionals shaking hands. Pexels photo 5668839.
+- `assets/service-near-career.jpg` — Professionals shaking hands in an office. Pexels photo 8111895.
+- `assets/service-near-top.jpg` — Executives shaking hands in a meeting. Pexels photo 5673493.
+- `assets/service-problems-shock.jpg` — Handshake over a contract. Pexels photo 17682883.
+- `assets/service-problems-lease-term.jpg` — Clothing store interior. Pexels photo 5531541.
+- `assets/service-problems-takehome.jpg` — Handshake in a modern office. Pexels photo 8297625.
+- `assets/service-problems-first-year.jpg` — Industrial warehouse exterior. Pexels photo 34111837.
+- `assets/service-problems-tenant-rep.jpg` — Retail clothing racks. Pexels photo 4940756.
+- `assets/service-problems-broker-title.jpg` — Two professionals shaking hands. Pexels photo 5833320.
+- `assets/service-related-hub.jpg` — House exterior at dusk. Pexels photo 106399.
+- `assets/service-related-heloc.jpg` — House exterior. Pexels photo 1396122.
+- `assets/service-related-contingent.jpg` — House with a sign in the yard. Pexels photo 210617.
+- `assets/service-related-home.jpg` — City buildings and skyline. Pexels photo 11376657.
