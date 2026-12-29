@@ -610,6 +610,7 @@ section .card p,section .qCard p,section .infoCard p,section .checkItem p,sectio
 
 <script>
 const $=id=>document.getElementById(id);
+function moneyCents(v){return '$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 const money=n=>(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
 function pmt(P,annualRate,years){const i=annualRate/100/12,n=years*12;if(P<=0)return 0;return i?P*i/(1-Math.pow(1+i,-n)):P/n;}
 function calc(){
@@ -666,8 +667,8 @@ function payoffCalc(){
  const warns=[];
  if(surplus<=0)warns.push('essential spending meets or exceeds take home pay, so there is no surplus to send to principal');
  else{
-  if(mShort)warns.push('your '+money(surplus)+' surplus is below the required mortgage payment of '+money(mReq)+', so the mortgage path cannot clear on this surplus and no years or interest are shown for it');
-  if(hShort)warns.push('your '+money(surplus)+' surplus is below the required line interest payment of '+money(hReq)+', so the line balance would not clear and no years or interest are shown for it');
+  if(mShort)warns.push('your '+moneyCents(surplus)+' surplus is below the required mortgage payment of '+moneyCents(mReq)+', so the mortgage path cannot clear on this surplus and no years or interest are shown for it');
+  if(hShort)warns.push('your '+moneyCents(surplus)+' surplus is below the required line interest payment of '+moneyCents(hReq)+', so the line balance would not clear and no years or interest are shown for it');
   if(!mShort&&!m)warns.push('this surplus does not cover monthly interest on the mortgage path, so that balance would not clear');
   if(!hShort&&!h)warns.push('this surplus does not cover monthly interest on the line path, so that balance would not clear');
  }
@@ -682,8 +683,8 @@ $('shareBtn').addEventListener('click',async()=>{try{if(navigator.share){await n
 $('copyBtn').addEventListener('click',async()=>{const r=calc();const t=r.covered?('First Lien HELOC Calculator result: maximum line '+money(r.line)+', available after payoff and financed costs '+money(Math.max(r.avail,0))+', available after extra draw '+money(Math.max(r.availAfter,0))+', interest only '+money(r.io)+'/month, repayment '+money(r.rp)+'/month. Educational estimate only.'):'First Lien HELOC Calculator result: maximum line '+money(r.line)+'. The payoff, financed costs or extra draw exceed this line, so no payment is shown. Educational estimate only.';try{await navigator.clipboard.writeText(t);$('copyMsg').textContent='Result copied.';}catch(e){$('copyMsg').textContent=t;}});
 $('mascotBtn').addEventListener('click',()=>{const c=$('chat');c.style.display=c.style.display==='block'?'none':'block';if(c.style.display==='block')$('chatQ').focus();});
 const askStop=new Set(['the','and','for','with','what','how','does','do','can','could','should','would','will','you','your','this','that','from','are','is','was','were','a','an','to','of','in','on','at','by','my','i','me','if','it','please','tell','about','explain','mean','who','when','where','why','which','while','during','near','much','many','get','there','their','they','them','be','been','am','or','as','into','than','then','so','any','some']);
-function askTokens(t){return [...new Set(t.toLowerCase().replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w.length>=2&&!askStop.has(w)).map(w=>w.length>6&&w.endsWith('ing')?w.slice(0,-3):(w.length>3&&w.endsWith('s')&&!w.endsWith('ss')?w.slice(0,-1):w)))];}
-function askBest(query,pairs){const words=askTokens(query);if(!words.length)return null;let best=null,bestM=0;pairs.forEach(p=>{const qt=new Set(askTokens(p[0]));let m=0;words.forEach(w=>{if(qt.has(w))m++;});if(m>bestM){bestM=m;best=p[1];}});const need=words.length===1?1:Math.max(2,Math.ceil(words.length*0.6));return bestM>=need?best:null;}
+function askTokens(t){return [...new Set(t.toLowerCase().replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w.length>=2&&!askStop.has(w)).map(w=>{if(w.length>6&&w.endsWith('ing'))w=w.slice(0,-3);else if(w.length>5&&w.endsWith('ed'))w=w.slice(0,-2);if(w.length>4&&w.endsWith('es'))w=w.slice(0,-2);else if(w.length>3&&w.endsWith('s')&&!w.endsWith('ss'))w=w.slice(0,-1);if(w.length>4&&w.endsWith('e'))w=w.slice(0,-1);return w;}))];}
+function askBest(query,pairs){const words=askTokens(query);if(!words.length)return null;const scored=[];pairs.forEach(p=>{const qt=new Set(askTokens(p[0]));let m=0;words.forEach(w=>{if(qt.has(w))m++;});if(m)scored.push({a:p[1],m,cover:m/words.length,qcover:qt.size?m/qt.size:0});});scored.sort((x,y)=>(y.cover-x.cover)||(y.qcover-x.qcover)||(y.m-x.m));for(const s of scored){const need=words.length===1?1:Math.max(2,Math.ceil(words.length*0.6));if(s.m<need||s.cover<0.6)continue;const yesNo=/^(yes|no)/i.test(s.a.trim());if(yesNo&&!(s.cover===1&&s.qcover>=0.6))continue;if(words.length>1&&s.qcover<0.34)continue;return s.a;}return null;}
 function askPairsDom(faqSel){const pairs=[];document.querySelectorAll(faqSel).forEach(d=>{const q=d.querySelector('summary'),a=d.querySelector('p');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});document.querySelectorAll('.qCard').forEach(c=>{const q=c.querySelector('.qQuestion'),a=c.querySelector('.qAnswer');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});return pairs;}
 function ask(){const best=askBest($('chatQ').value,askPairsDom('#faq details.qa'));$('chatAns').innerText=best||'I do not have an answer to that on this page. Try asking about the credit line, draw and repayment payments, fees or risks, or check the questions section on this page.';}
 $('chatAsk').addEventListener('click',ask);
