@@ -160,3 +160,6 @@ excel; reddit; free; mortgage; pros and cons; amortization; best; FNBA.
 - `assets/tool-related-contingent.jpg` — Agent holding sale pending and sold signs. Pexels photo 8292794: https://www.pexels.com/photo/8292794/
 - `assets/tool-related-commercial.jpg` — Modern glass office building facade. Pexels photo 33643675: https://www.pexels.com/photo/33643675/
 - `assets/tool-related-hub.jpg` — House with warm lights at dusk. Pexels photo 1396132: https://www.pexels.com/photo/1396132/
+
+## Re-audit 2 polish 30 Dec 2026
+Low surplus warning now shows cents for surplus and required payment, fixing $1,458 below $1,458 rounding wording.
