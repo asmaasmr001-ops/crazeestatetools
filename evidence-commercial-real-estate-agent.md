@@ -344,3 +344,6 @@ People Also Search themes: commercial real estate agent near me; jobs; salary; l
 - `assets/service-related-heloc.jpg` — House exterior. Pexels photo 1396122.
 - `assets/service-related-contingent.jpg` — House with a sign in the yard. Pexels photo 210617.
 - `assets/service-related-home.jpg` — City buildings and skyline. Pexels photo 11376657.
+
+## Re-audit 2 polish 30 Dec 2026
+Near duplicate agent vs broker card replaced with listing agreement question. Service SBMM still owed.
