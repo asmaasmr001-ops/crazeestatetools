@@ -110,3 +110,45 @@ Live SERP PDF, AI Overview, PAA 12, People Also Search, Autocomplete: CAPTURED 2
 - Capture: `screenshots/sbmm-info.pdf`.
 - Page fit: vs active was uncovered as a heading; added "Contingent vs Active" section before FAQ. FAQ count unchanged, schema exact. SBMM name and volume/KD not on page.
 - This supersedes the 26 Dec SBMM daily-limit gap for this page.
+
+## Premium standard update, 29 Dec 2026
+
+Home premium standard adapted to this INFO page, local only, push NONE. Ivory, navy, gold and aqua palette with Sora headings and Inter body text from index.html. Hero uses a licensed Pexels house and for sale sign background with a one line subline on desktop. Deadline tool sits directly below the hero with verified worked example dates: acceptance Monday 4 January 2027, inspection 14 January, appraisal 18 January, financing 25 January, home sale 3 February, closing 18 February 2027. Small left Table of Contents tab appears after the hero and opens a panel. Inline questions use a card deck labelled Questions buyers and sellers ask. Every card has a unique subject image, equal height rows, a short clickable heading and a clickable image, with no bottom link. Paragraph walls were restructured into timeline, tables, stat row, window bars, checklists and cards. Placeholder, coming soon and internal count wording removed from the page. FAQ section keeps 14 visible questions with exact schema match. Inline question cards are separate from the FAQ details. H1, title and meta description unchanged.
+
+### Image licence record, 29 Dec 2026
+
+All images below are Pexels License, free to use, attribution not required. Record kept here for provenance. Card files are local optimized 640x360 JPEGs, hero is 1400x800. Each image is used once on this page.
+
+- `assets/info-hero-sold-sign.jpg` — House with a for sale sign in the front yard. Pexels photo 7937225: https://www.pexels.com/photo/7937225/
+- `assets/info-listing-continue-show.jpg` — Real estate agent showing a home to buyers. Pexels photo 7642206: https://www.pexels.com/photo/7642206/
+- `assets/info-listing-no-show.jpg` — Quiet front porch of a suburban home. Pexels photo 8364961: https://www.pexels.com/photo/8364961/
+- `assets/info-listing-active-under-contract.jpg` — Home for sale sign outside a house. Pexels photo 8469944: https://www.pexels.com/photo/8469944/
+- `assets/info-type-inspection.jpg` — Home inspector at the front door with a clipboard. Pexels photo 8293673: https://www.pexels.com/photo/8293673/
+- `assets/info-type-financing.jpg` — Reviewing mortgage paperwork with a calculator. Pexels photo 8292798: https://www.pexels.com/photo/8292798/
+- `assets/info-type-appraisal.jpg` — Property professional assessing a home exterior. Pexels photo 7937741: https://www.pexels.com/photo/7937741/
+- `assets/info-type-home-sale.jpg` — Moving boxes packed inside a home. Pexels photo 7464209: https://www.pexels.com/photo/7464209/
+- `assets/info-type-title.jpg` — Signing formal property documents. Pexels photo 955393: https://www.pexels.com/photo/955393/
+- `assets/info-type-other-conditions.jpg` — Couple reviewing home documents at a table. Pexels photo 6964347: https://www.pexels.com/photo/6964347/
+- `assets/info-backup-offer.jpg` — Handshake in front of a home for sale sign. Pexels photo 8469935: https://www.pexels.com/photo/8469935/
+- `assets/info-earnest-money.jpg` — Cash deposit set aside in a glass jar. Pexels photo 7680550: https://www.pexels.com/photo/7680550/
+- `assets/info-waiving.jpg` — Hand signing a contract with a pen. Pexels photo 7841506: https://www.pexels.com/photo/7841506/
+- `assets/info-kick-out.jpg` — Alarm clock beside a calendar for a contract deadline. Pexels photo 7805669: https://www.pexels.com/photo/7805669/
+- `assets/info-problem-backup-contract.jpg` — Signing a written contract at a desk. Pexels photo 5387258: https://www.pexels.com/photo/5387258/
+- `assets/info-problem-removal-risk.jpg` — Cash deposit placed into a savings jar. Pexels photo 7680480: https://www.pexels.com/photo/7680480/
+- `assets/info-problem-low-appraisal.jpg` — Calculator over a mortgage application form. Pexels photo 8293647: https://www.pexels.com/photo/8293647/
+- `assets/info-problem-inspection-negotiation.jpg` — Home inspection checklist on a clipboard. Pexels photo 8293680: https://www.pexels.com/photo/8293680/
+- `assets/info-problem-home-sale-chain.jpg` — Aerial view of suburban homes and streets. Pexels photo 2157404: https://www.pexels.com/photo/2157404/
+- `assets/info-problem-shorter-period.jpg` — Alarm clock beside planning papers. Pexels photo 5412086: https://www.pexels.com/photo/5412086/
+- `assets/info-problem-earnest-signal.jpg` — Hands holding a cash deposit beside a jar. Pexels photo 7680465: https://www.pexels.com/photo/7680465/
+- `assets/info-problem-documents.jpg` — Reviewing documents with a laptop at a table. Pexels photo 6964353: https://www.pexels.com/photo/6964353/
+- `assets/info-active-listing.jpg` — Modern house with a front lawn. Pexels photo 5997994: https://www.pexels.com/photo/5997994/
+- `assets/info-active-contingent.jpg` — Person placing a sold sign over a sale sign. Pexels photo 8482864: https://www.pexels.com/photo/8482864/
+- `assets/info-ask-next.jpg` — Real estate professional speaking on the phone. Pexels photo 7414947: https://www.pexels.com/photo/7414947/
+- `assets/info-checklist.jpg` — Writing on a clipboard checklist. Pexels photo 6169648: https://www.pexels.com/photo/6169648/
+- `assets/info-deadline-worksheet.jpg` — Writing dates on a large calendar. Pexels photo 6172482: https://www.pexels.com/photo/6172482/
+- `assets/info-related-home.jpg` — White house with a covered front porch. Pexels photo 8109514: https://www.pexels.com/photo/8109514/
+- `assets/info-related-mortgage-hub.jpg` — Calculator and house keys on mortgage papers. Pexels photo 8293750: https://www.pexels.com/photo/8293750/
+- `assets/info-related-heloc.jpg` — Hand using a calculator on a wooden desk. Pexels photo 7580943: https://www.pexels.com/photo/7580943/
+- `assets/info-related-commercial.jpg` — Modern glass commercial office building. Pexels photo 164572: https://www.pexels.com/photo/164572/
+
+Rendered check 29 Dec 2026: desktop 1280x900 and mobile 390x844 screenshots at `screenshots/info-premium-desktop.png` and `screenshots/info-premium-mobile.png`, viewed after capture. No horizontal overflow on either viewport. Deadline tool click test changed acceptance to 1 February 2027 with 7 inspection days and returned Monday 8 February 2027. Table of Contents tab was hidden over the hero, appeared after scrolling, opened on click, and closed after a section link click. FAQ first item opened on click. Card rows measured equal height on desktop. One headless resource error for Google Fonts tunnel loading was seen in the local test environment; page scripts and local images loaded with no broken images. Real phone and Safari not checked. Push: NONE.
