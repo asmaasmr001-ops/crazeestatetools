@@ -338,7 +338,69 @@ figcaption{font-size:14px;color:#5B6B80;margin-top:8px}
 .src{font-size:14px;color:#5B6B80}
 #answer .btn2{color:#075E75;border-color:#075E75;background:#fff}
 </style>
-</head><body>
+<style id="cet-audit-fix-20261231">
+/* Audit fixes 31 Dec 2026: contrast, help button, tables, mobile overflow. Design unchanged. */
+.chat.open,.chat.show{display:block!important}
+img{max-width:100%}
+.tablewrap,.tableWrap,.tblwrap{overflow-x:auto!important;max-width:100%;-webkit-overflow-scrolling:touch}
+table{background:#fff!important;color:#0A1628!important}
+table th{background:#0A1628!important;color:#fff!important}
+table td{color:#0A1628!important}
+table td a{color:#075E75!important}
+.card,.qCard,.qa,.infoCard,.chartCard,.callout{color:#0A1628!important}
+.card h2,.card h3,.card h4,.qCard h3,.qa summary,.infoCard h2,.infoCard h3,.chartCard h3,.callout h3,.callout h4{color:#0A1628!important}
+.card p,.card li,.qCard p,.qa p,.infoCard p,.chartCard p,.callout p{color:#33475F!important}
+.card span,.card b,.qCard span,.infoCard span,.chartCard span,.chartCard b,.callout span,.callout b{color:#0A1628!important}
+.card a,.qCard a,.infoCard a,.chartCard a{color:#075E75!important}
+.card .cardImg span,.cardImg span{color:#fff!important}
+.qQuestion{color:#0A1628!important}.qAnswer{color:#33475F!important}.qLabel{color:#7A5C1E!important}
+.flow>div,.flow .card,.flow .step{color:#EAF2FB!important}
+.flow>div h3,.flow .card h3,.flow .step h3{color:#fff!important}
+.flow>div p,.flow .card p,.flow .step p{color:#D8E2EE!important}
+.flow>div b,.flow .card b,.flow .step b{color:#E8D9B8!important}
+.flow>div span,.flow .card span,.flow .step span{color:#EAF2FB!important}
+.addons label{color:#0A1628!important;background:#fff!important}
+.addons label span{color:#0A1628!important}.addons label small{color:#43536A!important}
+.note{color:#0A1628!important;font-size:16px!important;line-height:1.6!important}
+.note b,.note span{color:#0A1628!important}
+.legend{color:#33475F!important}.dark .legend{color:#DCE5F0!important}.dark .chartCard .legend,.chartCard .legend{color:#33475F!important}
+.barrow{color:#0A1628}.barrow>span,.barrow>b{color:inherit!important}
+.dark .barrow{color:#fff}.dark .chartCard .barrow,.chartCard .barrow,.salaryBars .barrow{color:#0A1628}
+.dark a{color:#22D3EE!important}
+.dark .card a,.dark .qCard a,.dark .infoCard a,.dark .chartCard a,.dark table td a{color:#075E75!important}
+.dark .btn,.calc .btn{color:#0A1628!important}
+.calc,.resultBox{background:linear-gradient(160deg,#0C1D34,#081426)!important;color:#fff!important;min-width:0}
+.calc h3,.resultBox h3{color:#fff!important}
+.calc label,.resultBox label{color:#EAF2FB!important}
+.calc small,.resultBox small{color:#C9D6E6!important}
+.calc p,.calc li,.resultBox p,.resultBox li{color:#EAF2FB!important}
+.calc .note,.resultBox .note{color:#0A1628!important}
+.calc a,.resultBox a{color:#22D3EE!important}
+.calc .addons label,.calc .addons label span{color:#0A1628!important}
+.calc .addons label small{color:#43536A!important}
+.calc input,.calc select,.calc textarea,.resultBox input,.resultBox select{color:#0A1628!important;background:#fff!important}
+.steps{color:#0A1628!important}.steps li{color:#0A1628!important}
+.donutHole{color:#0A1628!important}.donutHole span,.donutHole b{color:#0A1628!important}
+.btn2{color:#0A1628!important;border-color:#0A1628!important}
+.hero .btn2,.dark .btn2,header .btn2{color:#DFF4FA!important;border-color:rgba(159,220,236,.7)!important}
+.btn:not(.btn2){color:#0A1628!important}
+.openingCardTitle{font-size:19px!important;line-height:1.35!important;margin:0 0 10px!important}
+.chat{color:#0A1628!important}.chat p,.chat strong{color:#0A1628!important}
+@media(max-width:760px){.calcgrid,.toolGrid{grid-template-columns:1fr!important}.calc,.resultBox{min-width:0}.resultBox p,.calc p{overflow-wrap:anywhere}}
+@media(max-width:640px){.grid,.grid2,.grid3,.grid4,.qDeck,.infoGrid,.checkGrid{grid-template-columns:1fr!important}.card,.qCard,.dark{min-width:0}.barrow{grid-template-columns:minmax(0,1fr) 92px!important}}
+@media(max-width:560px){.statRow{grid-template-columns:1fr!important}.stat{min-width:0}}
+.flow article.card,.flow article.step{background:#fff!important;color:#0A1628!important}
+.flow article.card h3,.flow article.step h3{color:#0A1628!important}
+.flow article.card p,.flow article.step p{color:#33475F!important}
+.flow article.card b,.flow article.step b{color:#0A1628!important}
+.licenseLinks a{color:#075E75!important;background:#fff!important}
+.dark .callout{background:#FFF8E8!important;color:#0A1628!important}
+.dark .callout p,.dark .callout strong,.dark .callout li{color:#0A1628!important}
+a.dlBtn,.dark a.dlBtn{color:#fff!important}
+.dark .qLabel{color:#E8D9B8!important}
+.dark .qCard .qLabel{color:#7A5C1E!important}
+.filterbtn.active{color:#fff!important}
+</style></head><body>
 <header><div class="nav"><a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
 <button class="menuBtn" id="menuBtn" aria-expanded="false">Menu</button>
 <nav class="mainnav" id="mainNav"><a href="index.html">Home</a><a href="mobile-home-cost.html">Mobile Home Cost</a><a href="mortgage-loans-refinance.html">Mortgage Loans</a><a href="modular-home-prices.html">Modular Prices</a><a href="what-does-contingent-mean-in-real-estate.html">Contingent Guide</a></nav></div></header>
@@ -359,9 +421,9 @@ figcaption{font-size:14px;color:#5B6B80;margin-top:8px}
 <p class="heroActions"><button class="btn" id="listenBtn" type="button">Listen</button><button class="btn btn2" id="shareBtn" type="button">Share</button><button class="btn btn2" id="printBtn" type="button">Print</button></p><p id="shareMsg" aria-live="polite"></p>
 <p class="intro">A mobile home price only becomes real when you turn it into a monthly payment. The same $100,000 home can cost $839 or $653 a month in loan payments depending on the loan type, and lot rent can add more than either gap. This page stays on affordability: payment, income, cash down and credit. For the full project cost with land, setup and foundation line by line, use our <a href="mobile-home-cost.html">mobile home cost guide</a>.</p>
 <div class="grid">
-<article class="card"><h3><a href="#payment-examples">Start with the payment</a></h3><p>See $50,000, $60,000, $100,000 and $150,000 homes on both loan types, with the rate and term stated.</p></article>
-<article class="card"><h3><a href="#income">Check the income</a></h3><p>Lenders count the loan payment plus lot rent, tax and insurance against your income, not the home price alone.</p></article>
-<article class="card"><h3><a href="#credit-down">Know your credit lane</a></h3><p>A 580 score, a 500 score and no score each lead to a different down payment. Know yours before you shop.</p></article>
+<article class="card"><h2 class="openingCardTitle"><a href="#payment-examples">Start with the payment</a></h2><p>See $50,000, $60,000, $100,000 and $150,000 homes on both loan types, with the rate and term stated.</p></article>
+<article class="card"><h2 class="openingCardTitle"><a href="#income">Check the income</a></h2><p>Lenders count the loan payment plus lot rent, tax and insurance against your income, not the home price alone.</p></article>
+<article class="card"><h2 class="openingCardTitle"><a href="#credit-down">Know your credit lane</a></h2><p>A 580 score, a 500 score and no score each lead to a different down payment. Know yours before you shop.</p></article>
 </div></section>
 
 <section id="calculator"><div class="dark"><h2>Mobile Home Payment Calculator</h2>
@@ -572,4 +634,40 @@ tocPanel.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{tocPan
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tocPanel.classList.contains('open'))setToc(false);});
 function tocVisibility(){const past=heroEl.getBoundingClientRect().bottom<80;tocTab.classList.toggle('show',past);if(!past&&tocPanel.classList.contains('open')){tocPanel.classList.remove('open');tocPanel.setAttribute('aria-hidden','true');tocTab.setAttribute('aria-expanded','false');}}
 window.addEventListener('scroll',tocVisibility,{passive:true});window.addEventListener('resize',tocVisibility);tocVisibility();
+</script><script id="cet-audit-fix-js-20261231">
+(function(){
+/* Wrap any table that has no scroll wrapper so phones never scroll sideways. */
+document.querySelectorAll('table').forEach(function(t){
+  var p=t.parentElement;
+  if(p&&/tablewrap|tblwrap/i.test(p.className||''))return;
+  var w=document.createElement('div');w.className='tablewrap';
+  t.parentNode.insertBefore(w,t);w.appendChild(t);
+});
+/* Clamp-on-blur support: re-run the page calculator after leaving a number field. */
+document.querySelectorAll('input[type="number"]').forEach(function(i){
+  i.addEventListener('blur',function(){i.dispatchEvent(new Event('input',{bubbles:true}));});
+});
+/* Ask box: home page matcher (askTokens/askBest) on every page. Unrelated questions refuse. */
+var askStop=new Set(['the','and','for','with','what','how','does','do','can','could','should','would','will','you','your','this','that','from','are','is','was','were','a','an','to','of','in','on','at','by','my','i','me','if','it','please','tell','about','explain','mean','who','when','where','why','which','while','during','near','much','many','get','there','their','they','them','be','been','am','or','as','into','than','then','so','any','some']);
+function askTokens(t){return [...new Set(t.toLowerCase().replace(/[^a-z0-9]+/g,' ').split(' ').filter(function(w){return w.length>=2&&!askStop.has(w)}).map(function(w){if(w.length>6&&w.endsWith('ing'))w=w.slice(0,-3);else if(w.length>5&&w.endsWith('ed'))w=w.slice(0,-2);if(w.length>4&&w.endsWith('es'))w=w.slice(0,-2);else if(w.length>3&&w.endsWith('s')&&!w.endsWith('ss'))w=w.slice(0,-1);if(w.length>4&&w.endsWith('e'))w=w.slice(0,-1);return w;}))];}
+function askBest(query,pairs){var words=askTokens(query);if(!words.length)return null;var scored=[];pairs.forEach(function(p){var qt=new Set(askTokens(p[0]));var m=0;words.forEach(function(w){if(qt.has(w))m++;});if(m)scored.push({a:p[1],m:m,cover:m/words.length,qcover:qt.size?m/qt.size:0});});scored.sort(function(x,y){return (y.cover-x.cover)||(y.qcover-x.qcover)||(y.m-x.m)});for(var i=0;i<scored.length;i++){var s=scored[i];var need=words.length===1?1:Math.max(2,Math.ceil(words.length*0.6));if(s.m<need||s.cover<0.6)continue;var yesNo=/^(yes|no)\b/i.test(s.a.trim());if(yesNo&&!(s.cover===1&&s.qcover>=0.6))continue;if(words.length>1&&s.qcover<0.34)continue;return s.a;}return null;}
+function askPairs(){var pairs=[];
+  document.querySelectorAll('details.qa').forEach(function(d){var q=d.querySelector('summary'),a=d.querySelector('p');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});
+  document.querySelectorAll('.faqItem').forEach(function(d){var q=d.querySelector('.faqQ')||d.querySelector('h3'),a=d.querySelector('.faqA')||d.querySelector('p');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});
+  document.querySelectorAll('div.qa').forEach(function(d){var q=d.querySelector('h3'),a=d.querySelector('p');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});
+  document.querySelectorAll('details.faq').forEach(function(d){var q=d.querySelector('summary'),a=d.querySelector('p');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});
+  document.querySelectorAll('.qCard').forEach(function(c){var q=c.querySelector('.qQuestion'),a=c.querySelector('.qAnswer');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});
+  return pairs;}
+var input=document.getElementById('q')||document.getElementById('chatQ')||document.getElementById('chatInput');
+var btn=document.getElementById('askBtn')||document.getElementById('chatAsk');
+var out=document.getElementById('ans')||document.getElementById('chatAns')||document.getElementById('chatOut')||document.getElementById('chatAnswer');
+if(input&&btn&&out){
+  var nb=btn.cloneNode(true);btn.parentNode.replaceChild(nb,btn);
+  var ni=input.cloneNode(true);input.parentNode.replaceChild(ni,input);
+  function ask(){var best=askBest(ni.value,askPairs());
+    out.innerText=best||'I do not have an answer to that on this page. Try asking about the topic of this page, or check the questions section on this page.';}
+  nb.addEventListener('click',ask);
+  ni.addEventListener('keydown',function(e){if(e.key==='Enter')ask();});
+}
+})();
 </script></body></html>

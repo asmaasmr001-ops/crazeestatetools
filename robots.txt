@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crazeestatetools.vercel.app/sitemap.xml
