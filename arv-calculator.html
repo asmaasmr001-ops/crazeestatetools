@@ -1,0 +1,689 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARV Calculator: After Repair Value and Max Offer 2027</title>
+<meta name="description" content="ARV calculator for 2027. Estimate after repair value from sold comps, check the 70% rule max offer, flip profit and BRRRR refinance cash left in the deal.">
+<link rel="canonical" href="https://crazeestatetools.vercel.app/arv-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Crazy Estate Tools"><meta property="og:title" content="ARV Calculator: After Repair Value and Max Offer 2027"><meta property="og:description" content="ARV calculator for 2027. Estimate after repair value from sold comps, check the 70% rule max offer, flip profit and BRRRR refinance cash left in the deal."><meta property="og:url" content="https://crazeestatetools.vercel.app/arv-calculator.html"><meta property="og:image" content="https://crazeestatetools.vercel.app/assets/hic-modern-house.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "ARV Calculator", "description": "ARV calculator for 2027. Estimate after repair value from sold comps, check the 70% rule max offer, flip profit and BRRRR refinance cash left in the deal.", "dateModified": "2026-12-30", "url": "https://crazeestatetools.vercel.app/arv-calculator.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "index.html"}, {"@type": "ListItem", "position": 2, "name": "Mortgage, Loans and Refinance", "item": "mortgage-loans-refinance.html"}, {"@type": "ListItem", "position": 3, "name": "ARV Calculator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate the ARV?", "acceptedAnswer": {"@type": "Answer", "text": "Find three to five recently sold homes that match your house after repairs in size, beds, baths, condition and location. Divide each sale price by its square footage, take the median price per square foot, and multiply it by your finished square footage. That gives a comp based ARV, with the lowest and highest comps giving a range."}}, {"@type": "Question", "name": "What does ARV mean in real estate?", "acceptedAnswer": {"@type": "Answer", "text": "ARV means after repair value. It is the price a property should sell for, or appraise for, once the planned repairs are finished. It is a forecast based on renovated comparable sales, not the as is value today and not the purchase price plus the repair budget."}}, {"@type": "Question", "name": "How do you calculate 70% ARV?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the ARV by 0.70, then subtract repair costs. On a $276,133 ARV with $55,000 of repairs including contingency, the maximum offer is $193,293 minus $55,000, which is $138,293. Subtract a wholesale assignment fee as well if you are wholesaling the deal."}}, {"@type": "Question", "name": "What is 75% of ARV?", "acceptedAnswer": {"@type": "Answer", "text": "Seventy five percent of ARV is ARV multiplied by 0.75. On a $276,133 ARV that is $207,100. Investors use 75% in two different ways: as a looser offer rule in some markets, and as a common cash out refinance loan limit on a one unit rental. The two uses are not the same calculation."}}, {"@type": "Question", "name": "What is a good ARV for a rental property?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single good ARV number. For a BRRRR rental, the ARV is good when a refinance loan at your lender loan to value limit returns most of your cash and the rent still covers the new payment, taxes, insurance and expenses. A high ARV with weak rent can still be a bad rental."}}, {"@type": "Question", "name": "What is the 70% rule in real estate?", "acceptedAnswer": {"@type": "Answer", "text": "The 70% rule says pay no more than 70% of the after repair value minus repair costs. The other 30% of ARV must cover buying costs, financing, holding costs, selling costs and profit. It is a screening rule of thumb, not a lender rule and not a guarantee of profit."}}, {"@type": "Question", "name": "Is the 70% rule still good in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "It is still a useful first screen in 2027, but it is not the final answer. On a low priced house, fixed costs can eat more than 30% of ARV. On a high priced house with a light rehab, 70% may be stricter than you need. Always run the full cost profit check after the rule."}}, {"@type": "Question", "name": "What is the average profit on a house flip?", "acceptedAnswer": {"@type": "Answer", "text": "Profit varies by market, price and risk, so no single average decides your deal. What matters is your margin after every cost. Many flippers want profit to be a clear share of ARV and a clear return on cash invested, because one repair surprise or one price cut can remove a thin margin."}}, {"@type": "Question", "name": "How many comps do I need for ARV?", "acceptedAnswer": {"@type": "Answer", "text": "Use at least three closed sales, and three to five good comps is the working range on this page. Appraisals for loans sold to Fannie Mae report a minimum of three closed comparables, generally from the last 12 months. Recent, nearby and similar beats a long list of loose sales."}}, {"@type": "Question", "name": "Can I use active listings as comps?", "acceptedAnswer": {"@type": "Answer", "text": "Do not build ARV on asking prices. A listing shows what a seller hopes to get, and unsold flips can sit overpriced for months. Use closed sales for the ARV, then look at active listings only to see your competition and how long similar homes are taking to sell."}}, {"@type": "Question", "name": "Why is my ARV different from the appraisal?", "acceptedAnswer": {"@type": "Answer", "text": "An appraiser adjusts each comp for size, room count, condition, site and other differences, and the value must sit inside the adjusted range. A price per square foot estimate is simpler and can miss those adjustments. If the appraisal comes in low, a refinance loan and a financed buyer offer can both shrink."}}, {"@type": "Question", "name": "What repair costs should I include?", "acceptedAnswer": {"@type": "Answer", "text": "Include the full scope: roof, systems, kitchen, baths, flooring, paint, exterior and permits, plus a contingency for surprises. In this calculator the contingency percent is added to your repair budget before the max offer and profit are worked out, so an overrun does not come straight out of profit."}}, {"@type": "Question", "name": "What holding and selling costs should I include?", "acceptedAnswer": {"@type": "Answer", "text": "Holding costs include loan interest, points and fees, taxes, insurance, utilities and yard care for every month you own the house. Selling costs include agent commission and seller closing costs. Enter your own figures, because these costs decide whether a deal that passes the 70% rule still makes money."}}, {"@type": "Question", "name": "How does BRRRR refinance cash work?", "acceptedAnswer": {"@type": "Answer", "text": "After repairs and renting, a cash out refinance loan is based on the appraised value and the lender loan to value limit. Cash left in the deal equals your all in cost plus refinance closing costs minus the new loan. For a conventional one unit rental, Fannie Mae caps cash out refinance at 75% of value, with seasoning rules."}}, {"@type": "Question", "name": "Can I calculate ARV by address here?", "acceptedAnswer": {"@type": "Answer", "text": "This page does not look up an address or pull sales for you. You enter the closed comps you found, which keeps every sale visible and checkable. That is slower than an address lookup, but it stops a hidden comp set from inflating your offer without you seeing why."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:#0F1B2D;background:#F5F8FB;line-height:1.65}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}header{position:sticky;top:0;background:#0A1628;color:#fff;z-index:30;box-shadow:0 0 24px rgba(34,211,238,.35)}
+.nav{display:flex;gap:16px;align-items:center;padding:14px 20px;flex-wrap:wrap;max-width:1180px;margin:auto}
+.logo{font-weight:800;font-size:22px;color:#fff;text-decoration:none;margin-right:auto}.logo span{color:#22D3EE;text-shadow:0 0 14px #22D3EE}.logo b{color:#D4A94F}
+nav.mainnav{display:flex;gap:16px;flex-wrap:wrap}nav.mainnav a{color:#DCE5F0;text-decoration:none;font-weight:600}
+.menuBtn{display:none;background:transparent;border:1px solid #22D3EE;color:#22D3EE;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer}
+.hero{background:linear-gradient(90deg,rgba(5,13,26,.95) 0%,rgba(5,13,26,.92) 38%,rgba(10,22,40,.66) 62%,rgba(10,22,40,.20) 100%),url('assets/hero-home-property.jpg') 78% 36%/cover no-repeat #050D1A;color:#fff;min-height:500px;display:flex;align-items:center;padding:56px 0;overflow:hidden}
+.heroGrid{display:block;width:100%}
+.heroCopy{min-width:0;max-width:620px;text-shadow:0 2px 18px rgba(0,0,0,.55);background:linear-gradient(90deg,rgba(5,13,26,.72),rgba(5,13,26,.45) 70%,rgba(5,13,26,0));border-radius:24px;padding:30px 34px 30px 0}.heroSub{font-size:18px;color:#EAF2FB;max-width:520px;margin:0 0 24px;line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 20px;padding:0;list-style:none}.chips li{border:1px solid rgba(34,211,238,.55);background:rgba(18,35,61,.8);color:#DCE5F0;border-radius:999px;padding:7px 13px;font-size:14px;font-weight:700}.chips b{color:#D4A94F}
+.heroActions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0}.heroActions .btn{padding:11px 18px}.heroMeta{color:rgba(185,201,222,.85);font-size:13px;margin:18px 0 0}
+.crumb{color:rgba(185,201,222,.82);font-size:13px;margin:0 0 14px}.crumb a{color:#22D3EE}
+.eyebrow{color:rgba(34,211,238,.88);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:11px;margin:0}
+h1{font-family:Sora,Arial,sans-serif;font-size:clamp(38px,4.6vw,58px);line-height:1.04;margin:10px 0 16px;letter-spacing:-.01em}h1 em{color:#D4A94F;font-style:normal;text-shadow:0 0 20px rgba(212,169,79,.7)}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;margin:0 0 14px}h3{font-size:20px;line-height:1.3}
+.intro{font-size:19px;max-width:900px}.direct{margin:0 0 20px;background:rgba(5,13,26,.75);color:#EAF2FB;border:1px solid rgba(34,211,238,.55);border-left:6px solid #D4A94F;border-radius:18px;padding:20px 22px;max-width:980px}
+.btn{display:inline-block;background:#D4A94F;color:#0A1628;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;box-shadow:0 0 20px rgba(212,169,79,.45);font-size:16px}
+.btn2{background:transparent;color:#22D3EE;border:1px solid #22D3EE;box-shadow:none}
+section{padding:52px 0;position:relative}section:before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(760px,86%);height:2px;background:linear-gradient(90deg,transparent,#22D3EE,#D4A94F,transparent);box-shadow:0 0 16px rgba(34,211,238,.7)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #DCE5F0;border-radius:20px;padding:22px;box-shadow:0 10px 28px rgba(10,22,40,.08);display:flex;flex-direction:column}
+.card:hover{border-color:#22D3EE;box-shadow:0 0 24px rgba(34,211,238,.35)}.card a{margin-top:auto;font-weight:800;color:#075E75}
+.count{color:#8A6A1F;font-weight:800}
+.cardImg{position:relative;height:150px;border-radius:14px;overflow:hidden;margin-bottom:14px;background:#12233D}.cardImg img{width:100%;height:100%;object-fit:cover;display:block}.cardImg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,40,0) 55%,rgba(10,22,40,.38))}.cardImg span{position:absolute;right:12px;bottom:8px;z-index:2;color:#fff;font-size:30px;font-weight:800;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.dark{background:#0A1628;color:#fff;border-radius:28px;padding:40px 28px}.dark:before{display:none}
+.calcgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}.calc{background:rgba(18,35,61,.92);border:1px solid rgba(34,211,238,.6);border-radius:24px;padding:24px;box-shadow:0 0 44px rgba(34,211,238,.3)}
+.field{margin:13px 0}.field label{display:block;font-weight:700;margin-bottom:6px}.field small{color:#B9C9DE}
+.field input,.field select{width:100%;padding:12px 16px;border-radius:999px;border:1px solid rgba(220,229,240,.5);background:#050D1A;color:#fff;font-size:16px}
+.result{font-size:40px;color:#D4A94F;font-weight:800;text-shadow:0 0 20px rgba(212,169,79,.7);line-height:1.15}
+.range{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.range div{background:#050D1A;border:1px solid rgba(34,211,238,.45);border-radius:14px;padding:12px;text-align:center}.range b{display:block;color:#22D3EE;font-size:20px}
+.stack{display:flex;height:34px;border-radius:999px;overflow:hidden;margin:14px 0;border:1px solid rgba(255,255,255,.35)}
+.stack i{display:block;height:100%}#segPI{background:#22D3EE}#segTax{background:#D4A94F}#segIns{background:#7DD3FC}#segPMI{background:#F59E0B}
+.legend{font-size:14px;color:#DCE5F0}.legend span{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 5px 0 12px}
+.tocTab{position:fixed;left:0;top:46%;transform:translateY(-50%) translateX(-110%);z-index:35;background:#0A1628;color:#22D3EE;border:1px solid rgba(34,211,238,.65);border-left:0;border-radius:0 10px 10px 0;padding:14px 7px;font:800 13px Inter,Arial,sans-serif;letter-spacing:.04em;writing-mode:vertical-rl;cursor:pointer;box-shadow:4px 0 18px rgba(10,22,40,.28);transition:transform .25s ease,background .2s ease,color .2s ease}
+.tocTab.show{transform:translateY(-50%) translateX(0)}
+.tocTab:hover,.tocTab:focus-visible{background:#12233D;color:#D4A94F;outline:2px solid #D4A94F;outline-offset:2px}
+.tocPanel{position:fixed;left:0;top:0;bottom:0;width:min(330px,86vw);z-index:36;background:#fff;border-right:1px solid #DCE5F0;box-shadow:18px 0 44px rgba(10,22,40,.28);padding:22px 22px 28px;overflow-y:auto;transform:translateX(-105%);transition:transform .28s ease;visibility:hidden}
+.tocPanel.open{transform:translateX(0);visibility:visible}
+.tocPanel h2{font-size:21px;margin:0 44px 6px 0;color:#0A1628}
+.tocPanel p{color:#52657D;font-size:14px;margin:0 0 14px}
+.tocPanel ul{list-style:none;margin:0;padding:0}
+.tocPanel li{border-top:1px solid #E4ECF5}
+.tocPanel a{display:block;padding:11px 4px;color:#0F1B2D;text-decoration:none;font-weight:650;line-height:1.4}
+.tocPanel a:hover,.tocPanel a:focus-visible{color:#075E75;background:#EEF6FA;outline:none}
+.tocClose{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:1px solid #B9C9DE;background:#F5F8FB;color:#0A1628;font-size:20px;line-height:1;cursor:pointer}
+.tocClose:hover,.tocClose:focus-visible{border-color:#22D3EE;color:#075E75;outline:2px solid #22D3EE;outline-offset:2px}
+section[id]{scroll-margin-top:86px}
+.barrow{display:grid;grid-template-columns:minmax(180px,1.2fr) 2fr 40px;gap:12px;align-items:center;margin:10px 0}
+.bar{height:22px;background:#DCE5F0;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#22D3EE,#D4A94F);box-shadow:0 0 16px rgba(34,211,238,.7)}
+.tablewrap{overflow-x:auto;border-radius:16px}table{width:100%;min-width:640px;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 28px rgba(10,22,40,.08)}
+th,td{padding:14px;border:1px solid #DCE5F0;text-align:left;vertical-align:top}th{background:#0A1628;color:#fff}tr:nth-child(even) td{background:#EEF6FA}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:20px 0}
+.flow div{background:linear-gradient(160deg,#12233D,#075E75);color:#fff;border-radius:18px;padding:18px;border:1px solid rgba(34,211,238,.5)}.flow b{color:#D4A94F;display:block;font-size:18px}
+details.qa{background:#fff;border:1px solid #DCE5F0;border-radius:14px;padding:16px 18px;margin:10px 0}summary{font-weight:800;cursor:pointer}
+.qLabel{color:#075E75;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+footer{background:#050D1A;color:#DCE5F0;padding:30px 0;font-size:14px}footer a{color:#22D3EE}
+.mascot{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;border:2px solid #22D3EE;background:#0A1628;color:#D4A94F;font-size:26px;font-weight:800;box-shadow:0 0 26px rgba(34,211,238,.85);cursor:pointer;z-index:40}
+.chat{display:none;position:fixed;right:20px;bottom:92px;width:min(350px,92vw);background:#fff;border-radius:20px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.3);z-index:40}
+.chat input{width:100%;padding:11px 14px;border-radius:999px;border:1px solid #B9C9DE;font-size:16px}
+input[type=email]{padding:12px 16px;border-radius:999px;border:1px solid #B9C9DE;width:min(340px,90%);font-size:16px}
+@media(max-width:900px){.hero{min-height:540px;align-items:flex-start;padding:34px 0 120px;background:linear-gradient(180deg,rgba(5,13,26,.94) 0%,rgba(5,13,26,.78) 44%,rgba(10,22,40,.28) 82%,rgba(10,22,40,.20) 100%) #050D1A}.heroCopy{max-width:100%;padding:24px 20px 24px 0}}
+@media(max-width:760px){.calcgrid{grid-template-columns:1fr}.heroSub{font-size:17px}.tocTab{font-size:12px;padding:12px 6px}.menuBtn{display:block}nav.mainnav{display:none;width:100%;flex-direction:column}nav.mainnav.open{display:flex}.barrow{grid-template-columns:1fr 34px}.barrow .bar{grid-column:1/-1;order:3}.range{grid-template-columns:1fr}}
+@media print{header,.mascot,.chat,.noprint,.tocTab,.tocPanel{display:none}section{padding:20px 0}}
+.qDeck{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px;margin:14px 0 8px}
+.qCard{position:relative;background:#fff;border:1px solid #DCE5F0;border-top:4px solid #22D3EE;border-radius:16px;padding:20px 20px 18px;box-shadow:0 10px 24px rgba(10,22,40,.10)}
+.qCard::before{content:"";position:absolute;inset:0;transform:translate(7px,7px) rotate(.6deg);background:#EAF4FA;border:1px solid #DCE5F0;border-radius:16px;z-index:-1}
+.qCard:nth-child(2){border-top-color:#D4A94F}
+.qCard:nth-child(3){border-top-color:#0A1628}
+.qQuestion{font-weight:800;color:#0F1B2D;font-size:17px;line-height:1.4;margin:0 0 10px}
+.qAnswer{color:#334155;line-height:1.65;margin:0}
+@media(max-width:640px){.qDeck{grid-template-columns:1fr;gap:16px}.qCard{padding:17px}}
+/* Unified typography system, 27 Dec 2026: one scale every section */
+body{font-size:16px;line-height:1.65}
+p{margin:0 0 14px}
+h1,h2,h3{font-family:Sora,Arial,sans-serif;color:inherit}
+h2{font-size:34px;line-height:1.2;font-weight:800;letter-spacing:-.01em;margin:0 0 14px}
+h3{font-size:20px;line-height:1.35;font-weight:750;margin:0 0 10px}
+section{padding:56px 0}
+.intro,.heroSub{font-size:18px;line-height:1.6}
+.card,.qCard{padding:24px}
+.card h3,.qQuestion{font-size:20px;line-height:1.35;font-weight:750;margin:0 0 10px}
+.card p,.qAnswer,details.qa p,li{font-size:16px;line-height:1.65}
+.card a{font-size:16px;font-weight:800;color:#075E75;text-underline-offset:3px}
+.count{font-size:15px}
+.qLabel,.eyebrow{font-size:12px;letter-spacing:.12em}
+summary{font-size:17px;line-height:1.45;font-weight:750}
+table{font-size:15px;line-height:1.55}
+.flow b{font-size:18px;line-height:1.35}
+.field label{font-size:15px}
+.field small,.legend,.heroMeta,.crumb{font-size:14px;line-height:1.55}
+.btn,nav.mainnav a{font-size:16px}
+.tocPanel h2{font-size:22px}
+.tocPanel a{font-size:16px}
+@media(max-width:760px){h2{font-size:28px}h3,.card h3,.qQuestion{font-size:19px}section{padding:44px 0}.card,.qCard{padding:20px}.intro,.heroSub{font-size:17px}}
+
+/* Premium elegant polish, 27 Dec 2026: visual only, content unchanged */
+:root{--navy:#0A1628;--ink:#14243A;--muted:#5B6B80;--gold:#C6A15B;--gold-soft:#E8D9B8;--aqua:#1FA8C9;--line:#E6DFD2;--ivory:#F8F6F1;--paper:#FFFFFF}
+body{background:var(--ivory);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;padding:0 24px}
+header{background:rgba(8,20,38,.97);box-shadow:0 1px 0 rgba(198,161,91,.35),0 12px 32px rgba(8,20,38,.18);backdrop-filter:blur(10px)}
+.nav{padding:16px 24px;max-width:1160px}
+.logo{font-family:Sora,Arial,sans-serif;font-weight:700;letter-spacing:-.02em;font-size:21px}
+.logo span{color:#7FD8EC;text-shadow:none}.logo b{color:var(--gold)}
+nav.mainnav a{font-weight:500;font-size:15px;color:#D8E2EE;letter-spacing:.01em}
+nav.mainnav a:hover{color:#fff}
+.hero{min-height:520px;padding:72px 0;background:linear-gradient(90deg,rgba(6,16,30,.96) 0%,rgba(6,16,30,.90) 40%,rgba(8,22,40,.55) 68%,rgba(8,22,40,.18) 100%) #060F1E}
+.heroCopy{background:transparent;border-radius:0;padding:0;max-width:600px;text-shadow:none}
+.crumb{font-size:13px;letter-spacing:.02em;color:rgba(216,226,238,.78)}
+.crumb a{color:#9ADCEC;text-decoration:none}
+.eyebrow{color:var(--gold-soft);font-size:11px;letter-spacing:.22em;font-weight:600}
+.eyebrow:before{content:"";display:inline-block;width:34px;height:1px;background:var(--gold);vertical-align:middle;margin-right:12px}
+h1{font-family:Sora,Arial,sans-serif;font-weight:700;font-size:clamp(42px,4.8vw,62px);letter-spacing:-.025em;line-height:1.05;margin:18px 0 18px}
+h1 em{color:var(--gold);text-shadow:none}
+.heroSub{color:#E6EDF5;font-weight:400;max-width:500px}
+.heroMeta{color:rgba(216,226,238,.72);font-size:13px;letter-spacing:.02em}
+.btn{background:linear-gradient(180deg,#D8B878,#C6A15B);color:#0A1628;font-weight:700;letter-spacing:.01em;padding:13px 24px;border:1px solid rgba(255,255,255,.25);box-shadow:0 10px 24px rgba(198,161,91,.28),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 30px rgba(198,161,91,.34),inset 0 1px 0 rgba(255,255,255,.45)}
+.btn2{background:rgba(255,255,255,.04);color:#DFF4FA;border:1px solid rgba(159,220,236,.55);box-shadow:none;font-weight:600}
+.btn2:hover{background:rgba(255,255,255,.10)}
+section{padding:72px 0}
+section:before{width:min(1160px,calc(100% - 48px));height:1px;background:linear-gradient(90deg,transparent,rgba(198,161,91,.65),rgba(31,168,201,.35),transparent);box-shadow:none}
+h2{font-family:Sora,Arial,sans-serif;font-weight:700;letter-spacing:-.022em;color:var(--navy);font-size:34px}
+h3{font-family:Sora,Arial,sans-serif;font-weight:600;letter-spacing:-.01em;color:var(--navy)}
+.intro{color:var(--muted)}
+.direct{background:#0D1E36;border:1px solid rgba(198,161,91,.45);border-left:3px solid var(--gold);border-radius:16px;padding:24px 26px;box-shadow:0 18px 40px rgba(8,20,38,.16)}
+.grid{gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 6px 18px rgba(20,36,58,.05),0 18px 40px rgba(20,36,58,.05);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-3px);border-color:#D8C9A3;box-shadow:0 10px 24px rgba(20,36,58,.07),0 24px 48px rgba(20,36,58,.09)}
+.card p{color:var(--muted)}
+.card a{color:#8A6A2F;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(198,161,91,.55);padding-bottom:2px;align-self:flex-start}
+.card a:hover{color:var(--navy);border-bottom-color:var(--navy)}
+.cardImg{height:158px;border-radius:12px;margin-bottom:18px}
+.cardImg:after{background:linear-gradient(180deg,rgba(8,20,38,0) 58%,rgba(8,20,38,.32))}
+.dark{background:linear-gradient(160deg,#0C1D34,#081426);border:1px solid rgba(198,161,91,.30);border-radius:24px;padding:48px 36px;box-shadow:0 28px 64px rgba(8,20,38,.22)}
+.dark h2,.dark h3{color:#fff}
+.calc{background:rgba(255,255,255,.04);border:1px solid rgba(216,226,238,.22);border-radius:20px;padding:28px;box-shadow:none}
+.field label{font-weight:600;color:#E6EDF5}
+.field input,.field select{border-radius:12px;border:1px solid rgba(216,226,238,.28);background:rgba(4,12,24,.72);padding:13px 16px}
+.field input:focus,.field select:focus{outline:2px solid rgba(198,161,91,.75);outline-offset:1px}
+.result{color:var(--gold);text-shadow:none;font-family:Sora,Arial,sans-serif;font-weight:700;letter-spacing:-.02em}
+.range div{background:rgba(4,12,24,.55);border:1px solid rgba(216,226,238,.18);border-radius:14px;padding:14px}
+.range b{color:#9ADCEC;font-family:Sora,Arial,sans-serif}
+.stack{height:26px;border:0}
+.qDeck{gap:22px}
+.qCard{border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:16px;padding:26px;box-shadow:0 6px 18px rgba(20,36,58,.05)}
+.qCard::before{background:#F1EBDD;border-color:var(--line);border-radius:16px;transform:translate(6px,6px) rotate(.4deg)}
+.qCard:nth-child(2){border-top-color:var(--aqua)}
+.qCard:nth-child(3){border-top-color:var(--navy)}
+.qLabel{background:transparent;color:#8A6A2F;letter-spacing:.16em;font-size:11px;font-weight:700;text-transform:uppercase;display:flex;align-items:center;gap:12px;margin:34px 0 4px}.qLabel::before{content:"";width:34px;height:1px;background:var(--gold);flex:none}
+.qQuestion{color:var(--navy);font-family:Sora,Arial,sans-serif;font-weight:600}
+.qAnswer{color:var(--muted)}
+.tablewrap{border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 36px rgba(20,36,58,.06)}
+table{box-shadow:none;border-radius:0}
+th{background:var(--navy);color:#fff;font-family:Sora,Arial,sans-serif;font-weight:600;font-size:14px;letter-spacing:.02em;border-color:rgba(255,255,255,.12);border-bottom:2px solid var(--gold);padding:16px}
+td{border-color:#EAE4D6;padding:16px;color:var(--ink)}
+tr:nth-child(even) td{background:#FBF9F4}
+td a{color:#8A6A2F;font-weight:600}
+.flow div{background:#0D1E36;border:1px solid rgba(198,161,91,.35);border-radius:16px;padding:20px}
+.flow b{color:var(--gold);font-family:Sora,Arial,sans-serif}
+details.qa{border:1px solid var(--line);border-radius:14px;padding:18px 22px;box-shadow:0 4px 14px rgba(20,36,58,.04)}
+details.qa summary{color:var(--navy);font-family:Sora,Arial,sans-serif;font-weight:600}
+details.qa p{color:var(--muted)}
+.tocTab{background:var(--navy);color:var(--gold-soft);border-color:rgba(198,161,91,.6);box-shadow:4px 0 18px rgba(8,20,38,.22);font-weight:600}
+.tocPanel{box-shadow:18px 0 44px rgba(8,20,38,.20)}
+footer{background:#060F1E;padding:36px 0 28px;font-size:14px;color:#B9C9DE}
+footer a{color:#9ADCEC;text-decoration:none}
+footer a:hover{color:#fff}
+.mascot{border:1px solid rgba(198,161,91,.75);background:var(--navy);color:var(--gold);box-shadow:0 14px 32px rgba(8,20,38,.32)}
+@media(max-width:760px){section{padding:52px 0}.wrap{padding:0 18px}.hero{min-height:540px;padding:52px 0 110px}.dark{padding:34px 20px}.card,.qCard{padding:22px}h2{font-size:28px}}
+
+/* Card grid alignment, 27 Dec 2026: equal cards, one rhythm every section */
+.wrap{max-width:1200px}
+.grid{align-items:stretch;gap:20px}
+.grid>.card{height:100%;padding:22px}
+.cardImg{flex:0 0 148px;height:148px;margin-bottom:18px}
+.cardImg img{object-position:center}
+.card h3{font-size:17.5px;line-height:1.35;min-height:2.7em;margin:0 0 10px;letter-spacing:-.015em}
+.card p{font-size:15.5px;line-height:1.6;margin:0 0 18px}
+.card a{margin-top:auto;padding-top:2px;font-size:15.5px;line-height:1.4;white-space:nowrap}
+.qDeck{align-items:stretch}
+.qCard{height:100%}
+@media(max-width:760px){.grid>.card{padding:20px}.card h3{min-height:0}.cardImg{flex-basis:150px;height:150px}}
+
+/* Clickable card headings, 27 Dec 2026: no bottom links */
+.card p{margin-bottom:0}
+.card h3 a{margin:0;padding:0;border:0;color:inherit;text-decoration:none;white-space:normal;transition:color .18s ease}
+.card h3 a:hover,.card h3 a:focus-visible{color:#8A6A2F}
+.card a.cardImg{display:block;margin:0 0 18px;padding:0;border:0;white-space:normal}
+.card:hover h3 a{color:#8A6A2F}
+
+/* Section spacing, 27 Dec 2026: clear premium gaps, no glued sections */
+main>section{padding:84px 0;scroll-margin-top:88px}
+main>section:first-of-type{padding-top:72px}
+main>section:nth-of-type(even){background:#FFFFFF;box-shadow:0 0 0 100vmax #FFFFFF;clip-path:inset(0 -100vmax)}
+section h2{margin:0 0 18px}
+section>h3{font-size:26px;line-height:1.3;margin:52px 0 14px}
+section>h3:first-child{margin-top:0}
+section .dark h3{margin-top:40px}
+section .grid,section .flow,section .tablewrap{margin-top:30px;margin-bottom:6px}
+section .qLabel{margin-top:52px}
+section .qDeck{margin-top:18px}
+section details.qa:first-of-type{margin-top:28px}
+section p{max-width:78ch}
+section .grid p,section .qDeck p{max-width:none}
+@media(max-width:760px){main>section{padding:56px 0}main>section:first-of-type{padding-top:48px}section>h3{font-size:23px;margin-top:40px}section .qLabel{margin-top:40px}section .grid,section .flow,section .tablewrap{margin-top:24px}}
+
+/* Premium enjoyable sections, 27 Dec 2026: big images, hover life, gold rhythm */
+main>section>h2{position:relative;padding-bottom:18px;margin-bottom:20px}
+main>section>h2::after{content:"";position:absolute;left:0;bottom:0;width:72px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--aqua))}
+main>section>h2+p{font-size:17.5px;line-height:1.7;color:var(--muted);max-width:72ch}
+#categories .grid,#popular .grid{grid-template-columns:repeat(4,1fr);gap:24px}
+.grid>.card{padding:0 0 24px;overflow:hidden;border-radius:20px}
+.card>h3,.card>p{margin-left:22px;margin-right:22px}
+.card>h3:first-child{margin-top:24px}
+.cardImg{flex:0 0 192px;height:192px;margin:0 0 20px;border-radius:0}
+.cardImg img{transition:transform .45s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(20,36,58,.12),0 32px 64px rgba(20,36,58,.12);border-color:#D8C9A3}
+.card:hover .cardImg img{transform:scale(1.07)}
+.card h3 a::after{content:" \2192";color:var(--gold);opacity:0;transition:opacity .2s ease}
+.card:hover h3 a::after{opacity:1}
+@media(max-width:1020px){#categories .grid,#popular .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){#categories .grid,#popular .grid{grid-template-columns:1fr}.cardImg{flex-basis:178px;height:178px}}
+@media(prefers-reduced-motion:reduce){.card,.cardImg img{transition:none}.card:hover{transform:none}.card:hover .cardImg img{transform:none}}
+
+/* Whole page premium sync, 28 Dec 2026: no plain text walls */
+.lead{font-size:17.5px;line-height:1.7;color:var(--muted);max-width:72ch}
+.infoGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin:26px 0}
+.infoCard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:18px;padding:26px;box-shadow:0 8px 24px rgba(20,36,58,.06)}
+.infoCard:nth-child(even){border-top-color:var(--aqua)}
+.infoCard h3{margin-top:0!important;font-size:22px}
+.infoCard p{color:var(--muted);margin:0}
+.infoCard .big{font-family:Sora,Arial,sans-serif;font-size:30px;font-weight:700;color:var(--navy);letter-spacing:-.02em;margin:0 0 8px}
+.statRow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:22px 0}
+.stat{background:linear-gradient(160deg,#0D1E36,#102A4A);color:#D8E2EE;border:1px solid rgba(198,161,91,.4);border-radius:16px;padding:20px;text-align:center}
+.stat b{display:block;font-family:Sora,Arial,sans-serif;font-size:27px;color:var(--gold);letter-spacing:-.02em;margin-bottom:6px}
+.stat span{font-size:14px;line-height:1.5;display:block}
+.callout{background:#FBF6E9;border:1px solid #E8D9B8;border-left:4px solid var(--gold);border-radius:16px;padding:22px 26px;margin:24px 0;color:var(--ink)}
+.callout p{margin:0;max-width:none}
+.checkGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:24px 0}
+.checkItem{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 6px 18px rgba(20,36,58,.05)}
+.checkItem b{display:flex;align-items:center;gap:10px;font-family:Sora,Arial,sans-serif;color:var(--navy);font-size:17px;margin-bottom:8px}
+.checkItem b::before{content:"✓";display:grid;place-items:center;width:28px;height:28px;flex:none;border-radius:50%;background:var(--gold);color:#0A1628;font-size:15px}
+.checkItem p{color:var(--muted);margin:0;font-size:15.5px}
+.formulaStrip{background:rgba(255,255,255,.05);border:1px solid rgba(198,161,91,.45);border-left:4px solid var(--gold);border-radius:16px;padding:22px 26px;margin:28px 0}
+.formulaStrip b{color:var(--gold);font-family:Sora,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:12px;display:block;margin-bottom:8px}
+.formulaStrip p{margin:0;color:#E6EDF5;max-width:none}
+.dark .checkItem{background:rgba(255,255,255,.05);border-color:rgba(216,226,238,.22)}
+.dark .checkItem b{color:#fff}.dark .checkItem p{color:#C9D6E6}
+#excel .card,#related .card{border-top:3px solid var(--gold);padding-top:26px}
+#excel .card:nth-child(even),#related .card:nth-child(even){border-top-color:var(--aqua)}
+.sheetLines{display:grid;gap:8px;margin-top:16px}
+.sheetLines span{background:#F8F6F1;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;color:var(--muted)}
+#email .emailGrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+#email .card{padding:30px}#email .card h2{font-size:27px}
+@media(max-width:900px){.statRow{grid-template-columns:repeat(2,1fr)}.checkGrid{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.infoGrid,.checkGrid,#email .emailGrid{grid-template-columns:1fr}.statRow{grid-template-columns:1fr 1fr}.infoCard,.checkItem{padding:22px}}
+
+/* Related cards and premium footer, 28 Dec 2026 */
+#related .grid{grid-template-columns:repeat(4,1fr);gap:24px}
+#related .card{border-top:1px solid var(--line);padding:0 0 24px}
+@media(max-width:1020px){#related .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){#related .grid{grid-template-columns:1fr}}
+footer{background:linear-gradient(180deg,#081426,#050D1A);color:#B9C9DE;padding:0;font-size:15px;border-top:3px solid var(--gold)}
+.footerTop{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding:56px 0 42px}
+.footerBrand .logo{font-size:24px;display:inline-block;margin-bottom:14px}
+.footerBrand p{max-width:34ch;line-height:1.7;margin:0}
+.footerCol h3{color:#fff;font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin:4px 0 16px}
+.footerCol ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.footerCol a{color:#B9C9DE;text-decoration:none}
+.footerCol a:hover{color:var(--gold)}
+.footerBottom{border-top:1px solid rgba(198,161,91,.35);padding:22px 0 28px;display:grid;gap:8px}
+.footerBottom p{margin:0;font-size:13.5px;line-height:1.65;color:#8FA3BA;max-width:none}
+.footerBottom .copy{color:#D8E2EE;font-size:14px}
+@media(max-width:900px){.footerTop{grid-template-columns:1fr 1fr;gap:32px}}
+@media(max-width:560px){.footerTop{grid-template-columns:1fr;padding:42px 0 32px}}
+
+/* Full width section intros, 28 Dec 2026: no empty right space beside text */
+main>section>p,main>section>h2+p,main>section>h3+p,main>section .dark>p,main>section .dark>h2+p,main>section .dark>h3+p,.lead,.intro,.direct{max-width:none;width:100%}
+main>section>h2+p,main>section>h3+p,.lead{font-size:17.5px;line-height:1.75;color:var(--muted);text-wrap:pretty}
+main>section .dark>h2+p,main>section .dark .lead{color:#C9D6E6}
+section p{max-width:none}
+section .card p,section .qCard p,section .infoCard p,section .checkItem p,section details.qa p{text-wrap:pretty}
+@media(max-width:760px){main>section>h2+p,main>section>h3+p,.lead{font-size:16.5px;line-height:1.7}}
+
+/* Tool page adaptation, 29 Dec 2026 */
+.heroCopy{max-width:690px}.heroSub{max-width:none;white-space:nowrap;font-size:17.5px}
+#calculator .calcgrid{grid-template-columns:1.05fr .95fr;align-items:start}
+.resultBox{background:rgba(255,255,255,.04);border:1px solid rgba(216,226,238,.22);border-radius:20px;padding:28px}
+.resultBox h3{color:#fff}.resultLabel{color:#C9D6E6;margin:0 0 6px;font-weight:600}
+.resultRows{display:grid;gap:0;margin:18px 0}.resultRows p{display:flex;justify-content:space-between;gap:18px;margin:0;padding:12px 0;border-top:1px solid rgba(216,226,238,.16);color:#C9D6E6}
+.resultRows b{color:#fff;font-family:Sora,Arial,sans-serif;text-align:right;white-space:nowrap}
+.warn{background:#FBF6E9;color:#713F12;border:1px solid #E8D9B8;border-radius:12px;padding:12px 14px;font-weight:600;display:none}
+.dark .lead,.dark>p{color:#C9D6E6}.dark .callout{background:rgba(198,161,91,.10);border-color:rgba(198,161,91,.45);color:#E6EDF5}
+.chartCard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 8px 24px rgba(20,36,58,.06);margin:26px 0}
+#resources .grid{grid-template-columns:repeat(3,1fr)}#compare .qDeck{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){#compare .qDeck{grid-template-columns:1fr 1fr}}@media(max-width:640px){#compare .qDeck{grid-template-columns:1fr}}#strategy .grid{grid-template-columns:repeat(4,1fr)}#related .grid{grid-template-columns:repeat(3,1fr)}
+.velocityGrid{grid-template-columns:repeat(2,1fr)}.dark .checkItem p{color:#C9D6E6}
+#email .emailGrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}#email .infoCard h2{font-size:27px}
+.chat label{font-weight:700;color:var(--navy);display:block;margin:12px 0 6px}.chat .btn{margin-top:12px}
+@media(max-width:1020px){#strategy .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){#calculator .calcgrid{grid-template-columns:1fr}#resources .grid,#related .grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.heroSub{white-space:normal}#email .emailGrid{grid-template-columns:1fr}.velocityGrid{grid-template-columns:1fr}}
+@media(max-width:640px){#resources .grid,#related .grid,#strategy .grid{grid-template-columns:1fr}.resultRows p{flex-direction:column;gap:2px}.resultRows b{text-align:left}}
+
+.resultRows p{display:flex;justify-content:space-between;gap:18px;border-top:1px solid rgba(216,226,238,.18);padding:9px 0;margin:0}
+.resultRows b{color:#fff;text-align:right;white-space:nowrap}
+.warn{display:none;background:rgba(212,169,79,.14);border:1px solid rgba(212,169,79,.65);color:#FFE9B8;border-radius:14px;padding:14px 16px;margin:16px 0}
+.noteBox{background:#EEF6FA;border:1px solid #DCE5F0;border-left:4px solid #C6A15B;border-radius:14px;padding:18px 20px;margin:22px 0}
+.dark .noteBox{background:rgba(255,255,255,.06);color:#E6EDF5}
+.formulaBox{background:#0D1E36;color:#EAF2FB;border-radius:16px;padding:22px 24px;font-size:17px;line-height:1.8;margin:22px 0}
+.formulaBox b{color:#D4A94F}
+.heroSub{max-width:540px}
+@media(max-width:640px){.heroMeta{padding-right:72px}.resultRows b{white-space:normal}.result{font-size:34px}table{min-width:560px}}
+
+.compGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.compGrid .field{margin:6px 0}
+.outGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.outGrid div{background:#050D1A;border:1px solid rgba(34,211,238,.45);border-radius:14px;padding:12px}.outGrid b{display:block;color:#22D3EE;font-size:20px}.outGrid span{color:#B9C9DE;font-size:13px}
+.warn{display:none;background:#3A2A05;border:1px solid #D4A94F;color:#FFE9B8;border-radius:14px;padding:14px 16px;margin:14px 0}
+.verdict{font-size:18px;font-weight:750;color:#EAF2FB}
+@media(max-width:760px){.outGrid,.compGrid{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="nav"><a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
+<button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+<nav class="mainnav" id="mainNav"><a href="#calculator">Calculator</a><a href="#comps">Comps</a><a href="#rule">70% Rule</a><a href="#brrrr">Flip or BRRRR</a><a href="#checklist">Checklist</a><a href="#faq">Questions</a></nav></div></header>
+
+<div class="hero"><div class="wrap heroGrid"><div class="heroCopy">
+<p class="crumb"><a href="index.html">Home</a> / <a href="mortgage-loans-refinance.html">Mortgage, Loans and Refinance</a> / ARV Calculator</p>
+<p class="eyebrow">After repair value for flips, wholesale and BRRRR in 2027</p>
+<h1>ARV Calculator</h1>
+<p class="heroSub">Estimate after repair value from sold comps, set your maximum offer with the 70% rule, then check real flip profit and BRRRR refinance cash.</p>
+<ul class="chips"><li>Comp based <b>ARV</b></li><li>70% rule <b>max offer</b></li><li>Flip profit and <b>BRRRR cash</b></li></ul>
+<p class="heroActions noprint"><a class="btn" href="#calculator">Open the Calculator</a> <button class="btn btn2" id="listenBtn" type="button">Listen</button> <button class="btn btn2" id="printBtn" type="button">Print</button> <button class="btn btn2" id="shareBtn" type="button">Share</button> <span id="shareMsg" role="status"></span></p>
+<p class="heroMeta">Educational estimate only. Not an appraisal. Updated 30 December 2026 for 2027 deals.</p>
+</div></div></div>
+
+<button class="tocTab noprint" id="tocTab" type="button" aria-expanded="false" aria-controls="tocPanel">Table of Contents</button>
+<nav class="tocPanel noprint" id="tocPanel" aria-label="Table of contents" aria-hidden="true">
+<button class="tocClose" id="tocClose" type="button" aria-label="Close table of contents">&times;</button>
+<h2>Table of Contents</h2><p>Jump to the part of the deal you need to check.</p>
+<ul>
+<li><a href="#calculator">Calculator</a></li><li><a href="#inputs">Inputs Explained</a></li><li><a href="#comps">How to Choose Comps</a></li><li><a href="#formula">Formula and Worked Example</a></li><li><a href="#rule">70% Rule and Full Cost Offer</a></li><li><a href="#brrrr">Flip Profit or BRRRR Refinance</a></li><li><a href="#mistakes">Mistakes That Kill Margin</a></li><li><a href="#checklist">Deal Checklist</a></li><li><a href="#faq">Frequently Asked Questions</a></li><li><a href="#related">Related Calculators and Guides</a></li>
+</ul></nav>
+
+<main class="wrap">
+<section id="calculator"><div class="dark">
+<p class="direct" id="directAnswer">An ARV calculator estimates after repair value from recent sold homes that match your finished house, then turns that value into a maximum offer. Enter three to five renovated comps, your square footage after repairs, repair costs and holding and selling costs to see flip profit and BRRRR refinance cash before you bid.</p>
+<h2>Calculate After Repair Value and Your Maximum Offer</h2>
+<p>Enter closed comps first. The calculator turns each comp into a price per square foot, takes the median so one outlier sale cannot drag your ARV, and applies it to your finished square footage. Then it checks your offer price against the 70% rule, full flip costs and a BRRRR refinance. Results update as you type and stay in your browser.</p>
+<div class="calcgrid">
+<div class="calc">
+<h3>Your house and comps</h3>
+<div class="field"><label for="arvSqft">Your square feet after repairs</label><small>Finished living area once the work is done. Measure comps the same way.</small><input id="arvSqft" type="number" min="0" step="1" value="1500"></div>
+<div class="compGrid"><div class="field"><label for="arvComp1Price">Comp 1 sale price ($)</label><small>Closed price of a renovated home like yours after repairs.</small><input id="arvComp1Price" type="number" min="0" step="1" value="272000"></div><div class="field"><label for="arvComp1Sqft">Comp 1 square feet</label><small>Finished living area, measured the same way as your house.</small><input id="arvComp1Sqft" type="number" min="0" step="1" value="1480"></div></div><div class="compGrid"><div class="field"><label for="arvComp2Price">Comp 2 sale price ($)</label><small>Closed price of a renovated home like yours after repairs.</small><input id="arvComp2Price" type="number" min="0" step="1" value="288000"></div><div class="field"><label for="arvComp2Sqft">Comp 2 square feet</label><small>Finished living area, measured the same way as your house.</small><input id="arvComp2Sqft" type="number" min="0" step="1" value="1560"></div></div><div class="compGrid"><div class="field"><label for="arvComp3Price">Comp 3 sale price ($)</label><small>Closed price of a renovated home like yours after repairs.</small><input id="arvComp3Price" type="number" min="0" step="1" value="261000"></div><div class="field"><label for="arvComp3Sqft">Comp 3 square feet</label><small>Finished living area, measured the same way as your house.</small><input id="arvComp3Sqft" type="number" min="0" step="1" value="1420"></div></div><div class="compGrid"><div class="field"><label for="arvComp4Price">Comp 4 sale price ($)</label><small>Closed price of a renovated home like yours after repairs.</small><input id="arvComp4Price" type="number" min="0" step="1" value="295000"></div><div class="field"><label for="arvComp4Sqft">Comp 4 square feet</label><small>Finished living area, measured the same way as your house.</small><input id="arvComp4Sqft" type="number" min="0" step="1" value="1600"></div></div>
+<div class="field"><label for="arvManual">Manual ARV if you have no comps ($)</label><small>Used only when no valid comp is entered. Leave comps in place for a comp based ARV.</small><input id="arvManual" type="number" min="0" step="1" value="0"></div>
+<h3>Deal costs</h3>
+<div class="field"><label for="arvPurchase">Purchase price to test ($)</label><small>The price you are thinking of paying. Compare it with the max offer results.</small><input id="arvPurchase" type="number" min="0" step="1" value="143000"></div>
+<div class="field"><label for="arvRepairs">Repair costs ($)</label><small>Full rehab budget before contingency. Include roof, systems, kitchen, baths and permits.</small><input id="arvRepairs" type="number" min="0" step="1" value="50000"></div>
+<div class="field"><label for="arvContingency">Repair contingency (%)</label><small>Extra budget for surprises. It is added to repairs before profit is worked out.</small><input id="arvContingency" type="number" min="0" step="0.1" value="10"></div>
+<div class="field"><label for="arvRule">Offer rule (%)</label><small>70 is the classic flip screen. Lower is safer, higher leaves less margin.</small><input id="arvRule" type="number" min="0" step="0.1" value="70"></div>
+<div class="field"><label for="arvFee">Wholesale assignment fee ($)</label><small>Enter 0 if you are buying for yourself. Wholesalers subtract the fee from the offer.</small><input id="arvFee" type="number" min="0" step="1" value="0"></div>
+<div class="field"><label for="arvBuying">Buying closing costs ($)</label><small>Title, recording, legal and other costs to buy, not counting the price.</small><input id="arvBuying" type="number" min="0" step="1" value="3500"></div>
+<div class="field"><label for="arvMonths">Months you will hold the house</label><small>Repair time plus selling time, or time until refinance.</small><input id="arvMonths" type="number" min="0" step="0.1" value="6"></div>
+<div class="field"><label for="arvMonthly">Monthly holding costs ($)</label><small>Taxes, insurance, utilities and yard care per month. Loan interest goes below.</small><input id="arvMonthly" type="number" min="0" step="1" value="650"></div>
+<div class="field"><label for="arvFinancing">Financing costs ($)</label><small>Loan points, lender fees and interest over the hold. Enter 0 for a cash purchase.</small><input id="arvFinancing" type="number" min="0" step="1" value="9000"></div>
+<div class="field"><label for="arvSellingPct">Selling costs (% of ARV)</label><small>Agent commission plus seller closing costs, as a percent of the sale price.</small><input id="arvSellingPct" type="number" min="0" step="0.1" value="8"></div>
+<div class="field"><label for="arvTarget">Target flip profit ($)</label><small>Used for the full cost maximum offer. Set the profit you need before you bid.</small><input id="arvTarget" type="number" min="0" step="1" value="40000"></div>
+<h3>BRRRR refinance check</h3>
+<div class="field"><label for="arvLtv">Refinance loan to value (%)</label><small>75 is the conventional cash out cap for a one unit rental. Your lender may differ.</small><input id="arvLtv" type="number" min="0" step="0.1" value="75"></div>
+<div class="field"><label for="arvRefiCosts">Refinance closing costs ($)</label><small>Costs of the new loan, added to cash left in the deal.</small><input id="arvRefiCosts" type="number" min="0" step="1" value="4500"></div>
+<div class="field"><label for="arvRent">Monthly rent after repairs ($)</label><small>Expected rent once the house is finished and leased.</small><input id="arvRent" type="number" min="0" step="1" value="2100"></div>
+<div class="field"><label for="arvRentExp">Monthly rental expenses ($)</label><small>Taxes, insurance, repairs, vacancy and management, before the mortgage payment.</small><input id="arvRentExp" type="number" min="0" step="1" value="450"></div>
+<div class="field"><label for="arvRate">Refinance interest rate (% a year)</label><small>Rate on the new long term loan. Used only for the payment estimate.</small><input id="arvRate" type="number" min="0" step="0.01" value="7"></div>
+<div class="field"><label for="arvTerm">Refinance term (years)</label><small>Loan term for the payment estimate. 30 is common for a rental refinance.</small><input id="arvTerm" type="number" min="0" step="1" value="30"></div>
+</div>
+<div class="calc">
+<p class="qLabel">Estimated after repair value</p>
+<div class="result" id="arvResult">$276,133</div>
+<p class="verdict" id="arvVerdict"></p>
+<div class="range"><div><span>Low comp ARV</span><b id="arvLow">$0</b></div><div><span>Median ARV</span><b id="arvMid">$0</b></div><div><span>High comp ARV</span><b id="arvHigh">$0</b></div></div>
+<div class="outGrid">
+<div><span>Median price per square foot</span><b id="arvPpsf">$0</b></div>
+<div><span>Average comp ARV check</span><b id="arvAvg">$0</b></div>
+<div><span>Repairs with contingency</span><b id="arvRepairsOut">$0</b></div>
+<div><span>Maximum offer, offer rule</span><b id="arvMao">$0</b></div>
+<div><span>Maximum offer, full costs and target profit</span><b id="arvFullMao">$0</b></div>
+<div><span>Purchase price against rule max</span><b id="arvVsMao">$0</b></div>
+<div><span>All in cost before selling</span><b id="arvAllIn">$0</b></div>
+<div><span>All in as share of ARV</span><b id="arvAllInPct">0%</b></div>
+<div><span>Selling costs</span><b id="arvSellingOut">$0</b></div>
+<div><span>Estimated flip profit</span><b id="arvProfit">$0</b></div>
+<div><span>Profit margin on ARV</span><b id="arvMargin">0%</b></div>
+<div><span>Return on cash invested</span><b id="arvRoi">0%</b></div>
+<div><span>BRRRR refinance loan</span><b id="arvRefiLoan">$0</b></div>
+<div><span>Cash left in the deal</span><b id="arvCashLeft">$0</b></div>
+<div><span>Refinance monthly payment</span><b id="arvPayment">$0</b></div>
+<div><span>Monthly cash flow after payment</span><b id="arvCashFlow">$0</b></div>
+</div>
+<div class="stack" aria-hidden="true"><i id="segPI"></i><i id="segTax"></i><i id="segIns"></i><i id="segPMI"></i></div>
+<p class="legend">Where the ARV goes:<span style="background:#22D3EE"></span>Purchase<span style="background:#D4A94F"></span>Repairs<span style="background:#7DD3FC"></span>Other costs<span style="background:#F59E0B"></span>Profit</p>
+<div class="warn" id="arvWarn" role="status"></div>
+<p id="arvNote"></p>
+<p class="noprint"><button class="btn" id="copyBtn" type="button">Copy Result</button> <span id="copyMsg" role="status"></span></p>
+</div>
+</div>
+</div></section>
+
+<section id="inputs">
+<h2>After Repair Value Calculator Inputs, Explained</h2>
+<p class="intro">The math is simple. The judgment is in the comps and the repair budget. A small error in either one moves your maximum offer by thousands of dollars, so each input below has one job and one place to get it from.</p>
+<div class="grid">
+<article class="card"><div class="cardImg"><img src="assets/card-audience-investors-landlords.jpg" alt="Investors reviewing a property deal together" width="640" height="360" loading="lazy" decoding="async"></div><h3>Finished square footage</h3><p>Use the living area the house will have after repairs, measured the same way as every comp. If a listing site includes a basement and the county record does not, your price per square foot is wrong before you start. Above grade finished area is the safer common measure.</p></article>
+<article class="card"><div class="cardImg"><img src="assets/hi-house-exterior.jpg" alt="Renovated house exterior with a clean front yard" width="640" height="360" loading="lazy" decoding="async"></div><h3>Closed comp sales</h3><p>Enter the closed price and square footage of renovated homes that already sold. Asking prices, automated estimates and a wholesaler headline ARV are not evidence. Read the photos of each comp and match the finish level you actually plan to build.</p></article>
+<article class="card"><div class="cardImg"><img src="assets/mh-kitchen.jpg" alt="Finished kitchen with new cabinets and counters" width="640" height="360" loading="lazy" decoding="async"></div><h3>Repair costs and contingency</h3><p>Price the whole scope, not the cosmetic part. Roof, heating and cooling, plumbing, electrical, kitchen, baths, flooring and permits all belong in the budget. Then add contingency, because opening walls in an older house regularly finds work nobody quoted.</p></article>
+<article class="card"><div class="cardImg"><img src="assets/bc-carrying-costs.jpg" alt="House with cost charts and a calculator" width="640" height="360" loading="lazy" decoding="async"></div><h3>Holding and financing costs</h3><p>Every extra month costs taxes, insurance, utilities and loan interest. A six month plan that becomes nine months can remove the profit on a thin deal even if the sale price holds. Enter honest months, not best case months.</p></article>
+<article class="card"><div class="cardImg"><img src="assets/card-selling-sold-sign.jpg" alt="Sold sign in front of a house" width="640" height="360" loading="lazy" decoding="async"></div><h3>Selling costs</h3><p>Agent commission and seller closing costs come out of the ARV before profit. If you plan to sell with an agent, enter that full percent. Check what sellers pay locally with the <a href="real-estate-commission-calculator.html">real estate commission calculator</a> before you assume a low figure.</p></article>
+<article class="card"><div class="cardImg"><img src="assets/card-rental-home.jpg" alt="Rental house with a front garden" width="640" height="360" loading="lazy" decoding="async"></div><h3>Rent and refinance terms</h3><p>For BRRRR, the refinance loan is only half the test. Rent must cover the new payment plus taxes, insurance, repairs, vacancy and management. A deal can return your cash and still lose money every month.</p></article>
+</div>
+</section>
+
+<section id="comps">
+<h2>How to Choose Comps for a Real Estate ARV Calculator</h2>
+<p>Start tight and widen only when you must. The best comp is a closed sale of a renovated home in the same neighborhood, close in size, beds and baths, finished to the level you plan, sold in the last six months. Three to five sales like that beat ten loose sales from across town. Crossing a main road, a school boundary or a subdivision line can change value even when the distance looks small on a map.</p>
+<p>Appraisal practice is a useful floor for your evidence. For loans sold to Fannie Mae, the appraiser reports at least three closed comparables, generally closed within the last 12 months, with listings and pending sales as supporting data only. Your end buyer lender and your refinance lender will test your ARV against that kind of evidence, so building your offer on weaker evidence is borrowing trouble.</p>
+<h3>Match the finish, not just the floor plan</h3>
+<p>A comp with a full remodel, stone counters and a new roof does not support the same ARV as a paint and flooring refresh. Flippers lose margin here more than anywhere else: the budget buys a light finish, but the ARV assumes a heavy one. Either raise the repair budget to match the comps or lower the ARV to match the budget. Before you lock the scope, a proper look at the house matters, and <a href="how-much-is-a-home-inspection.html">home inspection costs and checks</a> are small money next to a missed roof or system failure.</p>
+<h3>Median, average and range</h3>
+<p>This calculator shows all three. The median price per square foot is the planning figure because one very high or very low sale cannot pull it far. The average is a check. The low to high range shows how much room the market is giving you. If the range is wide, your comps do not agree, and the honest move is to plan on the lower half until better sales explain the gap.</p>
+<h3>What to leave out</h3>
+<ul>
+<li>Active listings and pending sales with unknown final prices.</li>
+<li>Unrenovated and distressed sales, which show as is value, not after repair value.</li>
+<li>Homes far larger or smaller than yours, where price per square foot stops comparing like with like.</li>
+<li>Sales from a different neighborhood, school zone or side of a barrier road.</li>
+<li>Old sales from a different interest rate market, unless nothing newer exists and you say so in your notes.</li>
+</ul>
+</section>
+
+<section id="formula">
+<h2>ARV Formula and Worked Example for 2027</h2>
+<div class="flow">
+<div><b>Step 1: Price per square foot</b>Each comp sale price divided by its square footage.</div>
+<div><b>Step 2: Median</b>Sort the figures and take the middle. With four comps, average the middle two.</div>
+<div><b>Step 3: ARV</b>Median price per square foot multiplied by your finished square footage.</div>
+<div><b>Step 4: Maximum offer</b>ARV multiplied by your offer rule, minus repairs with contingency and any wholesale fee.</div>
+<div><b>Step 5: Profit</b>ARV minus purchase, repairs, buying, holding, financing and selling costs.</div>
+</div>
+<p>The example loaded in the calculator is a 1,500 square foot house after repairs. Four renovated sales closed nearby at $272,000 for 1,480 square feet, $288,000 for 1,560, $261,000 for 1,420 and $295,000 for 1,600. Those are $183.78, $184.62, $183.80 and $184.38 per square foot. The median is $184.09, so the ARV is $184.09 multiplied by 1,500, which is $276,133. The low to high range is $275,676 to $276,923, a tight range that says the comps agree.</p>
+<div class="tablewrap"><table>
+<tr><th>Line</th><th>Math</th><th>Result</th></tr>
+<tr><td>After repair value</td><td>$184.09 x 1,500 sq ft</td><td>$276,133</td></tr>
+<tr><td>Repairs with 10% contingency</td><td>$50,000 x 1.10</td><td>$55,000</td></tr>
+<tr><td>Maximum offer at 70% rule</td><td>$276,133 x 0.70 minus $55,000</td><td>$138,293</td></tr>
+<tr><td>Purchase price tested</td><td>Your offer</td><td>$143,000</td></tr>
+<tr><td>Buying, holding and financing</td><td>$3,500 + (6 x $650) + $9,000</td><td>$16,400</td></tr>
+<tr><td>Selling costs at 8% of ARV</td><td>$276,133 x 0.08</td><td>$22,091</td></tr>
+<tr><td>Estimated flip profit</td><td>$276,133 minus $143,000 minus $55,000 minus $16,400 minus $22,091</td><td>$39,643</td></tr>
+<tr><td>Profit margin on ARV</td><td>$39,643 divided by $276,133</td><td>14.4%</td></tr>
+<tr><td>Return on cash invested</td><td>$39,643 divided by $214,400 all in before selling</td><td>18.5%</td></tr>
+</table></div>
+<p>Notice the order in the 70% rule. Multiply first, then subtract repairs. Subtracting repairs first and then taking 70% discounts the repair budget and overpays by 30% of it, which is $16,500 on this example. That one keystroke error has bought many bad houses.</p>
+<p>There is also a value add shortcut you will see elsewhere: current value plus the value renovations add. It is only as good as the value added guess inside it. Spending $55,000 rarely raises value by exactly $55,000, so this page builds ARV from sold comps and keeps repair cost as a separate line.</p>
+</section>
+
+<section id="rule">
+<h2>70% Rule Max Offer, and the Full Cost Offer Behind It</h2>
+<p>The 70% rule is a screen, not a verdict. It assumes buying costs, financing, holding costs, selling costs and your profit all fit inside 30% of ARV. On the worked example, 30% of ARV is $82,840. Selling costs take $22,091, buying, holding and financing take $16,400, and profit takes $39,643. That totals $78,134, inside the reserve, which is why a $143,000 purchase can sit above the $138,293 rule maximum and still show a profit. The rule was stricter than this deal needed.</p>
+<p>The opposite happens on cheap houses. Fixed costs do not shrink with price, so taxes, insurance, loan fees and commission can take far more than 30% of a low ARV. A house can pass the 70% rule and still lose money. That is why this calculator shows a second maximum offer built from your real costs and your target profit: ARV minus selling costs, holding, financing, buying costs, repairs and target profit. On the example with a $40,000 target, that full cost maximum is $142,643.</p>
+<h3>When to move the rule</h3>
+<ul>
+<li><strong>65% or lower:</strong> heavy rehab, slow market, first deals, or comps you do not fully trust.</li>
+<li><strong>70%:</strong> the standard screen for a normal flip with a normal cost load.</li>
+<li><strong>75% to 80%:</strong> high priced markets with light repairs and fast sales, where fixed costs are a smaller share of ARV. Margin gets thin fast, so the full cost check matters more, not less.</li>
+<li><strong>Wholesale:</strong> subtract your assignment fee after repairs. The end buyer still needs their margin inside the same ARV.</li>
+</ul>
+<p>If a seller will not meet your maximum, the answer is not a friendlier ARV. Walk away or change the exit. Sellers who need speed have other routes, and understanding <a href="reliable-home-buyers.html">how reliable home buyers work</a> helps you judge whether a cash offer conversation is even the right one.</p>
+</section>
+
+<section id="brrrr">
+<h2>Flip Profit or BRRRR Refinance: Same ARV, Two Exits</h2>
+<p>BRRRR means buy, rehab, rent, refinance and repeat. The ARV does a different job here. Instead of a sale price, it is the appraised value a lender will lend against. Cash left in the deal equals all in cost plus refinance closing costs minus the new loan. On the worked example, all in cost before selling is $214,400. A refinance at 75% of the $276,133 ARV is a $207,100 loan. Add $4,500 of refinance costs and $11,800 stays in the deal. That is a strong BRRRR result, if the appraisal and the rent both hold.</p>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Flip exit</th><th>BRRRR exit</th></tr>
+<tr><td>What the ARV must survive</td><td>A buyer, their lender and their appraisal</td><td>Your refinance appraisal and lender loan to value cap</td></tr>
+<tr><td>Cash result on the example</td><td>$39,643 profit before tax</td><td>$11,800 cash left in the deal</td></tr>
+<tr><td>Monthly result</td><td>None after the sale</td><td>$2,100 rent minus $450 expenses minus $1,378 payment equals $272 cash flow</td></tr>
+<tr><td>Main risk</td><td>Sale price, time on market and price cuts</td><td>Low appraisal, seasoning rules and weak rent</td></tr>
+<tr><td>Tax note</td><td>Flip profit is generally taxed as business income, not a home sale gain</td><td>Refinance cash is loan money, not sale profit, but rent is taxable income</td></tr>
+</table></div>
+<p>Seasoning decides timing. For a conventional cash out refinance, Fannie Mae generally requires at least one borrower on title for six months, and a first mortgage being paid off must be at least 12 months old, with a delayed financing exception for some cash purchases. The cash out cap is 75% of value for a one unit investment property and 70% for two to four units. Other lenders, including debt service coverage ratio lenders, set their own limits and waiting periods. Ask your lender before you buy, not after the rehab, and compare routes in the <a href="mortgage-loans-refinance.html">mortgage, loans and refinance hub</a>.</p>
+<p>Run the appraisal stress test before you commit. If the appraisal comes in $20,000 under your ARV, a 75% loan shrinks by $15,000 and that cash stays in the deal. If rent is $200 light, monthly cash flow on the example falls from $272 to $72. Either miss alone is survivable. Both together change the deal. When you do sell a rental later, the tax side changes again, so keep records and check the <a href="capital-gains-tax-calculator-on-sale-of-property.html">capital gains tax calculator on sale of property</a> before you list.</p>
+</section>
+
+<section id="mistakes">
+<h2>ARV Mistakes That Kill Flip Margin</h2>
+<div class="grid">
+<article class="card"><div class="cardImg"><img src="assets/info-problem-low-appraisal.jpg" alt="Homeowner reviewing a low appraisal report" width="640" height="360" loading="lazy" decoding="async"></div><h3>Trusting the seller ARV</h3><p>Whoever is selling the deal has a reason for the number to be high. Pull the comps yourself, read the photos, and run the deal at a lower resale price. If it only works at the headline ARV, it does not work.</p></article>
+<article class="card"><div class="cardImg"><img src="assets/cg-worked-example.jpg" alt="Calculator and property figures on a desk" width="640" height="360" loading="lazy" decoding="async"></div><h3>Wrong square footage</h3><p>Basement area counted on one house and not another bends every price per square foot. Write down county, listing and above grade figures. If sources disagree by a lot, find out why before you offer.</p></article>
+<article class="card"><div class="cardImg"><img src="assets/hic-roof-worker.jpg" alt="Worker repairing a house roof" width="640" height="360" loading="lazy" decoding="async"></div><h3>Underpriced repairs</h3><p>Cosmetic budgets on houses that need systems work are the classic overrun. Price roof, heating and cooling, plumbing and electrical first, then finishes, then contingency. A contractor walk through beats a guess.</p></article>
+<article class="card"><div class="cardImg"><img src="assets/bc-hold-period.jpg" alt="Calendar and house keys during a holding period" width="640" height="360" loading="lazy" decoding="async"></div><h3>Optimistic months</h3><p>Permits, contractor delays, appraisal waits and time on market all bill you monthly. Add months until the deal looks uncomfortable, then decide if you still want it. Contract terms matter here too, so know <a href="what-does-contingent-mean-in-real-estate.html">what contingent means in real estate</a> before you sign.</p></article>
+</div>
+<h3>Sensitivity: what a price miss does to profit</h3>
+<p>On the worked example at a $143,000 purchase, profit is $39,643 if the house sells at the $276,133 ARV. Sell 5% under ARV and profit falls to about $26,941. Sell 10% under and profit is about $14,238, before tax and before any repair overrun. Sell 5% over and profit rises to about $52,345. That spread is the real risk picture, and it is why experienced flippers underwrite to a conservative ARV and treat anything above it as a bonus. Market choice shapes that spread too, which is worth weighing with the <a href="best-cities-to-invest-in-real-estate.html">best cities to invest in real estate</a> before you chase deals anywhere.</p>
+</section>
+
+<section id="checklist">
+<h2>ARV Deal Checklist Before You Bid</h2>
+<div class="grid">
+<article class="card"><div class="cardImg"><img src="assets/bc-checklist.jpg" alt="Checklist and pen beside house plans" width="640" height="360" loading="lazy" decoding="async"></div><h3>Comps checklist</h3><ul><li>Three to five closed, renovated sales</li><li>Same neighborhood, similar size, beds and baths</li><li>Finish level matches your repair plan</li><li>Median, average and range all checked</li><li>Active listings checked for competition only</li></ul></article>
+<article class="card"><h3>Cost checklist</h3><ul><li>Full repair scope priced line by line</li><li>Contingency added before profit</li><li>Buying closing costs included</li><li>Holding months and monthly costs honest</li><li>Financing points, fees and interest included</li><li>Selling commission and closing costs included</li></ul></article>
+<article class="card"><h3>Exit checklist</h3><ul><li>Offer at or under a maximum you can defend</li><li>Profit survives a 5% and 10% price miss</li><li>BRRRR appraisal and seasoning checked with a lender</li><li>Rent covers payment and expenses with room</li><li>Tax treatment understood before closing</li></ul></article>
+</div>
+<p>Write the comp addresses, sale dates and finish notes next to your numbers and keep them with the deal file. When an appraiser, lender or partner asks why your ARV is what it is, that page is your answer. Start from the main real estate calculator if you want to compare this deal against owning and selling costs on the same house.</p>
+</section>
+
+<section id="faq">
+<h2>ARV Calculator Frequently Asked Questions</h2>
+<details class="qa"><summary>How do I calculate the ARV?</summary><p>Find three to five recently sold homes that match your house after repairs in size, beds, baths, condition and location. Divide each sale price by its square footage, take the median price per square foot, and multiply it by your finished square footage. That gives a comp based ARV, with the lowest and highest comps giving a range.</p></details><details class="qa"><summary>What does ARV mean in real estate?</summary><p>ARV means after repair value. It is the price a property should sell for, or appraise for, once the planned repairs are finished. It is a forecast based on renovated comparable sales, not the as is value today and not the purchase price plus the repair budget.</p></details><details class="qa"><summary>How do you calculate 70% ARV?</summary><p>Multiply the ARV by 0.70, then subtract repair costs. On a $276,133 ARV with $55,000 of repairs including contingency, the maximum offer is $193,293 minus $55,000, which is $138,293. Subtract a wholesale assignment fee as well if you are wholesaling the deal.</p></details><details class="qa"><summary>What is 75% of ARV?</summary><p>Seventy five percent of ARV is ARV multiplied by 0.75. On a $276,133 ARV that is $207,100. Investors use 75% in two different ways: as a looser offer rule in some markets, and as a common cash out refinance loan limit on a one unit rental. The two uses are not the same calculation.</p></details><details class="qa"><summary>What is a good ARV for a rental property?</summary><p>There is no single good ARV number. For a BRRRR rental, the ARV is good when a refinance loan at your lender loan to value limit returns most of your cash and the rent still covers the new payment, taxes, insurance and expenses. A high ARV with weak rent can still be a bad rental.</p></details><details class="qa"><summary>What is the 70% rule in real estate?</summary><p>The 70% rule says pay no more than 70% of the after repair value minus repair costs. The other 30% of ARV must cover buying costs, financing, holding costs, selling costs and profit. It is a screening rule of thumb, not a lender rule and not a guarantee of profit.</p></details><details class="qa"><summary>Is the 70% rule still good in 2027?</summary><p>It is still a useful first screen in 2027, but it is not the final answer. On a low priced house, fixed costs can eat more than 30% of ARV. On a high priced house with a light rehab, 70% may be stricter than you need. Always run the full cost profit check after the rule.</p></details><details class="qa"><summary>What is the average profit on a house flip?</summary><p>Profit varies by market, price and risk, so no single average decides your deal. What matters is your margin after every cost. Many flippers want profit to be a clear share of ARV and a clear return on cash invested, because one repair surprise or one price cut can remove a thin margin.</p></details><details class="qa"><summary>How many comps do I need for ARV?</summary><p>Use at least three closed sales, and three to five good comps is the working range on this page. Appraisals for loans sold to Fannie Mae report a minimum of three closed comparables, generally from the last 12 months. Recent, nearby and similar beats a long list of loose sales.</p></details><details class="qa"><summary>Can I use active listings as comps?</summary><p>Do not build ARV on asking prices. A listing shows what a seller hopes to get, and unsold flips can sit overpriced for months. Use closed sales for the ARV, then look at active listings only to see your competition and how long similar homes are taking to sell.</p></details><details class="qa"><summary>Why is my ARV different from the appraisal?</summary><p>An appraiser adjusts each comp for size, room count, condition, site and other differences, and the value must sit inside the adjusted range. A price per square foot estimate is simpler and can miss those adjustments. If the appraisal comes in low, a refinance loan and a financed buyer offer can both shrink.</p></details><details class="qa"><summary>What repair costs should I include?</summary><p>Include the full scope: roof, systems, kitchen, baths, flooring, paint, exterior and permits, plus a contingency for surprises. In this calculator the contingency percent is added to your repair budget before the max offer and profit are worked out, so an overrun does not come straight out of profit.</p></details><details class="qa"><summary>What holding and selling costs should I include?</summary><p>Holding costs include loan interest, points and fees, taxes, insurance, utilities and yard care for every month you own the house. Selling costs include agent commission and seller closing costs. Enter your own figures, because these costs decide whether a deal that passes the 70% rule still makes money.</p></details><details class="qa"><summary>How does BRRRR refinance cash work?</summary><p>After repairs and renting, a cash out refinance loan is based on the appraised value and the lender loan to value limit. Cash left in the deal equals your all in cost plus refinance closing costs minus the new loan. For a conventional one unit rental, Fannie Mae caps cash out refinance at 75% of value, with seasoning rules.</p></details><details class="qa"><summary>Can I calculate ARV by address here?</summary><p>This page does not look up an address or pull sales for you. You enter the closed comps you found, which keeps every sale visible and checkable. That is slower than an address lookup, but it stops a hidden comp set from inflating your offer without you seeing why.</p></details>
+</section>
+
+<section id="related">
+<h2>Related Calculators and Guides</h2>
+<p>Check the deal from the other sides: commission on the sale, tax when you exit, equity you can borrow against, and the wider refinance hub.</p>
+<div class="grid">
+<article class="card"><a class="cardImg" href="real-estate-commission-calculator.html" aria-hidden="true" tabindex="-1"><img src="assets/cg-related-home.jpg" alt="House keys handed over after a sale" width="640" height="360" loading="lazy" decoding="async"></a><h3><a href="real-estate-commission-calculator.html">Real Estate Commission Calculator</a></h3><p>Work out agent commission and seller costs before they come out of your flip profit.</p></article>
+<article class="card"><a class="cardImg" href="capital-gains-tax-calculator-on-sale-of-property.html" aria-hidden="true" tabindex="-1"><img src="assets/bc-related-capital-gains.jpg" alt="Tax documents and a calculator" width="640" height="360" loading="lazy" decoding="async"></a><h3><a href="capital-gains-tax-calculator-on-sale-of-property.html">Capital Gains Tax Calculator</a></h3><p>Estimate gain and tax when you sell a rental or investment property.</p></article>
+<article class="card"><a class="cardImg" href="first-lien-heloc-calculator.html" aria-hidden="true" tabindex="-1"><img src="assets/cg-related-heloc.jpg" alt="Home equity documents on a table" width="640" height="360" loading="lazy" decoding="async"></a><h3><a href="first-lien-heloc-calculator.html">First Lien HELOC Calculator</a></h3><p>Estimate a home equity line against the value you have built.</p></article>
+<article class="card"><a class="cardImg" href="mortgage-loans-refinance.html" aria-hidden="true" tabindex="-1"><img src="assets/cg-related-hub.jpg" alt="House with warm lights at dusk" width="640" height="360" loading="lazy" decoding="async"></a><h3><a href="mortgage-loans-refinance.html">Mortgage, Loans and Refinance Hub</a></h3><p>Mortgage, refinance and home equity tools in one place.</p></article>
+<article class="card"><a class="cardImg" href="how-much-is-a-home-inspection.html" aria-hidden="true" tabindex="-1"><img src="assets/bc-related-inspection.jpg" alt="Inspector checking a house" width="640" height="360" loading="lazy" decoding="async"></a><h3><a href="how-much-is-a-home-inspection.html">How Much Is a Home Inspection</a></h3><p>Inspection costs and checks before you lock a repair budget.</p></article>
+<article class="card"><a class="cardImg" href="best-cities-to-invest-in-real-estate.html" aria-hidden="true" tabindex="-1"><img src="assets/bci-hero.jpg" alt="City skyline with homes" width="640" height="360" loading="lazy" decoding="async"></a><h3><a href="best-cities-to-invest-in-real-estate.html">Best Cities to Invest in Real Estate</a></h3><p>Compare markets before you chase flip and BRRRR deals.</p></article>
+</div></section>
+
+<section id="email"><div class="emailGrid">
+<article class="infoCard"><h2>Save Your Numbers</h2><p>Print or share this page to keep your comps, ARV, maximum offer, flip profit and BRRRR cash with the formulas that produced them. Your numbers stay in your browser.</p><p style="margin-top:16px"><button class="btn" id="printBtn2" type="button">Print This Page</button></p></article>
+<article class="infoCard"><h2>About This Page and Sources</h2><p>By the Crazy Estate Tools team. Updated for 2027, last updated 30 December 2026. Comp and appraisal practice checked against Fannie Mae Selling Guide section B4-1.3-08 on comparable sales and the Fannie Mae Eligibility Matrix for cash out refinance loan to value limits, with seasoning in Selling Guide section B2-1.3-03. The 70% rule is an investor rule of thumb, not an official standard. This page is educational only and is not an appraisal, valuation or financial advice.</p></article>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="footerTop">
+<div class="footerBrand"><a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
+<p>Free real estate calculators with taxes, insurance, formulas and costs in plain English, so you can check the numbers before you sign.</p></div>
+<nav class="footerCol" aria-label="Categories"><h3>Categories</h3><ul>
+<li><a href="mortgage-loans-refinance.html">Mortgage, Loans and Refinance</a></li>
+<li>Buying, Offers and Closing</li>
+<li>Selling, Agents and Commission</li>
+<li>Rental and Landlord</li></ul></nav>
+<nav class="footerCol" aria-label="Popular tools"><h3>Popular Tools</h3><ul>
+<li><a href="index.html#calculator">Real Estate Calculator</a></li>
+<li><a href="#calculator">ARV Calculator</a></li>
+<li><a href="first-lien-heloc-calculator.html">First Lien HELOC Calculator</a></li>
+<li><a href="#brrrr">Flip or BRRRR</a></li></ul></nav>
+<nav class="footerCol" aria-label="Guides"><h3>Guides</h3><ul>
+<li><a href="what-does-contingent-mean-in-real-estate.html">What Does Contingent Mean in Real Estate</a></li>
+<li><a href="capital-gains-tax-calculator-on-sale-of-property.html">Capital Gains Tax Calculator</a></li>
+<li><a href="#faq">Questions</a></li>
+<li><a href="#related">Related Pages</a></li></ul></nav>
+</div>
+<div class="footerBottom">
+<p class="copy">&copy; 2027 Crazy Estate Tools. Free calculators, no signup.</p>
+<p>Educational estimates only. Not an appraisal or financial advice. Verify comps, repairs and lender terms before you bid.</p>
+</div></div></footer>
+
+<button class="mascot noprint" id="mascotBtn" type="button" aria-label="Ask about this page">?</button>
+<div class="chat noprint" id="chat"><h3>Ask about ARV</h3><p>Ask about comps, the 70% rule, repair costs, flip profit or BRRRR refinance.</p><input id="chatQ" type="text" placeholder="How do I calculate the ARV?"><p style="margin-top:12px"><button class="btn" id="chatAsk" type="button">Ask</button></p><p id="chatAns" role="status"></p></div>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>{const v=Math.round(n);return (v<0?'-$':'$')+Math.abs(v).toLocaleString('en-US');};
+const pct=n=>(Math.round(n*10)/10).toLocaleString('en-US')+'%';
+function num(v){const n=parseFloat(v);return isFinite(n)?n:0;}
+function median(a){if(!a.length)return 0;const s=[...a].sort((x,y)=>x-y);const m=Math.floor(s.length/2);return s.length%2?s[m]:(s[m-1]+s[m])/2;}
+function computeARV(v){
+ const warns=[];
+ const sqft=Math.max(0,num(v.sqft));
+ const comps=(v.comps||[]).map(c=>({price:num(c.price),sqft:num(c.sqft)})).filter(c=>c.price>0&&c.sqft>0);
+ if((v.comps||[]).some(c=>num(c.price)<0||num(c.sqft)<0))warns.push('A comp price or size was negative and was ignored. Check the comp rows.');
+ const ppsf=comps.map(c=>c.price/c.sqft);
+ const med=median(ppsf);
+ const avg=ppsf.length?ppsf.reduce((a,b)=>a+b,0)/ppsf.length:0;
+ let arv=0,low=0,high=0,avgArv=0,source='none';
+ if(comps.length&&sqft>0){arv=med*sqft;low=Math.min(...ppsf)*sqft;high=Math.max(...ppsf)*sqft;avgArv=avg*sqft;source='comps';}
+ else if(num(v.manual)>0){arv=num(v.manual);low=arv;high=arv;avgArv=arv;source='manual';warns.push('No valid comp was used, so the manual ARV is shown. Add closed comps for a comp based ARV.');}
+ if(sqft<=0&&comps.length)warns.push('Your square feet after repairs is 0, so comp ARV cannot be worked out. Enter the finished size.');
+ if(comps.length>0&&comps.length<3)warns.push('Only '+comps.length+' valid comp'+(comps.length===1?' is':'s are')+' entered. Use at least three closed sales before you trust this ARV.');
+ if(arv<=0)warns.push('ARV is $0. Enter closed comps with your finished square footage, or a manual ARV.');
+ if(arv>0&&high>low&&(high-low)/arv>0.25)warns.push('Your comp range is wide, more than 25% of ARV. The comps do not agree, so plan on the lower half until better sales explain the gap.');
+ const clampPct=(x,name)=>{let n=num(x);if(n<0){warns.push(name+' was below 0% and was treated as 0%.');n=0;}if(n>100){warns.push(name+' was above 100% and was treated as 100%.');n=100;}return n;};
+ const nonNeg=(x,name)=>{let n=num(x);if(n<0){warns.push(name+' was negative and was treated as $0.');n=0;}return n;};
+ const purchase=nonNeg(v.purchase,'Purchase price');
+ const repairsBase=nonNeg(v.repairs,'Repair costs');
+ const contingency=clampPct(v.contingency,'Repair contingency');
+ const repairs=repairsBase*(1+contingency/100);
+ const rule=clampPct(v.rule,'Offer rule');
+ const fee=nonNeg(v.fee,'Wholesale assignment fee');
+ const buying=nonNeg(v.buying,'Buying closing costs');
+ const months=nonNeg(v.months,'Holding months');
+ const monthly=nonNeg(v.monthly,'Monthly holding costs');
+ const financing=nonNeg(v.financing,'Financing costs');
+ const sellingPct=clampPct(v.sellingPct,'Selling costs percent');
+ const target=nonNeg(v.target,'Target profit');
+ const holding=months*monthly;
+ const selling=arv*sellingPct/100;
+ const mao=arv*rule/100-repairs-fee;
+ const fullMao=arv-selling-holding-financing-buying-repairs-fee-target;
+ if(arv>0&&mao<0)warns.push('The offer rule maximum is negative. Repairs and fees are larger than the rule share of ARV, so this deal does not work at any positive price on that rule.');
+ if(arv>0&&fullMao<0)warns.push('The full cost maximum offer is negative at your target profit. Lower the target, cut costs, or pass on the deal.');
+ const allIn=purchase+repairs+buying+holding+financing+fee;
+ const profit=arv-allIn-selling;
+ const margin=arv>0?profit/arv*100:0;
+ const roi=allIn>0?profit/allIn*100:0;
+ const allInPct=arv>0?allIn/arv*100:0;
+ if(arv>0&&profit<0)warns.push('Estimated flip profit is negative at this purchase price. The price, repairs or costs must fall, or the ARV evidence must be stronger.');
+ if(arv>0&&purchase>mao&&mao>=0)warns.push('Purchase price is above the offer rule maximum by '+money(purchase-mao)+'. Check the full cost maximum and profit before you bid.');
+ const ltv=clampPct(v.ltv,'Refinance loan to value');
+ const refiCosts=nonNeg(v.refiCosts,'Refinance closing costs');
+ const refiLoan=arv*ltv/100;
+ const cashLeft=allIn+refiCosts-refiLoan;
+ const rent=nonNeg(v.rent,'Monthly rent');
+ const rentExp=nonNeg(v.rentExp,'Monthly rental expenses');
+ const rate=clampPct(v.rate,'Refinance interest rate');
+ const term=Math.max(0,num(v.term));
+ let payment=0;
+ if(refiLoan>0&&term>0){const r=rate/100/12,n=term*12;payment=r>0?refiLoan*r/(1-Math.pow(1+r,-n)):refiLoan/n;}
+ if(refiLoan>0&&term<=0)warns.push('Refinance term is 0 years, so no monthly payment is shown. Enter a term such as 30.');
+ const cashFlow=rent-rentExp-payment;
+ if(arv>0&&cashLeft>0)warns.push('BRRRR refinance leaves '+money(cashLeft)+' cash in the deal at this loan to value. A lower appraisal would leave more.');
+ if(payment>0&&cashFlow<0)warns.push('Monthly cash flow is negative after the refinance payment. Rent, expenses or loan size must change for this to work as a rental.');
+ return {arv,low,high,avgArv,med,source,compCount:comps.length,repairs,mao,fullMao,allIn,allInPct,selling,profit,margin,roi,refiLoan,cashLeft,payment,cashFlow,purchase,warns};
+}
+window.computeARV=computeARV;
+function readInputs(){
+ const comps=[1,2,3,4].map(i=>({price:$('arvComp'+i+'Price').value,sqft:$('arvComp'+i+'Sqft').value}));
+ return {sqft:$('arvSqft').value,comps,manual:$('arvManual').value,purchase:$('arvPurchase').value,repairs:$('arvRepairs').value,contingency:$('arvContingency').value,rule:$('arvRule').value,fee:$('arvFee').value,buying:$('arvBuying').value,months:$('arvMonths').value,monthly:$('arvMonthly').value,financing:$('arvFinancing').value,sellingPct:$('arvSellingPct').value,target:$('arvTarget').value,ltv:$('arvLtv').value,refiCosts:$('arvRefiCosts').value,rent:$('arvRent').value,rentExp:$('arvRentExp').value,rate:$('arvRate').value,term:$('arvTerm').value};
+}
+function calc(){
+ const r=computeARV(readInputs());
+ $('arvResult').textContent=money(r.arv);
+ $('arvLow').textContent=money(r.low);$('arvMid').textContent=money(r.arv);$('arvHigh').textContent=money(r.high);
+ $('arvPpsf').textContent=r.med?money(r.med):'$0';$('arvAvg').textContent=money(r.avgArv);
+ $('arvRepairsOut').textContent=money(r.repairs);$('arvMao').textContent=money(r.mao);$('arvFullMao').textContent=money(r.fullMao);
+ const vs=r.purchase-r.mao;$('arvVsMao').textContent=(vs>0?money(vs)+' over':money(-vs)+' under');
+ $('arvAllIn').textContent=money(r.allIn);$('arvAllInPct').textContent=pct(r.allInPct);
+ $('arvSellingOut').textContent=money(r.selling);$('arvProfit').textContent=money(r.profit);
+ $('arvMargin').textContent=pct(r.margin);$('arvRoi').textContent=pct(r.roi);
+ $('arvRefiLoan').textContent=money(r.refiLoan);$('arvCashLeft').textContent=r.cashLeft<0?money(-r.cashLeft)+' back':money(r.cashLeft);
+ $('arvPayment').textContent=money(r.payment);$('arvCashFlow').textContent=money(r.cashFlow);
+ $('arvVerdict').textContent=r.arv<=0?'Add closed comps to estimate ARV.':(r.profit>0?'Flip profit looks positive at this price. Check the warnings and stress test the ARV.':'This price does not show a flip profit on these figures.');
+ const total=Math.max(1,r.arv);
+ const v=readInputs();
+ const seg=[Math.max(0,num(v.purchase)),r.repairs,Math.max(0,r.allIn-num(v.purchase)-r.repairs)+r.selling,Math.max(0,r.profit)];
+ const ids=['segPI','segTax','segIns','segPMI'];
+ seg.forEach((s,i)=>{$(ids[i]).style.width=Math.min(100,s/total*100)+'%';});
+ const w=$('arvWarn');
+ if(r.warns.length){w.style.display='block';w.textContent='Check: '+r.warns.join(' ');}else{w.style.display='none';w.textContent='';}
+ $('arvNote').textContent=r.arv>0?'ARV is '+money(r.arv)+' from '+r.compCount+' comp'+(r.compCount===1?'':'s')+'. Offer rule maximum is '+money(r.mao)+', full cost maximum at your target profit is '+money(r.fullMao)+', estimated flip profit is '+money(r.profit)+' and BRRRR cash left in the deal is '+(r.cashLeft<0?money(-r.cashLeft)+' back':money(r.cashLeft))+'.':'No ARV yet. Enter closed comps and your finished square footage.';
+ return r;
+}
+const ids=['arvSqft','arvComp1Price','arvComp1Sqft','arvComp2Price','arvComp2Sqft','arvComp3Price','arvComp3Sqft','arvComp4Price','arvComp4Sqft','arvManual','arvPurchase','arvRepairs','arvContingency','arvRule','arvFee','arvBuying','arvMonths','arvMonthly','arvFinancing','arvSellingPct','arvTarget','arvLtv','arvRefiCosts','arvRent','arvRentExp','arvRate','arvTerm'];
+ids.forEach(id=>$(id).addEventListener('input',calc));calc();
+$('menuBtn').addEventListener('click',()=>{const n=$('mainNav');const open=n.classList.toggle('open');$('menuBtn').setAttribute('aria-expanded',open);});
+$('listenBtn').addEventListener('click',()=>{const t=$('directAnswer').innerText;if('speechSynthesis' in window){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(t));$('shareMsg').textContent='Reading the summary aloud.';}else{$('shareMsg').textContent='Voice reading is not supported in this browser.';}});
+$('printBtn').addEventListener('click',()=>window.print());
+$('printBtn2').addEventListener('click',()=>window.print());
+$('shareBtn').addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title:document.title,url:location.href});$('shareMsg').textContent='Share sheet opened.';return;}}catch(e){if(e&&e.name==='AbortError'){$('shareMsg').textContent='Sharing was cancelled.';return;}}try{await navigator.clipboard.writeText(location.href);$('shareMsg').textContent='Link copied.';}catch(e){$('shareMsg').textContent='Copy this link: '+location.href;}});
+$('copyBtn').addEventListener('click',async()=>{const r=calc();const t='ARV Calculator result: ARV '+money(r.arv)+', range '+money(r.low)+' to '+money(r.high)+', repairs with contingency '+money(r.repairs)+', offer rule maximum '+money(r.mao)+', full cost maximum '+money(r.fullMao)+', estimated flip profit '+money(r.profit)+', BRRRR refinance loan '+money(r.refiLoan)+', cash left in deal '+money(r.cashLeft)+'. Educational estimate only, not an appraisal.';try{await navigator.clipboard.writeText(t);$('copyMsg').textContent='Result copied.';}catch(e){$('copyMsg').textContent=t;}});
+$('mascotBtn').addEventListener('click',()=>{const c=$('chat');c.style.display=c.style.display==='block'?'none':'block';if(c.style.display==='block')$('chatQ').focus();});
+const askStop=new Set(['the','and','for','with','what','how','does','do','can','could','should','would','will','you','your','this','that','from','are','is','was','were','a','an','to','of','in','on','at','by','my','i','me','if','it','please','tell','about','explain','mean','who','when','where','why','which','while','during','near','much','many','get','there','their','they','them','be','been','am','or','as','into','than','then','so','any','some']);
+function askTokens(t){return [...new Set(t.toLowerCase().replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w.length>=2&&!askStop.has(w)).map(w=>{if(w.length>6&&w.endsWith('ing'))w=w.slice(0,-3);else if(w.length>5&&w.endsWith('ed'))w=w.slice(0,-2);if(w.length>4&&w.endsWith('es'))w=w.slice(0,-2);else if(w.length>3&&w.endsWith('s')&&!w.endsWith('ss'))w=w.slice(0,-1);if(w.length>4&&w.endsWith('e'))w=w.slice(0,-1);return w;}))];}
+function askBest(query,pairs){const words=askTokens(query);if(!words.length)return null;const scored=[];pairs.forEach(p=>{const qt=new Set(askTokens(p[0]));let m=0;words.forEach(w=>{if(qt.has(w))m++;});if(m)scored.push({a:p[1],m,cover:m/words.length,qcover:qt.size?m/qt.size:0});});scored.sort((x,y)=>(y.cover-x.cover)||(y.qcover-x.qcover)||(y.m-x.m));for(const s of scored){const need=words.length===1?1:Math.max(2,Math.ceil(words.length*0.6));if(s.m<need||s.cover<0.6)continue;const yesNo=/^(yes|no)\b/i.test(s.a.trim());if(yesNo&&!(s.cover===1&&s.qcover>=0.6))continue;if(words.length>1&&s.qcover<0.34)continue;return s.a;}return null;}
+function askPairsDom(faqSel){const pairs=[];document.querySelectorAll(faqSel).forEach(d=>{const q=d.querySelector('summary'),a=d.querySelector('p');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});document.querySelectorAll('.qCard').forEach(c=>{const q=c.querySelector('.qQuestion'),a=c.querySelector('.qAnswer');if(q&&a)pairs.push([q.textContent,a.textContent.trim()]);});return pairs;}
+function ask(){const best=askBest($('chatQ').value,askPairsDom('#faq details.qa'));$('chatAns').innerText=best||'I do not have an answer to that on this page. Try asking about comps, the 70% rule, repair costs, flip profit or BRRRR refinance, or check the questions section on this page.';}
+$('chatAsk').addEventListener('click',ask);
+$('chatQ').addEventListener('keydown',e=>{if(e.key==='Enter')ask();});
+const tocTab=$('tocTab'),tocPanel=$('tocPanel'),heroEl=document.querySelector('.hero');
+function setToc(open){tocPanel.classList.toggle('open',open);tocPanel.setAttribute('aria-hidden',String(!open));tocTab.setAttribute('aria-expanded',String(open));if(open){$('tocClose').focus();}else{tocTab.focus();}}
+tocTab.addEventListener('click',()=>setToc(!tocPanel.classList.contains('open')));
+$('tocClose').addEventListener('click',()=>setToc(false));
+tocPanel.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{tocPanel.classList.remove('open');tocPanel.setAttribute('aria-hidden','true');tocTab.setAttribute('aria-expanded','false');}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tocPanel.classList.contains('open'))setToc(false);});
+function tocWatch(){const past=window.scrollY>heroEl.offsetTop+heroEl.offsetHeight-120;tocTab.classList.toggle('show',past);}
+window.addEventListener('scroll',tocWatch,{passive:true});tocWatch();
+</script></body></html>
