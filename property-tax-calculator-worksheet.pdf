@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1382 >>
+stream
+BT /F1 13 Tf 56 760 Td 18 TL
+(Property Tax Calculator Worksheet 2027) Tj T*
+(Crazy Estate Tools) Tj T*
+() Tj T*
+(Property value \($\) ____________________) Tj T*
+(Assessment ratio \(%\) ____________________) Tj T*
+(Assessed value \($\) ____________________) Tj T*
+(Homestead and other exemptions \($\) ____________________) Tj T*
+(Net taxable value \($\) ____________________) Tj T*
+(Combined tax rate \(%\) ____________________) Tj T*
+(Special assessments \($\) ____________________) Tj T*
+() Tj T*
+(Annual property tax = taxable value x combined rate + special assessments) Tj T*
+(Annual property tax \($\) ____________________) Tj T*
+(Monthly escrow cost = annual tax / 12) Tj T*
+(Monthly escrow cost \($\) ____________________) Tj T*
+() Tj T*
+(Bill split from your tax bill) Tj T*
+(School district \($\) __________  County \($\) __________) Tj T*
+(City \($\) __________  Special districts \($\) __________) Tj T*
+() Tj T*
+(Checklist: latest tax bill, appraisal notice, exemption approvals,) Tj T*
+(escrow statement, insurance declarations page, county parcel record.) Tj T*
+() Tj T*
+(Example: $400,000 value, $25,000 exemption, 1.35 percent rate.) Tj T*
+(Taxable value $375,000. Annual tax $5,063. Monthly escrow $422.) Tj T*
+() Tj T*
+(Educational estimate only. Not tax advice. Confirm rates and) Tj T*
+(exemptions with your county appraisal district or tax assessor.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001675 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1745
+%%EOF
