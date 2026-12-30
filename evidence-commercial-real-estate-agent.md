@@ -347,3 +347,6 @@ People Also Search themes: commercial real estate agent near me; jobs; salary; l
 
 ## Re-audit 2 polish 30 Dec 2026
 Near duplicate agent vs broker card replaced with listing agreement question. Service SBMM still owed.
+
+## Re-audit 3 nice-to-have fix 30 Dec 2026
+Verdict YES, all 5 PASS, must-fix none. Ask box now answers "who pays commission on a lease" (also sale / lease commission wording) from the existing "Who pays the agent?" card via Ask-matching aliases; visible page text unchanged. Tested with the page's own askBest logic: lease, sale and agent phrasings return the who-pays answer, unrelated question still refuses. Service SBMM still owed.
