@@ -339,3 +339,6 @@ Screenshots screenshots/home-audit-desktop.png and home-audit-mobile.png. Real p
 
 ## Hero subline one line, 28 Dec 2026
 Sayyed: highlighted hero subline aik line mein karo. CSS min-width 761px par heroCopy max-width 700px, heroSub max-width none white-space nowrap. Desktop 1280 screenshot mein "Full monthly payment with taxes and insurance. Free, no signup." aik line, mobile 390 par wrap normal. Screenshots screenshots/home-hero-subline-desktop.png, home-hero-subline-mobile.png.
+
+## Re-audit 3 nice-to-have fix 30 Dec 2026
+Verdict YES, all 5 PASS, must-fix none. Inline duplicate cap-rate question ("Can a good cap rate still mean negative cash flow?") swapped for "What debt service coverage ratio do lenders look for on a rental property?" answered from existing page content (below 1.0 does not cover loan payments, cushion above, worked example 1.04). FAQ stays 17, visible FAQ and FAQ schema exact match verified. Ask alias keeps the old cap-rate phrasing answering from the FAQ. Tested with the page's own askBest logic, unrelated question still refuses.
