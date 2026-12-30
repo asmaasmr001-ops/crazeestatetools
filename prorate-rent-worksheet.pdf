@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1393 >>
+stream
+BT /F1 13 Tf 56 760 Td 20 TL
+(Prorated Rent Worksheet - CrazyEstateTools) Tj T*
+(Updated for 2027) Tj T*
+() Tj T*
+(Monthly rent: ____________________) Tj T*
+(Move in or move out date: ____________________) Tj T*
+(Days in that month: _______   Days charged \(count the move day\): _______) Tj T*
+() Tj T*
+(Method in lease \(circle one\):  Calendar days  /  30 day banker month  /  365 day annual) Tj T*
+() Tj T*
+(Daily rate = monthly rent divided by days in the period: ____________________) Tj T*
+(Prorated rent = daily rate x days charged \(round once at the end\): ____________________) Tj T*
+(Cap check: not more than one full month of rent.  OK / Capped) Tj T*
+() Tj T*
+(Security deposit \(separate line, not prorated\): ____________________) Tj T*
+(Other move in costs \(separate line\): ____________________) Tj T*
+(Total due at signing: ____________________) Tj T*
+() Tj T*
+(Worked example: $1,800 rent, move in March 15, 2027. March has 31 days,) Tj T*
+(charged days 31 - 15 + 1 = 17. Calendar days: $1,800 / 31 x 17 = $987.10.) Tj T*
+(30 day method: $1,020.00.  365 day method: $1,006.03.) Tj T*
+() Tj T*
+(Checklist: lease method named / dates match key handover / move day counted /) Tj T*
+(divisor matches lease / deposit kept separate / due date confirmed in writing.) Tj T*
+() Tj T*
+(Educational estimate only. Confirm the method and dates in your lease and local rules.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001686 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1756
+%%EOF
