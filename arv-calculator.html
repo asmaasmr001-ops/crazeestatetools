@@ -186,7 +186,7 @@ footer a:hover{color:#fff}
 .cardImg img{object-position:center}
 .card h3{font-size:17.5px;line-height:1.35;min-height:2.7em;margin:0 0 10px;letter-spacing:-.015em}
 .card p{font-size:15.5px;line-height:1.6;margin:0 0 18px}
-.card a{margin-top:auto;padding-top:2px;font-size:15.5px;line-height:1.4;white-space:nowrap}
+.card a{margin-top:auto;padding-top:2px;font-size:15.5px;line-height:1.4;white-space:normal}
 .qDeck{align-items:stretch}
 .qCard{height:100%}
 @media(max-width:760px){.grid>.card{padding:20px}.card h3{min-height:0}.cardImg{flex-basis:150px;height:150px}}
@@ -580,6 +580,16 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <article class="card"><h3>Exit checklist</h3><ul><li>Offer at or under a maximum you can defend</li><li>Profit survives a 5% and 10% price miss</li><li>BRRRR appraisal and seasoning checked with a lender</li><li>Rent covers payment and expenses with room</li><li>Tax treatment understood before closing</li></ul></article>
 </div>
 <p>Write the comp addresses, sale dates and finish notes next to your numbers and keep them with the deal file. When an appraiser, lender or partner asks why your ARV is what it is, that page is your answer. Start from the main real estate calculator if you want to compare this deal against owning and selling costs on the same house.</p>
+<p class="qLabel">Questions investors ask before they bid</p>
+<div class="qDeck">
+<article class="qCard"><p class="qLabel">Investor question</p><p class="qQuestion">Why does this calculator use the median comp price instead of the average?</p><p class="qAnswer">The median price per square foot is the planning figure because one very high or very low sale cannot pull it far. The average is a check, and the low to high range shows how much room the market is giving you.</p></article>
+<article class="qCard"><p class="qLabel">Investor question</p><p class="qQuestion">What should I do when my comp range is wide?</p><p class="qAnswer">A wide range means your comps do not agree. Plan on the lower half until better closed sales explain the gap, rather than building your offer on the highest sale in the set.</p></article>
+<article class="qCard"><p class="qLabel">Investor question</p><p class="qQuestion">Should basement area count in finished square footage?</p><p class="qAnswer">Measure your finished living area the same way as every comp. If a listing site includes a basement and the county record does not, your price per square foot is wrong before you start. Above grade finished area is the safer common measure.</p></article>
+<article class="qCard"><p class="qLabel">Investor question</p><p class="qQuestion">Why must comp finish level match my repair plan?</p><p class="qAnswer">A comp with a full remodel, stone counters and a new roof does not support the same value as a paint and flooring refresh. Either raise the repair budget to match the comps or lower the after repair value to match the budget.</p></article>
+<article class="qCard"><p class="qLabel">Investor question</p><p class="qQuestion">What happens to profit if the finished home sells under the after repair value?</p><p class="qAnswer">On the worked example at a $143,000 purchase, profit is $39,643 if the home sells at the $276,133 after repair value. Sell 5 percent under and profit falls to about $26,941. Sell 10 percent under and profit is about $14,238, before tax and before any repair overrun.</p></article>
+<article class="qCard"><p class="qLabel">Investor question</p><p class="qQuestion">When should I walk away instead of raising my after repair value?</p><p class="qAnswer">If a seller will not meet your maximum offer, the answer is not a friendlier value. Walk away or change the exit. Raising the value to fit the asking price removes the margin the calculation was meant to protect.</p></article>
+<article class="qCard"><p class="qLabel">Investor question</p><p class="qQuestion">What records should I keep with my after repair value numbers?</p><p class="qAnswer">Write the comp addresses, sale dates and finish notes next to your numbers and keep them with the deal file. When an appraiser, lender or partner asks why your value is what it is, that page is your answer.</p></article>
+</div>
 </section>
 
 <section id="faq">
@@ -628,7 +638,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <div class="footerBottom">
 <p class="copy">&copy; 2027 Crazy Estate Tools. Free calculators, no signup.</p>
 <p>Educational estimates only. Not an appraisal or financial advice. Verify comps, repairs and lender terms before you bid.</p>
-</div></div></footer>
+<nav class="footerCol" aria-label="Site"><h3>Site</h3><ul><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul></nav></div></div></footer>
 
 <button class="mascot noprint" id="mascotBtn" type="button" aria-label="Ask about this page">?</button>
 <div class="chat noprint" id="chat"><h3>Ask about ARV</h3><p>Ask about comps, the 70% rule, repair costs, flip profit or BRRRR refinance.</p><input id="chatQ" type="text" placeholder="How do I calculate the ARV?"><p style="margin-top:12px"><button class="btn" id="chatAsk" type="button">Ask</button></p><p id="chatAns" role="status"></p></div>
