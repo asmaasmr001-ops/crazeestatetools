@@ -699,7 +699,7 @@ function calc(){
  else{w.style.display='none';w.textContent='';}
  const max=Math.max(io,rp,rpS,1);
  $('barIo').style.width=(covered?io/max*100:0)+'%';$('barRep').style.width=(covered?rp/max*100:0)+'%';$('barStress').style.width=(covered?rpS/max*100:0)+'%';
- $('barIoVal').textContent=covered?money(io):'—';$('barRepVal').textContent=covered?money(rp):'—';$('barStressVal').textContent=covered?money(rpS):'—';
+ $('barIoVal').textContent=covered?money(io):'Not applicable';$('barRepVal').textContent=covered?money(rp):'Not applicable';$('barStressVal').textContent=covered?money(rpS):'Not applicable';
  return {line,avail,availAfter,bal,io,rp,covered};
 }
 ['hv','payoff','ltv','extra','fees','hrate','rep'].forEach(id=>$(id).addEventListener('input',calc));calc();
@@ -724,9 +724,9 @@ function payoffCalc(){
  const m=(surplus>0&&!mShort)?payoffPath(mBal,mRate,surplus):null;
  const h=(surplus>0&&!hShort)?payoffPath(hBal,hRate,surplus):null;
  $('poMortYearsOut').textContent=m?(m.months/12).toFixed(1)+' years ('+m.months+' months)':'Not shown: surplus is below the required payment';
- $('poMortInt').textContent=m?money(m.interest):'—';
+ $('poMortInt').textContent=m?money(m.interest):'Not applicable';
  $('poHelocYearsOut').textContent=h?(h.months/12).toFixed(1)+' years ('+h.months+' months)':'Not shown: surplus is below the required payment';
- $('poHelocInt').textContent=h?money(h.interest+hFees)+' including '+money(hFees)+' fees':'—';
+ $('poHelocInt').textContent=h?money(h.interest+hFees)+' including '+money(hFees)+' fees':'Not applicable';
  const warns=[];
  if(surplus<=0)warns.push('essential spending meets or exceeds take home pay, so there is no surplus to send to principal');
  else{

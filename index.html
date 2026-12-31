@@ -700,9 +700,9 @@ function rentalCalc(){
  const pay=pmt(loan,rate,term),annualPay=pay*12;
  $('rentNoi').textContent=money(noi)+' a year';
  $('rentBreakdown').textContent='Gross rent '+money(gross)+' a year, less '+vac+'% vacancy gives '+money(effective)+' effective income. Tax, insurance, repairs and management take '+money(expenses)+', leaving '+money(noi)+' net operating income.';
- $('rentCap').textContent=price>0?(noi/price*100).toFixed(2)+'%':'—';
+ $('rentCap').textContent=price>0?(noi/price*100).toFixed(2)+'%':'Not applicable';
  $('rentCash').textContent=money((noi-annualPay)/12);
- $('rentDscr').textContent=annualPay>0?(noi/annualPay).toFixed(2):'—';
+ $('rentDscr').textContent=annualPay>0?(noi/annualPay).toFixed(2):'Not applicable';
  $('rentLoanLine').textContent='Loan payment '+money(pay)+' a month on a '+money(loan)+' loan at '+rate+'% over '+term+' years, which is '+money(annualPay)+' a year. Cash flow is net operating income minus those loan payments.';
 }
 ['rentPrice','rentMonthly','rentVacancy','rentTax','rentIns','rentRepairs','rentMgmt','rentLoan','rentRate','rentTerm'].forEach(id=>$(id).addEventListener('input',rentalCalc));rentalCalc();
