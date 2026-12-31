@@ -140,7 +140,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 .dark .qLabel{color:#E8D9B8!important}
 .dark .qCard .qLabel{color:#7A5C1E!important}
 .filterbtn.active{color:#fff!important}
-</style><style id="cet-final-fix-20261231">@media(max-width:760px){.calcgrid,.toolGrid{grid-template-columns:minmax(0,1fr)!important}.calcgrid>*,.toolGrid>*,.outRows{min-width:0}.outRows p,.outRows p span,.outRows p b{font-size:16px;line-height:1.5;letter-spacing:0}}</style></head><body>
+</style><style id="cet-final-fix-20261231">@media(max-width:760px){.calcgrid,.toolGrid{grid-template-columns:minmax(0,1fr)!important}.calcgrid>*,.toolGrid>*,.outRows{min-width:0}.outRows p,.outRows p span,.outRows p b{font-size:16px;line-height:1.5;letter-spacing:0}}</style><style id="cet-ghaffar-fix-20261231">.legend span:not(:empty){display:inline!important;width:auto!important;height:auto!important;margin:0!important;background:none!important;border-radius:0!important}.legend span:empty{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 5px 0 12px;vertical-align:middle}.calc p,.resultBox p,.legend{overflow-wrap:break-word!important;word-break:normal!important}</style><style id="cet-checklist-interactive-20261231">ul.check li:before{display:none!important}ul.check li{padding-left:0!important}.checkLabel{display:flex;gap:12px;align-items:flex-start;cursor:pointer;min-height:44px;padding:2px 0}.checkLabel input[type=checkbox]{flex:0 0 auto;width:22px;height:22px;margin:1px 0 0;accent-color:#0A1628;cursor:pointer}.checkLabel input[type=checkbox]:focus-visible,.score select:focus-visible,.fill input:focus-visible,.notes textarea:focus-visible{outline:3px solid #22D3EE;outline-offset:2px}.checkLabel.done span{text-decoration:line-through;color:#52657D}.fill label{display:block}.fill input{display:block;width:100%;border:0;border-bottom:2px solid #B9C9DE;padding:6px 2px 8px;font:inherit;font-size:15px;color:#0F1B2D;background:transparent}.fill div{border-bottom:0!important}.score select{font:inherit;font-size:16px;padding:8px 6px;border:2px solid #B9C9DE;border-radius:10px;background:#fff;color:#0A1628;min-height:44px;cursor:pointer}.scoreSummary{background:#0A1628;color:#fff;border-radius:16px;padding:16px 20px;margin:16px 0 4px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.scoreSummary b{color:#D4A94F;font-size:22px}.scoreSummary p{margin:0}.notes textarea{width:100%;min-height:110px;border:0;background:transparent;font:inherit;font-size:15px;color:#0F1B2D;resize:vertical}#checkProgress{font-weight:700;color:#075E75}@media print{.score select{border:0;appearance:none;-webkit-appearance:none}.scoreSummary{background:#fff;color:#0A1628;border:2px solid #0A1628}.scoreSummary b{color:#0A1628}}</style></head><body>
 <header class="noprint"><div class="nav">
 <a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
 <a class="back" href="commercial-real-estate-agent.html">Commercial Real Estate Agent Guide</a>
@@ -157,51 +157,51 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 
 <div class="actions noprint">
 <button class="btn" type="button" onclick="window.print()">Print or Save as PDF</button>
-<p>Free, no signup. Use your browser print dialog and choose Save as PDF to keep a copy.</p>
+<p>Free, no signup. Tick each check as you go, then print or save as PDF to keep a copy. <span id="checkProgress" role="status"></span></p>
 </div>
 
 <div class="body">
 <div class="fill">
-<div>Property type and submarket:</div>
-<div>Sale price or total lease rent:</div>
-<div>Date and agent interviewed:</div>
+<div><label>Property type and submarket<input type="text" id="fillProperty" autocomplete="off"></label></div>
+<div><label>Sale price or total lease rent<input type="text" id="fillPrice" autocomplete="off"></label></div>
+<div><label>Date and agent interviewed<input type="text" id="fillDate" autocomplete="off"></label></div>
 </div>
 
 <h2><span class="n">1</span>Interview Checks</h2>
 <p class="sub">Interview two or three candidates in your property type and submarket, and ask the same questions each time.</p>
 <ul class="check">
-<li><b>Closed deals like yours</b> in the last 24 months, with addresses you can check.</li>
-<li><b>A recent deal explained honestly</b>, including what went wrong and what changed.</li>
-<li><b>Named day to day lead</b>, not only the person who sells the service.</li>
-<li><b>Pricing method shown</b>: comparable sales, comparable leases, income and cap rate.</li>
-<li><b>Written search or marketing plan</b> with channels, buyer or tenant pool and dates.</li>
-<li><b>References you can call</b> from clients with a similar property.</li>
-<li><b>Due diligence coordination</b>: inspection, environmental, title, survey and zoning.</li>
-<li><b>Reporting rhythm</b> and a realistic timeline that admits lender and city delays.</li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Closed deals like yours</b> in the last 24 months, with addresses you can check.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>A recent deal explained honestly</b>, including what went wrong and what changed.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Named day to day lead</b>, not only the person who sells the service.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Pricing method shown</b>: comparable sales, comparable leases, income and cap rate.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Written search or marketing plan</b> with channels, buyer or tenant pool and dates.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>References you can call</b> from clients with a similar property.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Due diligence coordination</b>: inspection, environmental, title, survey and zoning.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Reporting rhythm</b> and a realistic timeline that admits lender and city delays.</span></label></li>
 </ul>
 
 <h2><span class="n">2</span>License Verification</h2>
 <p class="sub">Verify on the official state license lookup yourself. A business card is not proof.</p>
 <ul class="check">
-<li><b>License active</b> in the state where the property sits.</li>
-<li><b>Sponsoring brokerage named</b>, and the broker of record identified.</li>
-<li><b>Disciplinary history checked</b> on the state lookup, not taken on trust.</li>
-<li><b>Credentials verified</b> such as CCIM or SIOR on the issuing organization directory.</li>
-<li><b>Representation stated in writing</b>: who they act for on your deal.</li>
-<li><b>Conflicts and dual agency</b> disclosed in writing before tours or marketing begin.</li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>License active</b> in the state where the property sits.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Sponsoring brokerage named</b>, and the broker of record identified.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Disciplinary history checked</b> on the state lookup, not taken on trust.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Credentials verified</b> such as CCIM or SIOR on the issuing organization directory.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Representation stated in writing</b>: who they act for on your deal.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Conflicts and dual agency</b> disclosed in writing before tours or marketing begin.</span></label></li>
 </ul>
 
 <h2><span class="n">3</span>Commission and Agreement Checks</h2>
 <p class="sub">Commission is negotiable. There is no standard rate, and the written agreement controls.</p>
 <ul class="check">
-<li><b>Fee basis stated</b>: percent of sale price, or percent of total lease rent.</li>
-<li><b>Who pays</b> and when the fee is earned, in writing.</li>
-<li><b>How the fee is shared</b> between listing side, buyer or tenant side and brokerage.</li>
-<li><b>Agreement term and exclusivity</b> you understand and accept.</li>
-<li><b>Tail period</b>: how long after the term a fee can still be claimed.</li>
-<li><b>Exit terms</b> if performance is poor, with no surprise penalty.</li>
-<li><b>Renewal and expansion treatment</b> on leases, stated before signing.</li>
-<li><b>Services included or extra</b>, so marketing costs are never a surprise.</li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Fee basis stated</b>: percent of sale price, or percent of total lease rent.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Who pays</b> and when the fee is earned, in writing.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>How the fee is shared</b> between listing side, buyer or tenant side and brokerage.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Agreement term and exclusivity</b> you understand and accept.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Tail period</b>: how long after the term a fee can still be claimed.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Exit terms</b> if performance is poor, with no surprise penalty.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Renewal and expansion treatment</b> on leases, stated before signing.</span></label></li>
+<li><label class="checkLabel"><input type="checkbox" class="checkBox"><span><b>Services included or extra</b>, so marketing costs are never a surprise.</span></label></li>
 </ul>
 
 <div class="callout"><p><strong>Worked planning check:</strong> 4 percent of $1,000,000 equals $40,000. On a $500,000 sale, 3 percent is $15,000, 4 percent is $20,000 and 6 percent is $30,000. Planning math only. Run your own numbers in the <a href="commercial-real-estate-agent.html#estimator">commission estimator</a> and confirm the negotiated rate in the written agreement.</p></div>
@@ -211,15 +211,15 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <table>
 <thead><tr><th>What You Are Scoring</th><th>Evidence to Ask For</th><th>Score 1 to 5</th></tr></thead>
 <tbody>
-<tr><td>Closed deals in your property type</td><td>Addresses and dates from the last 24 months</td><td class="score">/ 5</td></tr>
-<tr><td>Pricing method</td><td>Comparables, income and cap rate shown, not guessed</td><td class="score">/ 5</td></tr>
-<tr><td>Day to day lead and team</td><td>Named lead, backup and response time</td><td class="score">/ 5</td></tr>
-<tr><td>Representation and conflicts</td><td>Written statement, dual agency disclosed</td><td class="score">/ 5</td></tr>
-<tr><td>Fee terms</td><td>Rate, who pays, when earned, how shared</td><td class="score">/ 5</td></tr>
-<tr><td>Agreement term and exit</td><td>Exclusivity, tail period and performance exit</td><td class="score">/ 5</td></tr>
-<tr><td>Reporting rhythm</td><td>Update schedule and honest timeline</td><td class="score">/ 5</td></tr>
+<tr><td>Closed deals in your property type</td><td>Addresses and dates from the last 24 months</td><td class="score"><select class="scoreInput" aria-label="Score for Closed deals in your property type, 1 to 5"><option value="0">Score</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select> / 5</td></tr>
+<tr><td>Pricing method</td><td>Comparables, income and cap rate shown, not guessed</td><td class="score"><select class="scoreInput" aria-label="Score for Pricing method, 1 to 5"><option value="0">Score</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select> / 5</td></tr>
+<tr><td>Day to day lead and team</td><td>Named lead, backup and response time</td><td class="score"><select class="scoreInput" aria-label="Score for Day to day lead and team, 1 to 5"><option value="0">Score</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select> / 5</td></tr>
+<tr><td>Representation and conflicts</td><td>Written statement, dual agency disclosed</td><td class="score"><select class="scoreInput" aria-label="Score for Representation and conflicts, 1 to 5"><option value="0">Score</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select> / 5</td></tr>
+<tr><td>Fee terms</td><td>Rate, who pays, when earned, how shared</td><td class="score"><select class="scoreInput" aria-label="Score for Fee terms, 1 to 5"><option value="0">Score</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select> / 5</td></tr>
+<tr><td>Agreement term and exit</td><td>Exclusivity, tail period and performance exit</td><td class="score"><select class="scoreInput" aria-label="Score for Agreement term and exit, 1 to 5"><option value="0">Score</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select> / 5</td></tr>
+<tr><td>Reporting rhythm</td><td>Update schedule and honest timeline</td><td class="score"><select class="scoreInput" aria-label="Score for Reporting rhythm, 1 to 5"><option value="0">Score</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select> / 5</td></tr>
 </tbody>
-</table>
+</table><div class="scoreSummary" role="status"><p>Total score <b id="scoreTotal">0 / 35</b></p><p id="scoreNote">Score all 7 rows to see the total.</p></div>
 
 <div class="flags">
 <h3>Red Flags to Walk Away From</h3>
@@ -233,7 +233,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 </div>
 
 <h2><span class="n">5</span>Notes From the Interview</h2>
-<div class="notes">Names, addresses, steps and documents the agent promised:</div>
+<div class="notes"><label>Names, addresses, steps and documents the agent promised:<textarea id="notesText" rows="4"></textarea></label></div>
 </div>
 
 <div class="foot">
@@ -278,4 +278,4 @@ if(input&&btn&&out){
   ni.addEventListener('keydown',function(e){if(e.key==='Enter')ask();});
 }
 })();
-</script></body></html>
+</script><script id="cet-checklist-js-20261231">(function(){var boxes=[].slice.call(document.querySelectorAll(".checkBox"));var prog=document.getElementById("checkProgress");function updChecks(){var done=boxes.filter(function(b){return b.checked}).length;boxes.forEach(function(b){b.closest(".checkLabel").classList.toggle("done",b.checked)});if(prog)prog.textContent=done+" of "+boxes.length+" checks ticked.";}boxes.forEach(function(b){b.addEventListener("change",updChecks)});updChecks();var scores=[].slice.call(document.querySelectorAll(".scoreInput"));var total=document.getElementById("scoreTotal"),note=document.getElementById("scoreNote");function updScore(){var vals=scores.map(function(x){return parseInt(x.value,10)||0});var sum=vals.reduce(function(a,b){return a+b},0);var scored=vals.filter(function(v){return v>0}).length;if(total)total.textContent=sum+" / 35";if(note)note.textContent=scored===7?("Average "+(sum/7).toFixed(1)+" out of 5 across all 7 rows."):("Scored "+scored+" of 7 rows. Score every row to compare candidates fairly.");}scores.forEach(function(x){x.addEventListener("change",updScore);x.addEventListener("input",updScore)});updScore();})();</script></body></html>
