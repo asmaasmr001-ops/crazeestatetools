@@ -312,8 +312,8 @@ section .card p,section .qCard p,section .infoCard p,section .checkItem p,sectio
 .step h3{font-size:18px}.step p{color:var(--muted);margin:0;font-size:15.5px}
 .toolGrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}
 .outRows{display:grid;gap:0;margin-top:8px}
-.outRows div{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid rgba(216,226,238,.18)}
-.outRows span{color:#C9D6E6}.outRows b{color:var(--gold);font-family:Sora,Arial,sans-serif;text-align:right}
+.outRows div,.outRows p{display:flex;justify-content:space-between;gap:18px;margin:0;padding:13px 0;border-bottom:1px solid rgba(216,226,238,.18)}
+.outRows span{color:#C9D6E6}.outRows b{color:var(--gold);font-family:Sora,Arial,sans-serif;text-align:right}.outRows p span{min-width:0}.outRows p b{flex:none;white-space:nowrap}
 .dark .lead{color:#C9D6E6}
 .bars{margin:28px 0 6px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 8px 24px rgba(20,36,58,.06)}
 .barrow{display:grid;grid-template-columns:minmax(170px,1.1fr) 2.4fr 110px;gap:14px;align-items:center;margin:14px 0}
@@ -399,6 +399,10 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 .dark .qLabel{color:#E8D9B8!important}
 .dark .qCard .qLabel{color:#7A5C1E!important}
 .filterbtn.active{color:#fff!important}
+</style><style id="cet-fix-20261231b">
+html,body{overflow-x:clip}
+#quick-answers .qLabel{margin-top:0}
+@media(max-width:640px){.tablewrap{max-width:100%}table{min-width:0;width:100%}th,td{padding:10px 8px;font-size:13.5px;line-height:1.45}.card a{white-space:normal}.qDeck{grid-template-columns:minmax(0,1fr)!important}.qCard{min-width:0}}
 </style></head>
 <body>
 <header><div class="nav"><a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
@@ -553,6 +557,8 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <p class="note">Program rules and lender terms change. Confirm current limits, rates and eligibility with the lender or agency before you rely on a figure for a purchase.</p>
 </section>
 
+
+<section id="quick-answers"><p class="qLabel">Quick answers before you compare quotes</p><div class="qDeck"><article class="qCard"><p class="qQuestion">Why can the same manufactured home qualify for two very different loans?</p><p class="qAnswer">Land and title decide the bucket. On land you own, with a permanent foundation and real estate title, the home can use a mortgage through FHA, VA, USDA or a conventional program. In a park or on a leased lot, the same home usually needs a chattel loan or an FHA Title I loan. Settle the land question before you compare rates.</p></article><article class="qCard"><p class="qQuestion">What should I verify before I pay a deposit on a manufactured home?</p><p class="qAnswer">Check the build year, the HUD certification label, whether the home has been moved, the foundation type and whether the land is owned or leased. A home built before 15 June 1976, a missing HUD label or a home moved more than once can close mortgage programs, so confirm financeability before money changes hands.</p></article><article class="qCard"><p class="qQuestion">How do FHA Title I limits change the cash I need?</p><p class="qAnswer">Title I has published caps, including $105,532 for a single section home, $193,719 for a multi section home and $237,096 for a multi section home and lot together. If the price sits above the cap for your home type, Title I cannot cover the full amount, so you need more cash down or a different loan.</p></article><article class="qCard"><p class="qQuestion">Why do lender credit floors differ from program credit floors?</p><p class="qAnswer">Programs set a floor, then each lender adds its own rules. FHA can allow a 500 credit score with 10% down, although many lenders set their floor at 580 or 620. VA has no program credit score floor, but lenders commonly ask for about 620, and USDA lenders commonly look near 640.</p></article><article class="qCard"><p class="qQuestion">What lease points matter most when the home sits in a park?</p><p class="qAnswer">For FHA Title I on leased land, the initial lease term must be at least three years with 180 days notice before termination. Read the rent increase rules and the rules for selling the home in the park as well, because lot rent usually rises while the loan payment stays fixed.</p></article><article class="qCard"><p class="qQuestion">Which quote details reveal the real cost beyond the monthly payment?</p><p class="qAnswer">Ask whether the quote is a chattel loan or a mortgage, what the annual percentage rate includes, whether tax and insurance are escrowed, what fees apply, whether there is a prepayment penalty, how long the rate is locked and what happens if the appraisal comes in low.</p></article><article class="qCard"><p class="qQuestion">Why can a longer term be the more expensive choice?</p><p class="qAnswer">A longer term spreads the loan over more years, so the monthly payment falls while total interest grows. Compare quotes in the same loan bucket on annual percentage rate, fees and total interest, not on the monthly payment alone. A cheap payment can still be a costly loan.</p></article></div></section>
 <section id="related"><h2>Related Real Estate Tools and Guides</h2>
 <div class="grid">
 <article class="card"><h3><a href="manufactured-home-prices.html">Manufactured Home Prices</a></h3><p>Factory prices by section, size and bedrooms before land and financing.</p></article>
@@ -567,7 +573,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 </main>
 <footer><div class="wrap"><p><strong>CrazyEstateTools</strong> helps buyers compare real estate costs with clear tools and guides.</p>
 <p><a href="index.html">Home</a> | <a href="manufactured-home-prices.html">Home Prices</a> | <a href="mobile-home-cost.html">Mobile Home Cost</a> | <a href="mortgage-loans-refinance.html">Mortgage Loans</a></p>
-<p>Updated 30 December 2026. Estimates only. Confirm loan terms, rates and eligibility with your lender.</p></div></footer>
+<p>Updated 30 December 2026. Estimates only. Confirm loan terms, rates and eligibility with your lender.</p></div><nav class="footerCol" aria-label="Site"><h3>Site</h3><ul><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul></nav></footer>
 <button class="mascot" id="mascotBtn" aria-label="Ask about this page">?</button>
 <div class="chat" id="chat"><h3>Ask about manufactured home loans</h3><p id="chatOut">Ask about chattel loans, FHA, VA, USDA, down payments or monthly payments.</p><input id="chatInput" type="text" placeholder="Type your question"><p><button class="btn" id="chatAsk" type="button">Ask</button></p></div>
 <script>
