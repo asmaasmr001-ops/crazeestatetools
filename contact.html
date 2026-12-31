@@ -122,9 +122,8 @@ footer{background:linear-gradient(180deg,#081426,#050D1A);color:#B9C9DE;font-siz
 <p class="lead">Use this form for a question about a calculator or guide, a correction, or a suggestion for a new tool. Tell us the page name and the numbers you entered, and the question is much easier to check.</p>
 <div class="contactGrid">
 <div class="formCard">
-<!-- Owner lane: the access key below is a placeholder. The form will not send until Sayyed adds his Web3Forms access key in place of the placeholder value. -->
 <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
-<input type="hidden" name="access_key" id="accessKey" value="SAYYED_TO_ADD_WEB3FORMS_ACCESS_KEY">
+<input type="hidden" name="access_key" id="accessKey" value="524e7aeb-56f9-41cc-932a-f757a0061b9a">
 <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
 <div class="field">
 <label for="visitorName">Your name</label>
@@ -243,12 +242,6 @@ return;
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
 e.preventDefault();
 show('error','Please check your email address and try again.');
-return;
-}
-var key=document.getElementById('accessKey').value;
-if(key==='SAYYED_TO_ADD_WEB3FORMS_ACCESS_KEY'){
-e.preventDefault();
-show('warn','Online form is being set up. Please check back soon.');
 return;
 }
 });
