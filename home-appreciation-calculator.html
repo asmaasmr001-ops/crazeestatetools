@@ -374,13 +374,13 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 .dark .qCard .qLabel{color:#7A5C1E!important}
 .filterbtn.active{color:#fff!important}
 </style><style id="cet-fix-20261231b">
-html,body{overflow-x:clip}
+
 #chart .barrow{grid-template-columns:110px minmax(0,1fr) 140px;gap:14px}
 #chart .barrow>span{white-space:nowrap}
 #chart .barrow>b{white-space:nowrap;text-align:right}
 #chart .bar{min-width:0}
 @media(max-width:640px){#chart .barrow{grid-template-columns:minmax(0,1fr) 120px!important}#chart .barrow .bar{grid-column:1/-1;order:3}}
-</style></head><body>
+</style><style id="cet-final-fix-20261231">@media(max-width:760px){.calcgrid,.toolGrid{grid-template-columns:minmax(0,1fr)!important}.calcgrid>*,.toolGrid>*,.outRows{min-width:0}.outRows p,.outRows p span,.outRows p b{font-size:16px;line-height:1.5;letter-spacing:0}}</style></head><body>
 <header><div class="nav"><a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
 <button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
 <nav class="mainnav" id="mainNav"><a href="#calculator">Calculator</a><a href="#rate">Growth Rate</a><a href="#formula">Formula</a><a href="#scenarios">Scenarios</a><a href="mortgage-loans-refinance.html">Mortgage Hub</a><a href="#faq">Questions</a></nav>
@@ -506,18 +506,18 @@ html,body{overflow-x:clip}
 <label for="chatQ">Your question</label><input id="chatQ" placeholder="Type your question"><button class="btn" id="chatAsk" type="button">Ask</button><p id="chatAns" role="status"></p></div>
 <script>
 const $=id=>document.getElementById(id);
-const money=n=>(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
+const money=n=>!isFinite(n)?'Too large to show':(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
 function calc(){
  const hv=Math.max(+$('hv').value||0,0),r=+$('rate').value||0,y=Math.min(Math.max(+$('years').value||0,0),50),
  bal=Math.max(+$('balance').value||0,0),sc=Math.min(Math.max(+$('sellcost').value||0,0),30),inf=+$('inflation').value||0;
  const fv=hv*Math.pow(1+r/100,y),gain=fv-hv,net=fv*(1-sc/100);
  $('fvOut').textContent=money(fv);$('gainOut').textContent=money(gain);
- $('growthOut').textContent=hv?((gain/hv*100).toFixed(2)+'% over '+y+' years'):'Enter a home value';
+ $('growthOut').textContent=!hv?'Enter a home value':(isFinite(gain/hv)?((gain/hv*100).toFixed(2)+'% over '+y+' years'):'Too large to show');
  [5,10,30].forEach(n=>$('v'+n+'Out').textContent=money(hv*Math.pow(1+r/100,n)));
  $('netOut').textContent=money(net);$('equityOut').textContent=money(net-bal);
  $('realOut').textContent=money(fv/Math.pow(1+inf/100,y));
- $('realRateOut').textContent=(((1+r/100)/(1+inf/100)-1)*100).toFixed(2)+'% a year';
- $('calcWarn').textContent=r<0?'Downside case: the value falls every year at this rate. Selling costs and the balance still apply.':'Scenario only. A steady rate is an assumption, not a forecast for your home.';
+ const rr=((1+r/100)/(1+inf/100)-1)*100;$('realRateOut').textContent=isFinite(rr)?rr.toFixed(2)+'% a year':'Check the inflation rate';
+ $('calcWarn').textContent=!isFinite(fv)?'Those inputs produce a value too large to show. Lower the home value, rate or years.':r<0?'Downside case: the value falls every year at this rate. Selling costs and the balance still apply.':'Scenario only. A steady rate is an assumption, not a forecast for your home.';
  const pts=[5,10,20,30].map(n=>[n,hv*Math.pow(1+r/100,n)]),mx=Math.max(...pts.map(p=>p[1]),1);
  $('chart').innerHTML=pts.map(p=>'<div class="barrow"><span>'+p[0]+' years</span><div class="bar" style="width:'+Math.max(p[1]/mx*100,2)+'%"></div><b>'+money(p[1])+'</b></div>').join('');
  let rows='';const show=Math.min(Math.ceil(y),30);
