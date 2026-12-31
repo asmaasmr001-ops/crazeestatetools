@@ -41,7 +41,7 @@ section{padding:52px 0;position:relative}section:before{content:"";position:abso
 .range{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.range div{background:#050D1A;border:1px solid rgba(34,211,238,.45);border-radius:14px;padding:12px;text-align:center}.range b{display:block;color:#22D3EE;font-size:20px}
 .stack{display:flex;height:34px;border-radius:999px;overflow:hidden;margin:14px 0;border:1px solid rgba(255,255,255,.35)}
 .stack i{display:block;height:100%}#segPI{background:#22D3EE}#segTax{background:#D4A94F}#segIns{background:#7DD3FC}#segPMI{background:#F59E0B}
-.legend{font-size:14px;color:#DCE5F0}.legend span{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 5px 0 12px}
+.legend{font-size:14px;color:#DCE5F0}.legend .dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 8px 0 0;flex:none}
 .tocTab{position:fixed;left:0;top:46%;transform:translateY(-50%) translateX(-110%);z-index:35;background:#0A1628;color:#22D3EE;border:1px solid rgba(34,211,238,.65);border-left:0;border-radius:0 10px 10px 0;padding:14px 7px;font:800 13px Inter,Arial,sans-serif;letter-spacing:.04em;writing-mode:vertical-rl;cursor:pointer;box-shadow:4px 0 18px rgba(10,22,40,.28);transition:transform .25s ease,background .2s ease,color .2s ease}
 .tocTab.show{transform:translateY(-50%) translateX(0)}
 .tocTab:hover,.tocTab:focus-visible{background:#12233D;color:#D4A94F;outline:2px solid #D4A94F;outline-offset:2px}
@@ -390,6 +390,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 .dark .qLabel{color:#E8D9B8!important}
 .dark .qCard .qLabel{color:#7A5C1E!important}
 .filterbtn.active{color:#fff!important}
+.legend li{align-items:center}.legend>li>span{width:auto;height:auto;margin:0;flex:1 1 auto;min-width:0}.legend b{white-space:nowrap;margin-left:12px}
 </style></head>
 <body>
 <header><div class="nav"><a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
@@ -480,7 +481,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <div class="qDeck">
 <article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">Can I pay property tax monthly with my mortgage?</p><p class="qAnswer">Usually yes, through escrow. Your lender collects one twelfth of the expected annual tax with each monthly payment, holds it, and pays the tax bill when it is due. Your closing disclosure shows whether escrow is set up.</p></article>
 <article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">What happens if I miss the property tax deadline?</p><p class="qAnswer">Penalties and interest usually start after the due date, and unpaid taxes can become a lien on the home. Rules and grace periods vary by county, so check your tax bill or county tax office as soon as you know you will be late.</p></article>
-<article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">How do I check my local property tax?</p><p class="qAnswer">Read the unit rates on your tax bill or county appraisal district record for your parcel, add the rates that cover your address, and enter that combined rate here.</p></article>
+<article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">Why can two homes with the same ZIP code owe different property tax?</p><p class="qAnswer">A ZIP code can cross school district, city and special district lines. Two homes with the same ZIP code can sit in different taxing units and owe different tax, which is why the units for your exact parcel matter more than the ZIP code.</p></article>
 </div>
 </section>
 
@@ -518,7 +519,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <p class="qLabel">Questions homeowners ask</p>
 <div class="qDeck">
 <article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">Does a home addition raise my property tax?</p><p class="qAnswer">It can. Added living space usually raises the assessed value at the next assessment, and permits often alert the assessor. Budget for a higher bill after a major addition, pool or finished basement, and keep the permit and cost records.</p></article>
-<article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">Does the seller homestead exemption transfer to me?</p><p class="qAnswer">Do not count on it. File your own exemption with the county after you own and occupy the home, and budget the first year with no exemption until it is confirmed.</p></article>
+<article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">Does an exemption save the same dollars in every place?</p><p class="qAnswer">No. The saving is the exemption amount multiplied by the rate of the unit that grants it, so the same exemption saves more where rates are higher. If an exemption applies to only one taxing unit, that unit needs its own line in your calculation.</p></article>
 </div>
 </section>
 
@@ -542,7 +543,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <p>Common causes are a first full tax bill after buying, a missing homestead exemption, new construction taxed first as land only, and an insurance renewal increase. Check the tax bill, exemption status and insurance line before you assume the loan rate changed.</p>
 <p class="qLabel">Questions homeowners ask</p>
 <div class="qDeck">
-<article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">Why did my mortgage payment go up if my rate is fixed?</p><p class="qAnswer">Escrow is the usual cause. Higher tax or insurance raises the monthly escrow deposit, and a shortage repayment can add a second temporary rise.</p></article>
+<article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">How much cushion can my servicer hold in escrow?</p><p class="qAnswer">Federal escrow rules limit the cushion to one sixth of estimated annual escrow payments, about two months. A shortage of one month of escrow payments or more must be repayable over at least 12 months, which is why a tax rise can lift the payment for a year and then ease back.</p></article>
 <article class="qCard"><p class="qLabel">Homeowner question</p><p class="qQuestion">Can I appeal my assessed value?</p><p class="qAnswer">Yes, in most counties, inside a set protest window each year. Bring comparable sales, photos of condition problems and any errors in the property record, such as wrong square footage. A lower assessed value lowers the tax even when the rate stays the same.</p></article>
 </div>
 </section>
@@ -629,7 +630,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <div class="footerBottom">
 <p class="copy">© 2027 Crazy Estate Tools. Free calculators, no signup.</p>
 <p>Educational estimates only. Not tax, legal or financial advice. Confirm a real bill with your county appraisal district or tax assessor.</p>
-</div></div></footer>
+<nav class="footerCol" aria-label="Site"><h3>Site</h3><ul><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul></nav></div></div></footer>
 
 <button class="mascot noprint" id="mascotBtn" type="button" aria-label="Ask the guide">?</button>
 <div class="chat noprint" id="chat"><strong>Ask the guide</strong><p>Answers come only from the questions and answers on this page. If the page does not cover it, the guide will say so.</p>
