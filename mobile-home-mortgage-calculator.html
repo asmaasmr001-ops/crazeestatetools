@@ -312,8 +312,8 @@ section .card p,section .qCard p,section .infoCard p,section .checkItem p,sectio
 .step h3{font-size:18px}.step p{color:var(--muted);margin:0;font-size:15.5px}
 .toolGrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}
 .outRows{display:grid;gap:0;margin-top:8px}
-.outRows div{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid rgba(216,226,238,.18)}
-.outRows span{color:#C9D6E6}.outRows b{color:var(--gold);font-family:Sora,Arial,sans-serif;text-align:right}
+.outRows div,.outRows p{display:flex;justify-content:space-between;gap:18px;margin:0;padding:13px 0;border-bottom:1px solid rgba(216,226,238,.18)}
+.outRows span{color:#C9D6E6}.outRows b{color:var(--gold);font-family:Sora,Arial,sans-serif;text-align:right}.outRows p span{min-width:0}.outRows p b{flex:none;white-space:nowrap}
 .dark .lead{color:#C9D6E6}
 .bars{margin:28px 0 6px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 8px 24px rgba(20,36,58,.06)}
 .barrow{display:grid;grid-template-columns:minmax(170px,1.1fr) 2.4fr 110px;gap:14px;align-items:center;margin:14px 0}
@@ -400,6 +400,10 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 .dark .qLabel{color:#E8D9B8!important}
 .dark .qCard .qLabel{color:#7A5C1E!important}
 .filterbtn.active{color:#fff!important}
+</style><style id="cet-fix-20261231b">
+html,body{overflow-x:clip}
+#quick-answers .qLabel{margin-top:0}
+@media(max-width:640px){.tablewrap{max-width:100%}table{min-width:0;width:100%}th,td{padding:10px 8px;font-size:13.5px;line-height:1.45}.card a{white-space:normal}.qDeck{grid-template-columns:minmax(0,1fr)!important}.qCard{min-width:0}}
 </style></head><body>
 <header><div class="nav"><a class="logo" href="index.html">Crazy<span>Estate</span><b>Tools</b></a>
 <button class="menuBtn" id="menuBtn" aria-expanded="false">Menu</button>
@@ -574,6 +578,8 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 <p class="src">Program down payment and foundation rules as summarised in our <a href="manufactured-home-loans.html">manufactured home loans guide</a>. Example rates on this page are planning examples. Your lender quote is the figure to rely on.</p>
 </section>
 
+
+<section id="quick-answers"><p class="qLabel">Quick answers before you trust a payment</p><div class="qDeck"><article class="qCard"><p class="qQuestion">Why does lot rent reduce the loan amount I can qualify for?</p><p class="qAnswer">Lenders count lot rent in your debt to income ratio, so a $600 lot rent reduces the loan you qualify for just as surely as a car payment does. Park approval and lender approval are also separate checks, and you need both before the purchase is safe.</p></article><article class="qCard"><p class="qQuestion">What can shopping the rate save on a $90,000 loan?</p><p class="qAnswer">On the examples on this page, a $90,000 loan for 20 years costs about $698 a month at 7%, about $810 at 9% and about $929 at 11%. Moving from the highest of those quotes to the lowest saves about $231 a month, which is why one dealer quote is never enough.</p></article><article class="qCard"><p class="qQuestion">Why can a larger land and home loan cost less each month?</p><p class="qAnswer">In the worked comparison on this page, borrowing $126,000 for home and land costs about $1,013 a month in full, while borrowing $90,000 for the home alone costs about $1,585 once $600 lot rent and $175 tax and insurance are added. The larger loan still costs more total interest, and the lasting win is owning the land.</p></article><article class="qCard"><p class="qQuestion">What cash costs sit outside the down payment?</p><p class="qAnswer">Setup, delivery, hookups, skirting, permits and closing costs can all sit outside the home price. A calculator that ignores them flatters the deal, so ask what the price leaves out and get the answer in writing before you budget your cash.</p></article><article class="qCard"><p class="qQuestion">How do I compare three lender quotes on equal terms?</p><p class="qAnswer">Use the same home, the same down payment and the same term for every quote. Then compare the annual percentage rate, the fees, the prepayment rules and the total cost, and run each quote through the calculator with lot rent, tax and insurance added.</p></article><article class="qCard"><p class="qQuestion">What should I confirm with the park before signing?</p><p class="qAnswer">Confirm park approval, the lot rent increase history, the lease term and what the lease says about selling the home in the park. Lot rent does not end when the loan ends, and it can rise when a park changes hands, so budget the full stack from day one.</p></article><article class="qCard"><p class="qQuestion">Why does home age change the term a lender will offer?</p><p class="qAnswer">Lenders cap home age, shorten terms on older homes and check the HUD certification label, the title and any old lien. A home built before 15 June 1976 cannot use FHA, VA, USDA, Fannie Mae or Freddie Mac financing. Enter the term the lender actually offers for that home, not the term you hope for.</p></article></div></section>
 <section id="related"><h2>Related Real Estate Tools and Guides</h2>
 <div class="grid">
 <article class="card"><h3><a href="manufactured-home-loans.html">Manufactured Home Loans</a></h3><p>Chattel, FHA, VA, USDA and conventional programs compared in full.</p></article>
@@ -588,7 +594,7 @@ a.dlBtn,.dark a.dlBtn{color:#fff!important}
 </main>
 <footer><div class="wrap"><p><strong>CrazyEstateTools</strong> helps buyers compare real estate costs with clear tools and guides.</p>
 <p><a href="index.html">Home</a> | <a href="manufactured-home-loans.html">Home Loans</a> | <a href="mobile-home-cost.html">Mobile Home Cost</a> | <a href="manufactured-home-prices.html">Home Prices</a></p>
-<p>Updated 30 December 2026. Estimates only. Confirm loan terms, rates and eligibility with your lender.</p></div></footer>
+<p>Updated 30 December 2026. Estimates only. Confirm loan terms, rates and eligibility with your lender.</p></div><nav class="footerCol" aria-label="Site"><h3>Site</h3><ul><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul></nav></footer>
 <button class="mascot" id="mascotBtn" aria-label="Ask about this page">?</button>
 <div class="chat" id="chat"><h3>Ask about mobile home payments</h3><p id="chatOut">Ask about chattel loans, lot rent, down payments, FHA limits or monthly payments on this page.</p><input id="chatInput" type="text" placeholder="Type your question"><p><button class="btn" id="chatAsk" type="button">Ask</button></p></div>
 <script>
